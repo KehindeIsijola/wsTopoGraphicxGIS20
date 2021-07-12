@@ -1,0 +1,701 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+// Generated Help ID header file
+#define APSTUDIO_HIDDEN_SYMBOLS
+#include "resource.hm"
+#undef APSTUDIO_HIDDEN_SYMBOLS
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\Trans.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Trans DLL"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "Trans"
+            VALUE "LegalCopyright", "Copyright (C) 2002"
+            VALUE "OriginalFilename", "Trans.DLL"
+            VALUE "ProductName", "Trans Dynamic Link Library"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\TopoGraphicxGISICON.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_MAINFRAME_256       BITMAP                  "res\\Toolbar256.bmp"
+
+IDR_MAINFRAME           BITMAP                  "res\\Toolbar.bmp"
+
+IDB_USERIMAGES          BITMAP                  "res\\UserImages.bmp"
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_MAINFRAME TOOLBAR 16, 16
+BEGIN
+    BUTTON      ID_FILE_NEW
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_EDIT_CUT
+    BUTTON      ID_EDIT_COPY
+    BUTTON      ID_EDIT_PASTE
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    SEPARATOR
+    BUTTON      ID_APP_ABOUT
+END
+
+IDR_MAINFRAME_256 TOOLBAR 16, 16
+BEGIN
+    BUTTON      ID_FILE_NEW
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_EDIT_CUT
+    BUTTON      ID_EDIT_COPY
+    BUTTON      ID_EDIT_PASTE
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    BUTTON      ID_APP_ABOUT
+END
+
+
+IDR_MENU_IMAGES TOOLBAR 16, 16
+BEGIN
+    BUTTON      ID_WINDOW_MANAGER
+    SEPARATOR
+    BUTTON      ID_WINDOW_CASCADE
+    BUTTON      ID_WINDOW_TILE_HORZ
+    BUTTON      ID_TOOLS_MACRO
+    BUTTON      ID_SORTING_SORTALPHABETIC
+    BUTTON      ID_SORTING_SORTBYTYPE
+    BUTTON      ID_SORTING_SORTBYACCESS
+    BUTTON      ID_SORTING_GROUPBYTYPE
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                ID_FILE_NEW
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&Close",                      ID_FILE_CLOSE
+        MENUITEM SEPARATOR
+        MENUITEM "P&rint Setup...",             ID_FILE_PRINT_SETUP
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "&View"
+    BEGIN
+        POPUP "&Toolbars and Docking Windows"
+        BEGIN
+            MENUITEM "<placeholder>",               ID_VIEW_TOOLBAR
+        END
+        MENUITEM "&Status Bar",                 ID_VIEW_STATUS_BAR
+        POPUP "&Application Look"
+        BEGIN
+            MENUITEM "Windows &2000",               ID_VIEW_APPLOOK_WIN_2000
+            MENUITEM "Office &XP",                  ID_VIEW_APPLOOK_OFF_XP
+            MENUITEM "&Windows XP",                 ID_VIEW_APPLOOK_WIN_XP
+            MENUITEM "Office 200&3",                ID_VIEW_APPLOOK_OFF_2003
+            MENUITEM "Visual Studio.NET 200&5",     ID_VIEW_APPLOOK_VS_2005
+            POPUP "Office 200&7"
+            BEGIN
+                MENUITEM "&Blue Style",                 ID_VIEW_APPLOOK_OFF_2007_BLUE
+                MENUITEM "B&lack Style",                ID_VIEW_APPLOOK_OFF_2007_BLACK
+                MENUITEM "&Silver Style",               ID_VIEW_APPLOOK_OFF_2007_SILVER
+                MENUITEM "&Aqua Style",                 ID_VIEW_APPLOOK_OFF_2007_AQUA
+            END
+        END
+        MENUITEM "Tips",                        CG_IDS_TIPOFTHEDAY
+        MENUITEM "Properties...",               ID_VIEW_PROPERTIES
+        MENUITEM "Start Page...",               ID_VIEW_STARTPAGE
+        MENUITEM "Output Window",               ID_VIEW_OUTPUT
+        MENUITEM "Input Window",                ID_VIEW_INPUT
+    END
+    POPUP "Tools"
+    BEGIN
+        MENUITEM "&Calculator",                 ID_TOOLS_CALCULATOR
+        MENUITEM SEPARATOR
+        MENUITEM "<User defined tools>",        ID_TOOLS_ENTRY
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About TopoGraphicxGIS...",   ID_APP_ABOUT
+        MENUITEM "&Product Validation",         ID_HELP_PRODUCTVALIDATION
+        MENUITEM "TopoGraphicx Help",           ID_HELP_TOPOGRAPHICXHELP
+        MENUITEM "&Keyboard Map..",             ID_HELP_KEYBOARDMAP
+    END
+END
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_TRANS_FORM DIALOGEX 0, 0, 610, 289
+STYLE DS_SETFONT | WS_CHILD
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_TRANS_GRID,"{6262D3A0-531B-11CF-91F6-C2863C385E30}",WS_TABSTOP,15,7,595,282
+END
+
+IDD_DIALOG_TRANSCOLSEL DIALOGEX 0, 0, 360, 167
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Select columns for printing"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,303,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,303,24,50,14
+    CONTROL         "Point Identificatiom",IDC_CHECK_ID,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,18,72,10,0,HIDC_CHECK_ID
+    CONTROL         "Location",IDC_CHECK_LOC,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,41,72,10,0,HIDC_CHECK_LOC
+    CONTROL         "Utm Northing",IDC_CHECK_UTMN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,64,72,10,0,HIDC_CHECK_UTMN
+    CONTROL         "Utm Easting",IDC_CHECK_UTME,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,85,72,10,0,HIDC_CHECK_UTME
+    CONTROL         "Utm Zone",IDC_CHECK_UTMZONE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,107,72,10,0,HIDC_CHECK_UTMZONE
+    CONTROL         "Ntm Northing",IDC_CHECK_NTMN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,128,72,10,0,HIDC_CHECK_NTMN
+    CONTROL         "Ntm Easting",IDC_CHECK_E,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,115,18,62,10,0,HIDC_CHECK_E
+    CONTROL         "Ntm Belt",IDC_CHECK_BELT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,115,41,62,10,0,HIDC_CHECK_BELT
+    CONTROL         "Latitude",IDC_CHECK_LAT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,115,64,62,10,0,HIDC_CHECK_LAT
+    CONTROL         "Longitude",IDC_CHECK_LON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,115,85,62,10,0,HIDC_CHECK_LON
+    CONTROL         "Eleven",IDC_CHECK_ELEV,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,115,107,62,10,0,HIDC_CHECK_ELEV
+    CONTROL         "Twelve",IDC_CHECK_TWEL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,115,128,62,10,0,HIDC_CHECK_TWEL
+    PUSHBUTTON      "Footer (Page1)",IDC_BUTTON_FP1,194,90,77,23,0,0,HIDC_BUTTON_FP1
+    PUSHBUTTON      "Header (Page1)",IDC_BUTTON_HP1,276,90,77,24,0,0,HIDC_BUTTON_HP1
+    PUSHBUTTON      "Footer (Other Pages)",IDC_BUTTON_FTALL,194,119,77,25,0,0,HIDC_BUTTON_FTALL
+    PUSHBUTTON      "Header (Other Pages)",IDC_BUTTON_HDALL,276,120,77,24,0,0,HIDC_BUTTON_HDALL
+END
+
+IDD_DIALOG_TRANSTYPE DIALOG 0, 0, 288, 90
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Transformation Type Selection "
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,231,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,231,24,50,14
+    COMBOBOX        IDC_COMBO_TRANSTYPES,7,7,214,69,CBS_SIMPLE | WS_VSCROLL | WS_TABSTOP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_TRANS_FORM DLGINIT
+BEGIN
+    IDC_TRANS_GRID, 0x37a, 329, 0
+0x0024, 0x0000, 0x0037, 0x0032, 0x0045, 0x0036, 0x0037, 0x0031, 0x0032, 
+0x0030, 0x002d, 0x0035, 0x0039, 0x0035, 0x0039, 0x002d, 0x0031, 0x0031, 
+0x0063, 0x0066, 0x002d, 0x0039, 0x0031, 0x0046, 0x0036, 0x002d, 0x0043, 
+0x0032, 0x0038, 0x0036, 0x0033, 0x0043, 0x0033, 0x0038, 0x0035, 0x0045, 
+0x0033, 0x0030, 0x0029, 0x0000, 0x0001, 0x0000, 0x0021, 0x0000, 0x004c, 
+0x0000, 0x0000, 0x0001, 0x8001, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0002, 0x8001, 0x0001, 0x0000, 0x2100, 0x3443, 0x0812, 0x0000, 0x4b00, 
+0x005c, 0x5600, 0x002f, 0x4200, 0x6f6f, 0x0050, 0x0600, 0x8000, 0x0000, 
+0x0800, 0x0000, 0x0600, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0500, 0x0000, 0x0880, 0x0000, 0x0f80, 0x0000, 0x1280, 0x0000, 
+0x0d80, 0x0000, 0x0e80, 0x0000, 0x8080, 0x8080, 0xc000, 0xc0c0, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0100, 0x0000, 0x0100, 0x0000, 0x0000, 0x0000, 
+0x0100, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0100, 0x0100, 0x0100, 
+0x0100, 0x0200, 0x0300, 0x0000, 0x0000, 0x0300, 0x0000, 0x0100, 0x0100, 
+0x0100, 0x0100, 0x0000, 0x0000, 0x0000, 0x0000, 0x0300, 0xe352, 0x910b, 
+0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 0x0000, 0xbc00, 0x4402, 
+0x0142, 0x0d00, 0x534d, 0x5320, 0x6e61, 0x2073, 0x6553, 0x6972, 0x0466, 
+0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x6c51, 0x0074, 
+0x0000, 0x0000, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_TRANSTYPE MENUEX
+BEGIN
+    POPUP "&File",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                57600,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Open...\tCtrl+O",            57601,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Close",                      57602,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Save\tCtrl+S",               57603,MFT_STRING,MFS_ENABLED
+        MENUITEM "Save &As...",                 57604,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           57607,MFT_STRING,MFS_ENABLED
+        MENUITEM "Print Pre&view",              57609,MFT_STRING,MFS_ENABLED
+        MENUITEM "P&rint Setup...",             57606,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Sen&d...",                    57612,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Recent File",                 57616,MFT_STRING,MFS_GRAYED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "E&xit",                       57665,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Edit",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               57643,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                57635,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Copy\tCtrl+C",               57634,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Paste\tCtrl+V",              57637,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Clear &Table",                35480,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&New Table",                  35476,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Ne&xt Table",                 35471,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Previous Table",             35472,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Add Row",                    35473,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Reduce Row",                 35479,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Insert Row",                 35490,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Find...\tCtrl+F",             57636,MFT_STRING,MFS_ENABLED
+        MENUITEM "Find And Replace...\tCtrl+H", 35814,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&View",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Toolbar",                    59392,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Status Bar",                 59393,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Tip",                         CG_IDS_TIPOFTHEDAY,MFT_STRING,MFS_ENABLED
+        MENUITEM "Properties",                  ID_VIEW_PROPERTIES32788,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Transformation",                65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        POPUP "&Datum Transformations",         65535,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        BEGIN
+            MENUITEM "&7-Parameter Transformations", 32781,MFT_STRING,MFS_ENABLED
+        END
+        MENUITEM "&Grid Transformations",       35773,MFT_STRING,MFS_ENABLED
+        MENUITEM "Utm/Ntm/Geodetic Conversions", 35774,MFT_STRING,MFS_ENABLED
+        MENUITEM "Grid Point And Rotation Angle", ID_TRANS_GRIDANGLE,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Process",                       65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Pick",                       40270,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Undo Pic&k",                  40271,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Make Block File",            1186,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Register",                   40282,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Area and Inverse",           40279,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Compute &Distance",           35488,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Boundary Length",            35489,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Add To &Report",              ID_ADDTOREPORT,MFT_STRING,MFS_ENABLED
+        MENUITEM "Grow &External Table",        ID_PROCESS_GROWEXTERNALTABLE,MFT_STRING,MFS_ENABLED
+        MENUITEM "Export To CSV",               ID_PROCESS_WRITECSV,MFT_STRING,MFS_CHECKED
+        MENUITEM "Export To Excel",             ID_PROCESS_EXPORTTOEXCEL,MFT_STRING,MFS_CHECKED
+    END
+    POPUP "&Settings",                      65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        POPUP "&Data Input Mode",               65535,MFT_STRING,MFS_ENABLED
+        BEGIN
+            MENUITEM "&Normal",                     40242,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "&Predictive",                 40243,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        END
+        MENUITEM "&Reference Ellipsoid...",     40241,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        POPUP "&Font",                          65535,MFT_STRING,MFS_ENABLED
+        BEGIN
+            MENUITEM "&Heading...",                 40244,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "&Annotations...",             40245,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "&Form Entries...",            40246,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        END
+        MENUITEM "Select &Columns...",          40247,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Project Details...",         40248,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Display &Table Columns...",   40250,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Projection &Grid",            35780,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Document Accessibilit&y...",  35817,MFT_STRING,MFS_ENABLED
+        MENUITEM "Output Formats...",           ID_SETTINGS_OUTPUTFORMATS,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Tools",                         65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Calculator",                 35905,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "<User defined tools>",        ID_TOOLS_ENTRY,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+    END
+    POPUP "&Window",                        65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&New Window",                 57648,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Cascade",                    57650,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Tile",                       57651,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Arrange Icons",              57649,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Help",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "TopoGraphicxGIS &Help\tF1",   57670,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Transformation Help",        35782,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&About TopoGraphicxGIS..",    57664,MFT_STRING,MFS_ENABLED
+    END
+END
+
+IDR_POPUP_EDIT MENU
+BEGIN
+    POPUP "Popup"
+    BEGIN
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+P",              ID_EDIT_PASTE
+        MENUITEM "&Delete\tDel",                ID_EDIT_DELETE
+        MENUITEM "Clear\tCtrl+Del",             ID_EDIT_CLEAR
+        MENUITEM "&Undo\tCtrl+Z",               ID_EDIT_UNDO
+        MENUITEM "&Redo\tCtrl+Y",               ID_EDIT_REDO
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM SEPARATOR
+        MENUITEM "Goto Row...",                 ID_POPUP_GOTOROW
+        MENUITEM SEPARATOR
+        MENUITEM "&Hide",                       ID_VIEW_INPUT
+        MENUITEM SEPARATOR
+        MENUITEM "&Save To File",               ID_POPUP_SAVE
+        MENUITEM "&Open",                       ID_POPUP_OPEN
+        MENUITEM SEPARATOR
+        MENUITEM "Conversion\t*",               ID_POPUP_CONVERSION
+        MENUITEM "Text &Font\tCtrl+F",          ID_POPUP_TEXTFONT
+    END
+END
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_DIALOG_TRANSCOLSEL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 353
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 160
+    END
+
+    IDD_DIALOG_TRANSTYPE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 281
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 83
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDR_TRANSTYPE           "\nTransform\nTransformations\nTransformation Files (*.trans)\n.trans\nTransform.Document\nTransform Document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_TRANS_DATUM          "Computes transformations between geodetic datums"
+    ID_TRANS_GRID_UTMLTM    "Perform mutual conversions of UTM, LTM and Geodetic grids"
+    ID_TRANS_GRID           "Transformation by common grid points"
+    ID_TRANS_UTMNTMGEO      "Utm/Ntm/Geographic coordinates mutual conversions"
+END
+
+STRINGTABLE
+BEGIN
+    ID_TRANS_DATUM_3P       "Transformation using translation (dx, dy, dz) only"
+    ID_TRANS_DATUM_4P       "Transformation using translation (dx, dy, dz) and scale"
+    ID_SETTINGS_PROJECTIONGRID "Set projection grid values"
+    ID_TRANS_DATUM_7P       "Transformations using translation (dx,dy,dz), scale and rotation "
+    ID_HELP_TRANSFORMATIONHELP 
+                            "Displays transformation segment of the electronic documentation"
+END
+
+STRINGTABLE
+BEGIN
+    ID_CORRECTIONS_ANGLE_TT "Corrects all angles for T-t errors"
+    ID_CORRECTIONS_ANGLE_ZERO "Corrects all angles for zero constant errors"
+    ID_CORRECTIONS_AZIMUTH_CONVEGENCE 
+                            "Corrects all azimuth values for meridional convergence"
+    ID_CORRECTIONS_AZIMUTH_TT "Corrects all azimuths for T-t errors"
+    ID_CORRECTIONS_DISTANCE_SLOPE "Corrects all distances for slope"
+END
+
+STRINGTABLE
+BEGIN
+    ID_CORRECTIONS_DISTANCE_COMBINEDCURVATURE 
+                            "Correct all distances for combined curvature errors"
+    ID_CORRECTIONS_DISTANCE_MEANSEALEVEL 
+                            "Corrects all distances for mean sea level error"
+    ID_CORRECTIONS_DISTANCE_ZEROCONSTANT "Corrects distances for zero"
+END
+
+STRINGTABLE
+BEGIN
+    ID_SETTINGS_REFERENCEELLIPSOID 
+                            "Sets or change reference ellipsoid parameters"
+    ID_SETTINGS_DATAINPUTMODE_NORMAL "Changes to normal entry mode"
+    ID_SETTINGS_DATAINPUTMODE_PREDICTIVE 
+                            "Changes to predictive mode data entry"
+    ID_SETTINGS_FONT_HEADING "Sets or changes font for form heading"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TRANS_HEADER1       "Point Name\tLocation\tUtm Northing\tUtm Easting\tUtm Zone \tNtm Northing\tNtm Easting\tNtm Belt\tGeographic Latitude\t Geographic Longitude\r"
+    IDS_TRANS_HEADER2       "Point Name\tLocation\tSource Northing\tSource Easting\tSource Height\tTarget Northing\tTarget Easting\tTarget Height\tComment\r"
+    IDS_TRANS_HEADER3       "Point Name\tLocation\tSource Northing\tSource Easting\tSource Height\tTarget Northing\tTarget Easting\tTarget Height\r"
+    IDS_TRANS_HEADER4       "Point Name\tLocation\tSource Datum\tSource Northing\tSource Easting\tSource Height\tSource Latitude\tSource Longitude\tSource height\tTarget Datum\tTarget Northing\tTarget Easting\tTarget Height\tTarget Latitude\tTarget Longitude\tTarget Height\r\n"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_PICK         "Set or cancel point selection mode"
+    ID_PROCESS_UNDOPICK     "Undo the last point selection"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_CONVERSIONS_TOUTM 
+                            "Display coordinates of a point in all grids\nTo UTM/NTM"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_CONVERSIONS_DOCUMENTTOUTM 
+                            "Converts documents to utm coordinates\nTo UTM"
+    ID_PROCESS_CONVERSIONS_DOCUMENTSTOLTM 
+                            "Converts document to ltm coordinates\nTo NTM"
+    ID_PROCESS_AREA_INVERSE "Check or uncheck the area and reverse computation mode"
+    ID_PROCESS_REGISTER     "Send selected data for register update"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TRANS0              "utm-ntm-geo"
+    IDS_TRANS1              "grid to grid"
+    IDS_TRANS2              "grid and one angle"
+    IDS_TRANS3              "datum transformations-7p"
+    IDS_TRANS_NEW           "new transformation"
+    IDS_COMMON_POINTS       "Enter number of Common Points in source and target systems\r\n"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_ROTATION_ANGLE      "Enter rotation angle\r\n "
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_CLEARS          "Deletes the content of current table\nClear Table"
+    ID_EDIT_INSERTROW       "Add a row to table above current row\nAdd Row"
+    IDS_ENTER_VALUE         "Enter value of"
+    IDS_EDIT_MENU           "Edit"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_COMPUTEDISTANCE 
+                            "Calculate distance between two points\nComputes Distance"
+    ID_PROCESS_BOUNDARYLENGTH 
+                            "Calculate distance of lines connecting consecutive points\nPerimeter"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_NEXT            "Displaces the next table\nNext Table"
+    ID_EDIT_PREVIOUS        "Displays the contents of the previous table\nPrevious Table"
+    ID_EDIT_ADDROW          "Adds an empty row to the table\nAdd Row"
+    ID_EDIT_NEW             "Add new table\nAdd New Table"
+    ID_EDIT_REDROW          "Deletes last row of current table\nReduce Row"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MAKEBLOCKFILE        "Writes block file for plotting"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TRANSTYPE1          "Utm/Geographic/Ntm Mutual Conversions"
+    IDS_TRANSTYPE2          "Grid to Grid Tranformations Using Common Points"
+    IDS_TRANSTYPE3          "Grid Transformations With Scale Factor and Rotation Angle"
+    IDS_TRANSTYPE4          "Datum Transformations"
+END
+
+STRINGTABLE
+BEGIN
+    ID_TOOLS_CALCULATOR     "Display calculator dialog box"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FINDANDREPLACE  "Finds and replaces specified text "
+END
+
+STRINGTABLE
+BEGIN
+    IDS_SCALE_FACTOR_IN     "Enter scale factor\r\n"
+    IDS_ROTATION_SFACTOR    "Enter rotation angle and scale factor(angle, scale)\r\n"
+    IDS_SOURCE_DATUM        "Source Datum Ellipsoidal Parameters"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TARGET_DATUM        "Target Datum Ellipsoidal Parameters"
+    IDS_DATUM               "Datum Parameters"
+    IDS_BLOCK_STRING        "Enter Block Title\r\n"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FIND            "Finds a specified text in the document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_WRITECSV     "Export Table Data To CSV File"
+    ID_TOOLS_               "<User defined tools>\n<User defined tools>"
+END
+
+STRINGTABLE
+BEGIN
+    CG_IDS_TIPOFTHEDAY      "View Tips"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TOOLBAR_CUSTOMIZE   "Customize..."
+    IDR_MAINFRAME           "TransApp"
+    ID_WINDOW_MANAGER       "&Windows..."
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TOOLBAR_STANDARD    "Standard"
+    IDS_ZOOM_TOOLBAR        "ZoomBar"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\Trans.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

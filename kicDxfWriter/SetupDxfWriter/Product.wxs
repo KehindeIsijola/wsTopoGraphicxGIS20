@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?define mfcsource= "C:\Windows\System32\" ?>
+<?define filesource= "C:\TopoGraphicxGIS20\Release\" ?>
+<?define iconsource= "C:\TopoGraphicxGIS20\res\" ?>
+<?define helpsource= "C:\TopoGraphicxGIS20\HelpFiles\" ?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+	<Product Id="*" 
+             Name="SetupDxfWriter" 
+        Language="1033" Version="1.0.0.0" 
+        Manufacturer="Kehinde Isijola And Co" 
+        UpgradeCode="BC352FA8-FCBC-4D0B-8A3F-7AF8FF5CF060">
+        
+		<Package InstallerVersion="200" Compressed="no" InstallScope="perMachine" />
+
+		<MajorUpgrade DowngradeErrorMessage="A newer version of [ProductName] is already installed." />
+		<MediaTemplate />
+        
+    <WixVariable Id='WixUILicenseRtf' Value='Licensefile.rtf'/>
+    <WixVariable Id='WixUIBannerBmp' Value='TitleGraphics1.bmp'/>
+    <WixVariable Id='WixUIDialogBmp' Value='TitleGraphicsDlg.bmp'/>
+    <Icon Id="Topo.ico" SourceFile="TopoGraphicxGISICON.ico" />
+
+		<Feature Id="ProductFeature" Title="SetupDxfWriter" Level="1">
+			<ComponentGroupRef Id="ProductComponents" />
+		</Feature>
+	</Product>
+
+	<Fragment>
+		<Directory Id="TARGETDIR" Name="SourceDir">
+			<Directory Id="ProgramFilesFolder">
+				<Directory Id="INSTALLFOLDER" Name="TopGraphicxGIS" />
+			</Directory>
+      <Directory Id="SystemFolder">
+        <Directory Id="DesktopFolder"></Directory>
+      </Directory>
+    </Directory>
+	</Fragment>
+
+	<Fragment>
+		<ComponentGroup Id="ProductComponents" Directory="INSTALLFOLDER">
+			<!-- TODO: Remove the comments around this Component element and the ComponentRef below in order to add resources to this installer. -->
+			<!-- <Component Id="ProductComponent"> -->
+				<!-- TODO: Insert files, registry keys, and other resources here. -->
+			<!-- </Component> -->
+      <Component Id='MainExecutable' Guid='21473B4A-C8E3-4699-9F68-6CF1DC4E99B2'>
+        <File Id='INST_kicDxfWriterEXE'
+               Name='kicDxfWriter.exe'
+               Source='$(var.filesource)kicDxfWriter.exe'
+               KeyPath='yes'>
+          <Shortcut Id="startmenuTopoGraphicxGIS"
+                    Directory="INSTALLFOLDER"
+                    Name="kicDxfWriter2.1"
+                    WorkingDirectory='INSTALLFOLDER'
+                    Icon = "Topo.ico" Advertise="yes" />
+          <Shortcut Id="desktopkicDxfWriterGIS"
+                    Directory="DesktopFolder"
+                    Name="kicDxfWriter2.1"
+                    WorkingDirectory='INSTALLFOLDER'
+                    Icon = "Topo.ico" Advertise="yes" />
+        </File>
+
+        <Shortcut Id="UninstallkicDxfWriterGIS"
+        Name="Uninstall kicDxfWriter"
+        Description="Uninstalls kicDxfWriter and all of its components"
+        Target="[System64Folder]msiexec.exe"
+        Arguments="/x [ProductCode]"
+         />
+
+      </Component>
+
+
+      <Component Id='CompiledHelp' Guid='A311C1D3-0354-4A0C-AF76-E0C2ABFB91C4'>
+        <File Id='HelperDLL' Name='TopoGraphicxGIS.chm' Source='$(var.helpsource)kicDxfCreator.chm' KeyPath='yes' />
+        <Shortcut Id="kicDxfWriterHelp" Directory="DesktopFolder" Name="Compiled Help" Advertise="yes" />
+      </Component>
+            <Component Id="CMP_NETDXFDLL"
+                      Guid="60D7042A-D561-4C0A-ACB1-12A9D1EA320B"
+                      Directory="INSTALLFOLDER">
+                <File Id="FILE_NETDXFDLL"
+                    Source="$(var.filesource)NetDxf.dll"
+                    KeyPath="yes" />
+            </Component>
+            <Component Id="CMP_TDXFDOCUMENTDLL"
+                       Guid="8BC72C23-24D9-4C00-8D9C-B570CD62FC67"
+                       Directory="INSTALLFOLDER">
+                <File Id="FILE_TDOCUMENTDXFDLL"
+                 Source="$(var.filesource)kicDxfDoc.dll"
+                 KeyPath="yes" />
+            </Component>
+
+            <Component Id="CMP_TPROPERTYDLL"
+                       Guid="113A5FE5-39AA-422B-B34C-6DA3AB47D5DD"
+                       Directory="INSTALLFOLDER">
+                <File Id="FILE_TPROPERTYDLL"
+                 Source="$(var.filesource)PropertyGridEx.dll"
+                 KeyPath="yes" />
+            </Component>
+        </ComponentGroup>
+	</Fragment>
+
+</Wix>

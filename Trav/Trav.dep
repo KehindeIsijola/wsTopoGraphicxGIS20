@@ -1,0 +1,231 @@
+# Microsoft Developer Studio Generated Dependency File, included by Trav.mak
+
+!IF  "$(CFG)" == "Trav - Win32 Release"
+
+.\LoopProperty.cpp : \
+	"..\TipDlg.h"\
+	".\LoopProperty.h"\
+	".\stdafx.h"\
+	
+
+!ELSEIF  "$(CFG)" == "Trav - Win32 Debug"
+
+.\LoopProperty.cpp : \
+	"..\..\Program Files\HTML Help Workshop\include\htmlhelp.h"\
+	"..\TipDlg.h"\
+	".\LoopProperty.h"\
+	".\stdafx.h"\
+	
+
+!ENDIF 
+
+!IF  "$(CFG)" == "Trav - Win32 Release"
+
+.\stdafx.cpp : \
+	"..\TipDlg.h"\
+	".\stdafx.h"\
+	
+
+!ELSEIF  "$(CFG)" == "Trav - Win32 Debug"
+
+.\stdafx.cpp : \
+	"..\..\Program Files\HTML Help Workshop\include\htmlhelp.h"\
+	"..\TipDlg.h"\
+	".\stdafx.h"\
+	
+
+!ENDIF 
+
+!IF  "$(CFG)" == "Trav - Win32 Release"
+
+.\Trav.cpp : \
+	"..\Customs.h"\
+	"..\OutFrame\OutFrame.h"\
+	"..\palette.h"\
+	"..\TipDlg.h"\
+	"..\ToolbarInfo.h"\
+	"..\Toolbars.h"\
+	"..\TopoPlanFrm.h"\
+	"..\TPMS\CellState.h"\
+	"..\TPMS\Geometry.h"\
+	"..\TPMS\InputBox.h"\
+	"..\TPMS\msflexgrid.h"\
+	"..\TPMS\Point3d.h"\
+	"..\TPMS\PropertyDetailer.h"\
+	"..\TPMS\TableWidths.h"\
+	"..\TPMS\TabularProcess.h"\
+	"..\TPMS\tpms.h"\
+	"..\TPMS\UGNconversions.h"\
+	"..\TpSymbols.h"\
+	".\LoopProperty.h"\
+	".\stdafx.h"\
+	".\trav.h"\
+	".\TravDoc.h"\
+	".\travobj.h"\
+	".\TravView.h"\
+	
+
+!ELSEIF  "$(CFG)" == "Trav - Win32 Debug"
+
+.\Trav.cpp : \
+	"..\..\Program Files\HTML Help Workshop\include\htmlhelp.h"\
+	"..\Customs.h"\
+	"..\OutFrame\OutFrame.h"\
+	"..\palette.h"\
+	"..\TipDlg.h"\
+	"..\ToolbarInfo.h"\
+	"..\Toolbars.h"\
+	"..\TopoPlanFrm.h"\
+	"..\TPMS\CellState.h"\
+	"..\TPMS\Geometry.h"\
+	"..\TPMS\InputBox.h"\
+	"..\TPMS\msflexgrid.h"\
+	"..\TPMS\Point3d.h"\
+	"..\TPMS\PropertyDetailer.h"\
+	"..\TPMS\TableWidths.h"\
+	"..\TPMS\TabularProcess.h"\
+	"..\TPMS\tpms.h"\
+	"..\TPMS\UGNconversions.h"\
+	"..\TpSymbols.h"\
+	".\LoopProperty.h"\
+	".\stdafx.h"\
+	".\trav.h"\
+	".\TravDoc.h"\
+	".\travobj.h"\
+	".\TravView.h"\
+	
+
+!ENDIF 
+
+.\Trav.rc : \
+	".\resource.hm"\
+	".\trav.ico"\
+	
+
+!IF  "$(CFG)" == "Trav - Win32 Release"
+
+.\TravDoc.cpp : \
+	"..\TipDlg.h"\
+	"..\TPMS\CellState.h"\
+	"..\TPMS\InputBox.h"\
+	"..\TPMS\msflexgrid.h"\
+	"..\TPMS\Point3d.h"\
+	"..\TPMS\PropertyDetailer.h"\
+	"..\TPMS\TableWidths.h"\
+	"..\TPMS\tpms.h"\
+	"..\TPMS\UGNconversions.h"\
+	"..\TpSymbols.h"\
+	".\stdafx.h"\
+	".\TravDoc.h"\
+	".\travobj.h"\
+	
+
+!ELSEIF  "$(CFG)" == "Trav - Win32 Debug"
+
+.\TravDoc.cpp : \
+	"..\..\Program Files\HTML Help Workshop\include\htmlhelp.h"\
+	"..\TipDlg.h"\
+	"..\TPMS\CellState.h"\
+	"..\TPMS\InputBox.h"\
+	"..\TPMS\msflexgrid.h"\
+	"..\TPMS\Point3d.h"\
+	"..\TPMS\PropertyDetailer.h"\
+	"..\TPMS\TableWidths.h"\
+	"..\TPMS\tpms.h"\
+	"..\TPMS\UGNconversions.h"\
+	"..\TpSymbols.h"\
+	".\stdafx.h"\
+	".\TravDoc.h"\
+	".\travobj.h"\
+	
+
+!ENDIF 
+
+!IF  "$(CFG)" == "Trav - Win32 Release"
+
+.\travobj.cpp : \
+	"..\TipDlg.h"\
+	"..\TPMS\CellState.h"\
+	".\stdafx.h"\
+	".\travobj.h"\
+	
+
+!ELSEIF  "$(CFG)" == "Trav - Win32 Debug"
+
+.\travobj.cpp : \
+	"..\..\Program Files\HTML Help Workshop\include\htmlhelp.h"\
+	"..\TipDlg.h"\
+	"..\TPMS\CellState.h"\
+	".\stdafx.h"\
+	".\travobj.h"\
+	
+
+!ENDIF 
+
+!IF  "$(CFG)" == "Trav - Win32 Release"
+
+.\TravView.cpp : \
+	"..\Customs.h"\
+	"..\palette.h"\
+	"..\TipDlg.h"\
+	"..\ToolbarInfo.h"\
+	"..\Toolbars.h"\
+	"..\TopoPlanFrm.h"\
+	"..\TPMS\Calculator.h"\
+	"..\TPMS\CellState.h"\
+	"..\TPMS\Geometry.h"\
+	"..\TPMS\HeaderFooterSelectors.h"\
+	"..\TPMS\InputBox.h"\
+	"..\TPMS\msflexgrid.h"\
+	"..\TPMS\Point3d.h"\
+	"..\TPMS\PrintingColumns.h"\
+	"..\TPMS\PropertyDetailer.h"\
+	"..\TPMS\TableWidths.h"\
+	"..\TPMS\TabularProcess.h"\
+	"..\TPMS\tpms.h"\
+	"..\TPMS\UGNconversions.h"\
+	"..\TPMS\Utmzoning.h"\
+	"..\TpSymbols.h"\
+	".\LoopProperty.h"\
+	".\resource.hm"\
+	".\stdafx.h"\
+	".\TravDoc.h"\
+	".\travobj.h"\
+	".\TravView.h"\
+	
+
+!ELSEIF  "$(CFG)" == "Trav - Win32 Debug"
+
+.\TravView.cpp : \
+	"..\..\Program Files\HTML Help Workshop\include\htmlhelp.h"\
+	"..\Customs.h"\
+	"..\palette.h"\
+	"..\TipDlg.h"\
+	"..\ToolbarInfo.h"\
+	"..\Toolbars.h"\
+	"..\TopoPlanFrm.h"\
+	"..\TPMS\Calculator.h"\
+	"..\TPMS\CellState.h"\
+	"..\TPMS\Geometry.h"\
+	"..\TPMS\HeaderFooterSelectors.h"\
+	"..\TPMS\InputBox.h"\
+	"..\TPMS\msflexgrid.h"\
+	"..\TPMS\Point3d.h"\
+	"..\TPMS\PrintingColumns.h"\
+	"..\TPMS\PropertyDetailer.h"\
+	"..\TPMS\TableWidths.h"\
+	"..\TPMS\TabularProcess.h"\
+	"..\TPMS\tpms.h"\
+	"..\TPMS\UGNconversions.h"\
+	"..\TPMS\Utmzoning.h"\
+	"..\TpSymbols.h"\
+	".\LoopProperty.h"\
+	".\resource.hm"\
+	".\stdafx.h"\
+	".\TravDoc.h"\
+	".\travobj.h"\
+	".\TravView.h"\
+	
+
+!ENDIF 
+

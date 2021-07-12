@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+	<Fragment>
+    <UI>
+      <DialogRef Id="InvalidPidDlg"/>
+      
+      <Dialog Id="LicenseAgreementDlg"
+              Width="260"
+              Height="85"
+              Title="[ProductName] Setup"
+              NoMinimize="yes">
+
+        <Control    Id="myScrollableText"    
+                    Type="ScrollableText"    
+                    Height="150"    
+                    Width="300"    
+                    X="50"    
+                    Y="50"    
+                    Sunken="yes">
+          <Text SourceFile="Licensefile.rtf" />
+        </Control>
+
+        <Control Id="Accept"
+                 Type="PushButton"
+                 X="245"
+                 Y="243"
+                 Width="100"
+                 Height="17"
+                 Text="Accept">
+          <Publish Event="NewDialog" Value="InstallDlg" />
+        </Control>
+
+        <Control Id="Back"
+               Type="PushButton"
+               Text="Back"
+               Height="17"
+               Width="56"
+               X="245"
+               Y="243">
+          <Publish Event="EndDialog"  Value="Back" />
+        </Control>
+
+        <Control Id="CancelButton"
+                 Type="PushButton"
+                 Text="Cancel"
+                 Height="17"
+                 Width="56"
+                 X="180"
+                 Y="243"
+                 Cancel="yes">
+          <Publish Event="EndDialog"  Value="Exit" />
+        </Control>
+
+      </Dialog>
+      
+      <InstallUISequence>
+        <Show Dialog="LicenseAgreementDlg"   After="InvalidPidDlg" />
+      </InstallUISequence>
+
+    </UI>
+  </Fragment>
+</Wix>

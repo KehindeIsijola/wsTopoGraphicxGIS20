@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1259
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TransApp", "TransApp.vcxproj", "{6C482F69-61F6-45D4-8008-7F990A32BBDD}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TPMS", "..\TPMS\TPMS.vcxproj", "{9B908909-E376-4AB5-9A91-BCEF03285EA3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".nuget", ".nuget", "{650731E2-EC98-431E-BED6-7DE733D5A230}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+		Template|Win32 = Template|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C482F69-61F6-45D4-8008-7F990A32BBDD}.Debug|Win32.ActiveCfg = Debug|Win32
+		{6C482F69-61F6-45D4-8008-7F990A32BBDD}.Debug|Win32.Build.0 = Debug|Win32
+		{6C482F69-61F6-45D4-8008-7F990A32BBDD}.Release|Win32.ActiveCfg = Release|Win32
+		{6C482F69-61F6-45D4-8008-7F990A32BBDD}.Release|Win32.Build.0 = Release|Win32
+		{6C482F69-61F6-45D4-8008-7F990A32BBDD}.Template|Win32.ActiveCfg = Release|Win32
+		{6C482F69-61F6-45D4-8008-7F990A32BBDD}.Template|Win32.Build.0 = Release|Win32
+		{9B908909-E376-4AB5-9A91-BCEF03285EA3}.Debug|Win32.ActiveCfg = Debug|Win32
+		{9B908909-E376-4AB5-9A91-BCEF03285EA3}.Debug|Win32.Build.0 = Debug|Win32
+		{9B908909-E376-4AB5-9A91-BCEF03285EA3}.Release|Win32.ActiveCfg = Release|Win32
+		{9B908909-E376-4AB5-9A91-BCEF03285EA3}.Release|Win32.Build.0 = Release|Win32
+		{9B908909-E376-4AB5-9A91-BCEF03285EA3}.Template|Win32.ActiveCfg = Template|Win32
+		{9B908909-E376-4AB5-9A91-BCEF03285EA3}.Template|Win32.Build.0 = Template|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5616AAB7-B245-4AB3-9EEB-F47B466B4EFC}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,24 @@
+[OPTIONS]
+Auto TOC=9
+Compatibility=1.1 or later
+Compiled file=KicDxfCreator.chm
+Default Font=Courier New,8,0
+Default topic=afx_Dxf.htm
+Display compile progress=No
+Full-text search=Yes
+Index file=DxfCreator.hhk
+Language=0x409 English (United States)
+Title=KicDxfCreator
+
+
+[FILES]
+afx_Dxf.htm
+
+[MAP]
+O·	 ër
+
+[TEXT POPUPS]
+Tpms.txt
+
+[INFOTYPES]
+

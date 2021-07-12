@@ -1,0 +1,39 @@
+// Microsoft Developer Studio generated Help ID include file.
+// Used by CoordinateRegister.rc
+//
+#define HIDC_EDIT_BLOCKSTRING           0x80650105    // IDD_REGISTERVIEW
+#define HIDC_MSF_REG_GRID               0x80650bb8    // IDD_REGISTERVIEW
+#define HIDC_REGFTER1_BTN               0x8104040f    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REGFTER2_BTN               0x81040410    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REGHEADER1_BTN             0x8104040e    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REGHEADER2_BTN             0x81040411    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_DATE                   0x81040408    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_EASTING                0x81040404    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_ITEMNO                 0x8104040d    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_LOCATION               0x81040406    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_NORTHING               0x81040403    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_NOTES                  0x8104040b    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_ORIGIN                 0x81040407    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_PLANNO                 0x81040405    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_POINTID                0x81040402    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_SN                     0x8104040c    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_STATUSRC               0x8104040a    // IDD_DIALOG_REGCOLSEL
+#define HIDC_REG_TITLE                  0x81040409    // IDD_DIALOG_REGCOLSEL
+#define HIDC_SLDREG_DATE                0x806d0422    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_EASTING             0x806d041e    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_ITEMNO              0x806d0427    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_LOCATION            0x806d0420    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_NOTES               0x806d0424    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_NOTHING             0x806d041d    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_ORIGIN              0x806d0421    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_PLANNO              0x806d041f    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_POINTID             0x806d041c    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_RCSTATUS            0x806d0425    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_SNO                 0x806d0426    // IDD_DLG_REGTABLEFMT
+#define HIDC_SLDREG_TITLE               0x806d0423    // IDD_DLG_REGTABLEFMT
+#define HIDC_STATIC                     0x8065ffff    // IDD_REGISTERVIEW
+#define HIDC_STATIC_ADD                 0x80650bba    // IDD_REGISTERVIEW
+#define HIDC_STATIC_CR                  0x80650bc8    // IDD_REGISTERVIEW
+#define HIDC_STATIC_LOGO                0x80650bbd    // IDD_REGISTERVIEW
+#define HIDC_STATIC_NAME                0x80650bb9    // IDD_REGISTERVIEW
+#define HIDC_STATIC_NR                  0x80650bc7    // IDD_REGISTERVIEW

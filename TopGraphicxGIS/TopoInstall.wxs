@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?define iconsource= "C:\TopoGraphicxGIS20\res\" ?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+	<Fragment>
+		<!-- TODO: Put your code here. -->
+        <UI Id="CustomWizard">
+        <DialogRef Id="LicenseAgreementDlg" />
+        <DialogRef Id="InvalidPidDlg"/>
+        <DialogRef Id="ProgressDlg" />
+        <DialogRef Id="FilesInUseDlg" />
+        <DialogRef Id="ErrorDlg" />
+        <DialogRef Id="FatalErrorDlg" />
+        <DialogRef Id="UserExitDlg" />
+        <DialogRef Id="ExitDlg" />
+
+        <TextStyle Id="Tahoma_Regular"                 
+                   FaceName="Tahoma"                  
+                   Size="8" />
+        <Property Id="DefaultUIFont"                 
+                  Value="Tahoma_Regular" />
+        
+        <TextStyle Id="TahomaBold"            
+                   FaceName="Tahoma"            
+                   Size="12"            
+                   Bold="yes"/>
+
+        <Binary Id="myPic" SourceFile='TitleGraphicsDlg.bmp'/>
+       
+        <Dialog Id="InstallDlg"              
+                Width="370"
+                Height="270"               
+                Title="[ProductName] Setup"               
+                NoMinimize="no">
+          
+
+          <Control          Id="myBitmap"
+                            Type="Bitmap"          
+                            Text="myPic"         
+                            Height="270"          
+                            Width="370"          
+                            X="0"          
+                            Y="0"         
+                            TabSkip="no" />
+          <Control Id="Next"
+                   Type="PushButton"
+                   X="245"
+                   Y="243"
+                   Width="100"
+                   Height="17"
+                   Text="Next">
+            <Publish Event="NewDialog" Value="InvalidPidDlg" />
+          </Control>
+          
+            <Control Id="InstallButton"                 
+                   Type="PushButton"                  
+                   Text="Install"                 
+                   Height="17"                 
+                   Width="56"                 
+                   X="245"                  
+                   Y="243">
+            <Publish Event="EndDialog"  Value="Next" />
+          </Control>
+          
+          <Control Id="CancelButton"                 
+                   Type="PushButton"                  
+                   Text="Cancel"                 
+                   Height="17"                 
+                   Width="56"                 
+                   X="180"                  
+                   Y="243"                 
+                   Cancel="yes">
+            <Publish Event="EndDialog"  Value="Exit" />
+          </Control>
+        </Dialog>
+          
+          <!--Publish Dialog="LicenseAgreementDlg" Control="Accept" Event="NewDialog" Value="InstallDlg" >1</Publish-->
+          <Publish Dialog="InstallDlg" Control="Back" Event="NewDialog" Value="LicenseAgreementDlg" >1</Publish>
+
+        </UI>
+        <InstallUISequence>
+          <Show Dialog="InstallDlg"   Before="ExecuteAction" />
+        </InstallUISequence>
+    </Fragment>
+  </Wix> 

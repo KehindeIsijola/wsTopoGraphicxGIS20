@@ -1,0 +1,116 @@
+﻿#pragma once
+
+#include "../../IValueGrid.h"
+
+//C# TO C++ CONVERTER NOTE: Forward class declarations:
+namespace TopoGraphicxGIS { namespace Data { ref class IntRaster; } }
+
+//********************************************************************************************************
+// Product Name: TopoGraphicxGIS.dll Alpha
+// Description:  The core libraries for the TopoGraphicxGIS 6.0 project.
+//
+//********************************************************************************************************
+// The contents of this file are subject to the Mozilla Public License Version 1.1 (the "License"); 
+// you may not use this file except in compliance with the License. You may obtain a copy of the License at 
+// http://www.mozilla.org/MPL/ 
+//
+// Software distributed under the License is distributed on an "AS IS" basis, WITHOUT WARRANTY OF 
+// ANY KIND, either expressed or implied. See the License for the specificlanguage governing rights and 
+// limitations under the License. 
+//
+// The Original Code is from TopoGraphicxGIS.dll version 6.0
+//
+// The Initial Developer of this Original Code is Ted Dunsford. Created 2/23/2008 11:54:00 AM
+// 
+// Contributor(s): (Open source contributors should list themselves and their modifications here). 
+//
+//********************************************************************************************************
+
+using namespace System;
+using namespace System::Collections::Generic;
+using namespace System::Drawing;
+using namespace System::Text;
+using namespace TopoGraphicxGIS;
+using namespace TopoGraphicxGIS::Main;
+using namespace TopoGraphicxGIS::Drawing;
+using namespace TopoGraphicxGIS::Geometries;
+
+namespace TopoGraphicxGIS
+{
+	namespace Data
+	{
+
+
+		/// <summary>
+		/// IntBuffer
+		/// </summary>
+		private ref class IntValueGrid : IValueGrid
+		{
+
+
+
+			#pragma region Private Variables
+
+		private:
+			IntRaster ^_sourceRaster;
+			int _topRow = 0;
+			bool _updated = false;
+			array<array<int>^> ^_rowBuffer;
+
+			#pragma endregion
+
+			#pragma region Constructors
+
+
+
+			#pragma endregion
+
+			#pragma region Methods
+
+
+			/// <summary>
+			/// Constructing an ObjectGrid this way assumes the values are not in ram and will
+			/// simply buffer 3 rows.
+			/// </summary>
+			/// <param name="sourceRaster"></param>
+		public:
+			IntValueGrid(IntRaster ^sourceRaster);
+
+			#pragma endregion
+
+			#pragma region Properties
+
+			/// <summary>
+			/// Gets or sets a value at the 0 row, 0 column index.
+			/// </summary>
+			/// <param name="row">The 0 based vertical row index from the top</param>
+			/// <param name="column">The 0 based horizontal column index from the left</param>
+			/// <returns>An object reference to the actual value in the data member.</returns>
+			property double default[int, int]
+			{
+				double get(int row, int column);
+				void set(int row, int column, double value);
+			}
+
+			/// <summary>
+			/// This is just a boolean flag that is set to true when the values 
+			/// are updated.  It is the responsibility of the user to set this
+			/// value to false again when the situation warents it.
+			/// </summary>
+			property bool Updated
+			{
+				virtual bool get() sealed;
+				virtual void set(bool value) sealed;
+			}
+
+			#pragma endregion
+
+			// float to double
+		private:
+			double AsDouble(int val);
+
+			// double to float
+			int AsInteger(double val);
+		};
+	}
+}

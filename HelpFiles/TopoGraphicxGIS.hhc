@@ -1,0 +1,608 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD><BODY>
+<OBJECT type="text/site properties">
+	<param name="Auto Generated" value="Yes">
+</OBJECT>
+<UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Traverse Computations">
+		<param name="Local" value="afx_traverse.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Entering Control Points">
+			<param name="Local" value="afx_traverse.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Traverse Form">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="When Control Points Are Not Accessible">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Changing Starting Line">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Other Traverse Points">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Closing A Traverse">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Inverse And Area Computations">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Traverse Modelling">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Formating The Traverse Forms">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Removing A Row">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Coordinates Conversions">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Conversion Grid">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Transfering Data To Register">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Making Parcel Data For Plotting">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Printing">
+				<param name="Local" value="afx_traverse.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Settings Menu Items">
+			<param name="Local" value="hid_settings_selectprintcols.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Selecting the rows and columns">
+				<param name="Local" value="hid_settings_selectprintcols.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Selecting the columns to print">
+				<param name="Local" value="hid_settings_selectprintcols.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Header And FootNotes">
+				<param name="Local" value="hid_settings_selectprintcols.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Transfer Data To Register Database">
+				<param name="Local" value="hid_process_register.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Step By Step To Transfer Data To Database Coordinate Register">
+				<param name="Local" value="hid_process_register.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Make Parcellation File">
+			<param name="Local" value="hid_process_mbfile.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Changing the Block Name">
+				<param name="Local" value="hid_process_mbfile.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Coordinates Listing And Computations">
+			<param name="Local" value="afx_listings.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Listing">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Step By Step Procedure To Fill The Listing Form">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Alignment">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Recomputations of Alignment">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Parcellation">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Recomputation Of Plot">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Removing A Row">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Removing A List">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Coordinates Conversions">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Transfering Data To Register">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Making Parcel Data For Plotting">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Loop Properties Dialog">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Printing">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Ogun Listing">
+				<param name="Local" value="afx_listings.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Astronomy Computations">
+			<param name="Local" value="afx_astronomy.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Filling the Astronomy Forms">
+				<param name="Local" value="afx_astronomy.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Transformations">
+			<param name="Local" value="afx_transformations.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Fees Computations By Direct Field Components">
+			<param name="Local" value="hid_fees_dfc.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Alternative Tables">
+				<param name="Local" value="hid_fees_dfc.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Man-Month Rate Button">
+				<param name="Local" value="hid_fees_dfc.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Selecting Rows">
+			<param name="Local" value="afx_selectingrows.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Undo Pick">
+				<param name="Local" value="afx_selectingrows.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Plotting From Documents">
+			<param name="Local" value="afx_plotting_fromdoc.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Moving Rows From One Location To Another">
+			<param name="Local" value="afx_movingrows.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Method 1">
+				<param name="Local" value="afx_movingrows.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Method 2">
+				<param name="Local" value="afx_movingrows.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="TopographicxGIS Modules">
+			<param name="Local" value="afx_overview.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Traverse Computations">
+				<param name="Local" value="afx_overview.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Coordinate Processing">
+				<param name="Local" value="afx_overview.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Transformations">
+				<param name="Local" value="afx_overview.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Astronomy In Surveying">
+				<param name="Local" value="afx_overview.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Scale Of Fees">
+				<param name="Local" value="afx_overview.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Coordinate Database Operations">
+				<param name="Local" value="afx_overview.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="TopographicxGIS Drawing">
+				<param name="Local" value="afx_overview.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Topographic Menu Commands">
+			<param name="Local" value="afx_overview.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Other Users">
+			<param name="Local" value="afx_overview.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="How To..">
+			<param name="Local" value="afx_howTo.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="The Built-In Calculator">
+			<param name="Local" value="hid_tools_calculator.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Conversions">
+				<param name="Local" value="hid_tools_calculator.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Corrections">
+				<param name="Local" value="hid_tools_calculator.htm">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Sag">
+					<param name="Local" value="hid_tools_calculator.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Mean  Sea Level">
+					<param name="Local" value="hid_tools_calculator.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Slope">
+					<param name="Local" value="hid_tools_calculator.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Standadisation">
+					<param name="Local" value="hid_tools_calculator.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Temperature">
+					<param name="Local" value="hid_tools_calculator.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Tension">
+					<param name="Local" value="hid_tools_calculator.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="The Calculator Button Functions">
+				<param name="Local" value="hid_tools_calculator.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Grid Settings Dialog Box">
+				<param name="Local" value="afx_gridsettings.htm">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Show Grid Check Box">
+					<param name="Local" value="afx_gridsettings.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Grid Spacing">
+					<param name="Local" value="afx_gridsettings.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Grid Margins">
+					<param name="Local" value="afx_gridsettings.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Coordinates Of Origin">
+					<param name="Local" value="afx_gridsettings.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Grid Color Button">
+					<param name="Local" value="afx_gridsettings.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Grid Line Width">
+					<param name="Local" value="afx_gridsettings.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Help Buttons">
+					<param name="Local" value="afx_gridsettings.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="The Penlist And Selection">
+				<param name="Local" value="afx_penlist.htm">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Default Pens">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Rename A Pen">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Reset Button">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="New Pen Button">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Pen Style Button">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="End Cap Button">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Pen Color Button">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Pen Join Button">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Pen Width Button">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="View Modes">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Help Buttons">
+					<param name="Local" value="afx_penlist.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Drawing Size Settings Dialog Box">
+				<param name="Local" value="afx_drawingsize.htm">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Drawing Unit Check Box">
+					<param name="Local" value="afx_drawingsize.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Drawing Extent">
+					<param name="Local" value="afx_drawingsize.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Scale">
+					<param name="Local" value="afx_drawingsize.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Plotting Offset">
+					<param name="Local" value="afx_drawingsize.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Help Buttons">
+					<param name="Local" value="afx_drawingsize.htm">
+					</OBJECT>
+			</UL>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Satellite Station">
+			<param name="Local" value="afx_satstation.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Database Operations">
+			<param name="Local" value="afx_dboperations.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Database Tables">
+			<param name="Local" value="afx_dboperations.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="CoordinateBook">
+				<param name="Local" value="afx_dboperations.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="ParcelRecords">
+				<param name="Local" value="afx_dboperations.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Surveyors Register">
+				<param name="Local" value="afx_dboperations.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Beacon List Formats">
+			<param name="Local" value="afx_dboperations.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Registering A Database">
+				<param name="Local" value="afx_dboperations.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Step By Step To Register A Database">
+				<param name="Local" value="afx_dboperations.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Working With A Data Source">
+				<param name="Local" value="afx_dboperations.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Angular Output Precision">
+				<param name="Local" value="afx_angularop.html">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Topographic Expert Drawing Document">
+			<param name="Local" value="afx_topoplan_drawings.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Setting Up Drawing">
+				<param name="Local" value="afx_topoplan_drawings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="The  Penlist And Selection Tab">
+				<param name="Local" value="afx_topoplan_drawings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="The Grid Settings Tab">
+				<param name="Local" value="afx_topoplan_drawings.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="The Drawing Size Tab">
+				<param name="Local" value="afx_topoplan_drawings.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Scale Of Fees">
+			<param name="Local" value="afx_feescale.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="List Tabs">
+			<param name="Local" value="afx_listtabs.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Compiling A Project Report">
+				<param name="Local" value="afx_report.htm">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Inserting Computed Items">
+					<param name="Local" value="afx_report.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Inserting Template texts">
+					<param name="Local" value="afx_report.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Insert Calculator item">
+					<param name="Local" value="afx_report.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Other menu operations">
+					<param name="Local" value="afx_report.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Saving text as wordpad document">
+					<param name="Local" value="afx_report.htm">
+					</OBJECT>
+			</UL>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Intersection Solutions">
+			<param name="Local" value="hid_tools_Intersection.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Unit of Angle">
+				<param name="Local" value="hid_tools_Intersection.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Input Values">
+			<param name="Local" value="hid_tools_Intersection.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Solution of Unknown">
+			<param name="Local" value="hid_tools_Intersection.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Procedure">
+			<param name="Local" value="hid_tools_Resection.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Unit of Angle">
+				<param name="Local" value="hid_tools_Resection.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Resection Type">
+			<param name="Local" value="hid_tools_Resection.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Point Information">
+			<param name="Local" value="hid_tools_Resection.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Solution of Unknown">
+			<param name="Local" value="hid_tools_Resection.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Triangle Solutions">
+			<param name="Local" value="hid_tools_TriangleSolutions.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Unit of Angle">
+				<param name="Local" value="hid_tools_TriangleSolutions.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Input Combination:">
+				<param name="Local" value="hid_tools_TriangleSolutions.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Legacy Table">
+			<param name="Local" value="TableExport.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Convert Table To Excel">
+				<param name="Local" value="TableExport.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Transformation In Three Dimensional Space">
+			<param name="Local" value="hid_threedimensional_transformations.htm">
+			</OBJECT>
+	</UL>
+</UL>
+</BODY></HTML>

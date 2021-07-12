@@ -1,0 +1,835 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+// Generated Help ID header file
+#define APSTUDIO_HIDDEN_SYMBOLS
+#include "resource.hm"
+#undef APSTUDIO_HIDDEN_SYMBOLS
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_COLSEL DIALOGEX 0, 0, 308, 146
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CONTEXTHELP | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Select columns to print"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,168,119,64,20
+    PUSHBUTTON      "Cancel",IDCANCEL,237,119,64,20
+    CONTROL         "From Station",IDC_COLSELECTOR1,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,17,66,8,0,HIDC_COLSELECTOR1
+    CONTROL         "Back bearing...",IDC_COLSELECTOR2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,36,66,9,0,HIDC_COLSELECTOR2
+    CONTROL         "Bearing Correction",IDC_COLSELECTOR3,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,53,77,10,0,HIDC_COLSELECTOR3
+    CONTROL         "Corrected Bearing",IDC_COLSELECTOR4,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,68,72,11,0,HIDC_COLSELECTOR4
+    CONTROL         "Measured Length",IDC_COLSELECTOR5,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,86,75,9,0,HIDC_COLSELECTOR5
+    CONTROL         "Total Corrections",IDC_COLSELECTOR6,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,103,74,10,0,HIDC_COLSELECTOR6
+    CONTROL         "Total Hor Lengths",IDC_COLSELECTOR7,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,98,17,74,10,0,HIDC_COLSELECTOR7
+    CONTROL         "Delta Northing",IDC_COLSELECTOR8,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,98,36,61,8,0,HIDC_COLSELECTOR8
+    CONTROL         "Arithmetic Sum",IDC_COLSELECTOR9,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,98,53,64,9,0,HIDC_COLSELECTOR9
+    CONTROL         "Delta Easting",IDC_COLSELECTOR10,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,98,68,59,10,0,HIDC_COLSELECTOR10
+    CONTROL         "Arithmetic Sum",IDC_COLSELECTOR11,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,98,86,67,11,0,HIDC_COLSELECTOR11
+    CONTROL         "Northing",IDC_COLSELECTOR12,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,99,103,45,8,0,HIDC_COLSELECTOR12
+    CONTROL         "Easting",IDC_COLSELECTOR13,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,183,17,44,10,0,HIDC_COLSELECTOR13
+    CONTROL         "To Station",IDC_COLSELECTOR14,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,183,36,50,12,0,HIDC_COLSELECTOR14
+    CONTROL         "Serial Number",IDC_COLSELECTOR15,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,183,53,61,9,0,HIDC_COLSELECTOR15
+    PUSHBUTTON      "Header (Page 1)",IDC_HEADER1_BTN,236,71,64,20,0,0,HIDC_HEADER1_BTN
+    PUSHBUTTON      "Footer (Page 1)",IDC_FOOTER1_BTN,167,71,64,20,BS_NOTIFY,0,HIDC_FOOTER1_BTN
+    PUSHBUTTON      "Footer (All Pages)",IDC_FOOTER2_BTN,167,95,64,20,0,0,HIDC_FOOTER2_BTN
+    PUSHBUTTON      "Header (All Pages)",IDC_HEADER2_BTN,235,95,64,20,0,0,HIDC_HEADER2_BTN
+END
+
+IDD_TRAVTABLE DIALOGEX 0, 0, 697, 310
+STYLE DS_SETFONT | DS_CONTEXTHELP | WS_CHILD
+EXSTYLE WS_EX_CONTEXTHELP | WS_EX_APPWINDOW
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_MSFLEXGRID_TRAV,
+                    "{6262D3A0-531B-11CF-91F6-C2863C385E30}",WS_TABSTOP,0,7,679,303,0,HIDC_MSFLEXGRID_TRAV
+END
+
+IDD_DIALOG_TRAV DIALOGEX 0, 0, 316, 310
+STYLE DS_SETFONT | DS_CONTEXTHELP | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+EXSTYLE WS_EX_CONTEXTHELP
+CAPTION "Traverse Loop Properties"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT_CURLOOP,64,29,43,17,ES_AUTOHSCROLL,0,HIDC_EDIT_CURLOOP
+    EDITTEXT        IDC_EDIT_LOOPS,175,29,43,17,ES_AUTOHSCROLL,0,HIDC_EDIT_LOOPS
+    EDITTEXT        IDC_NSTATIONS,69,85,42,15,ES_AUTOHSCROLL | ES_NUMBER,0,HIDC_NSTATIONS
+    EDITTEXT        IDC_AZIM_ERROR,153,85,42,15,ES_AUTOHSCROLL,0,HIDC_AZIM_ERROR
+    EDITTEXT        IDC_AZIMERROR_PS,78,113,45,12,ES_AUTOHSCROLL,0,HIDC_AZIMERROR_PS
+    EDITTEXT        IDC_START_POINT1,53,158,68,20,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL,0,HIDC_START_POINT1
+    EDITTEXT        IDC_START_POINT2,53,185,68,20,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL,0,HIDC_START_POINT2
+    EDITTEXT        IDC_CLOSE_POINT1,183,156,68,20,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL,0,HIDC_CLOSE_POINT1
+    EDITTEXT        IDC_CLOSE_POINT2,183,184,68,20,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL,0,HIDC_CLOSE_POINT2
+    EDITTEXT        IDC_Y_ERROR,68,227,52,16,ES_AUTOHSCROLL,0,HIDC_Y_ERROR
+    EDITTEXT        IDC_X_ERROR,68,252,52,16,ES_AUTOHSCROLL,0,HIDC_X_ERROR
+    EDITTEXT        IDC_LINE_ERROR,68,275,52,16,ES_AUTOHSCROLL,0,HIDC_LINE_ERROR
+    EDITTEXT        IDC_EDIT_BLOCKSTRINGS,140,248,114,19,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL,0,HIDC_EDIT_BLOCKSTRINGS
+    PUSHBUTTON      "Cancel",IDCANCEL,259,112,50,19
+    PUSHBUTTON      "Help",IDC_BUTTON_TP,259,85,50,19
+    LTEXT           "Current",IDC_STATIC,9,34,45,10
+    LTEXT           "Total",IDC_STATIC,123,34,45,10
+    GROUPBOX        "Angular Error",IDC_STATIC,7,71,233,69
+    LTEXT           "Closing Error for",IDC_STATIC,12,88,52,9
+    LTEXT           "Stations",IDC_STATIC,119,89,28,9,NOT WS_GROUP,0,HIDC_STATIC
+    LTEXT           "Seconds",IDC_STATIC,201,88,32,9
+    LTEXT           "Per station",IDC_STATIC,11,115,65,10
+    LTEXT           "Seconds",IDC_STATIC,133,115,34,9
+    GROUPBOX        "Starting Line",IDC_STATIC,7,147,121,64
+    LTEXT           "From",IDC_STATIC,19,162,30,11,NOT WS_GROUP
+    LTEXT           "To",IDC_STATIC,19,186,29,13
+    GROUPBOX        "Closing Line",IDC_STATIC,137,147,121,64
+    LTEXT           "From",IDC_STATIC,145,165,17,9,NOT WS_GROUP
+    LTEXT           "To",IDC_STATIC,145,187,12,9
+    GROUPBOX        "Linear Error",IDC_STATIC,13,216,114,81,0,0,HIDC_STATIC
+    LTEXT           "Northing:",IDC_STATIC,18,230,43,10
+    GROUPBOX        "Block String",IDC_STATIC,135,228,122,62
+    LTEXT           "Easting:",IDC_STATIC,21,252,29,9
+    LTEXT           "Distance  1 :",IDC_STATIC,18,278,38,9
+    GROUPBOX        "Loop",IDC_STATIC,7,18,228,39
+    PUSHBUTTON      "Ok",IDOK,259,62,50,14
+END
+
+IDD_DIALOG_SATPOINT DIALOGEX 0, 0, 369, 221
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Sattelite Point Data"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,312,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,312,24,50,14
+    PUSHBUTTON      "HELP",IDC_BUTTON_HELP,308,82,54,16
+    GROUPBOX        "Known Station A",IDC_STATIC_A,7,7,136,89
+    GROUPBOX        "Known Station B",IDC_STATIC_B,7,117,134,89
+    GROUPBOX        "Sattelite Station C",IDC_STATIC_C,152,17,133,72
+    LTEXT           "Sattelite Station Diagram",IDC_STATIC_DRM,153,110,148,104,WS_BORDER
+    LTEXT           "Northing",IDC_STATIC_AN,10,24,57,13
+    LTEXT           "Easting",IDC_STATIC_AE,10,52,57,13
+    LTEXT           "Distance A to C",IDC_STATIC_AC,10,79,57,13
+    EDITTEXT        IDC_EDIT_AN,73,24,62,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_AE,73,53,62,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_AC,73,77,62,12,ES_AUTOHSCROLL
+    LTEXT           "Northing",IDC_STATIC_BN,12,131,57,13
+    LTEXT           "Easting",IDC_STATIC_BE,12,159,57,13
+    LTEXT           "Distance A to C",IDC_STATIC_BC,12,186,57,13
+    EDITTEXT        IDC_EDIT_BN,75,131,62,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_BE,75,160,62,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_BC,75,184,62,12,ES_AUTOHSCROLL
+    LTEXT           "Northing",IDC_STATIC_CN,155,33,57,13
+    LTEXT           "Easting",IDC_STATIC_CE,155,61,57,13
+    EDITTEXT        IDC_EDIT_CN,218,33,62,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CE,218,62,62,12,ES_AUTOHSCROLL
+END
+
+IDD_DIALOG_TRASIM DIALOGEX 0, 0, 259, 157
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Traverse Simulation Parameters"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,141,129,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,201,131,50,14
+    LTEXT           "northing error per station(m)",IDC_STATIC,28,33,93,8
+    EDITTEXT        IDC_EDIT_YPS,135,31,40,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "easting error per station(m)",IDC_STATIC,28,66,90,8
+    EDITTEXT        IDC_EDIT_XPS,135,62,40,14,ES_AUTOHSCROLL
+    LTEXT           "azimuth error per station("")",IDC_STATIC,28,94,88,8
+    EDITTEXT        IDC_EDIT_AEPS,135,90,40,14,ES_AUTOHSCROLL
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_TRAVTYPE MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                57600
+        MENUITEM "&Open...\tCtrl+O",            57601
+        MENUITEM "&Close",                      57602
+        MENUITEM "&Save\tCtrl+S",               57603
+        MENUITEM "Save &As...",                 57604
+        MENUITEM SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           57607
+        MENUITEM "Print Pre&view",              57609
+        MENUITEM "P&rint Setup...",             57606
+        MENUITEM SEPARATOR
+        POPUP "Expor&t"
+        BEGIN
+            MENUITEM "pt&id x y z",                 ID_EXPORT_PTIDXYZ
+            MENUITEM "ptid &y x z",                 ID_EXPORT_PTIDYXZ
+            MENUITEM "&x y z ptid",                 ID_EXPORT_XYZPTID
+            MENUITEM "y x &z ptid",                 ID_EXPORT_YXZPTID
+            MENUITEM "ptid x y z &c",               ID_EXPORT_PTIDXYZC
+            MENUITEM "pti&d y x z c",               ID_EXPORT_PTIDYXZC
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "Sen&d...",                    57612
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 57616, INACTIVE
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       57665
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               57643
+        MENUITEM SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                57635
+        MENUITEM "&Copy\tCtrl+C",               57634
+        MENUITEM "&Paste\tCtrl+V",              57637
+        MENUITEM SEPARATOR
+        MENUITEM "Clear &Loop",                 32480
+        MENUITEM "&New Loop",                   32476
+        MENUITEM "Ne&xt Loop",                  32471
+        MENUITEM "&Previous Loop",              32472
+        MENUITEM SEPARATOR
+        MENUITEM "&Add Row\tCtrl+",             32473
+        MENUITEM "&Reduce Row\tCtrl-",          32479
+        MENUITEM "&Insert Row",                 32490
+        MENUITEM "Remo&ve Row",                 40027
+        MENUITEM "&Move Row Up",                40028
+        MENUITEM "Move Row &Down",              40029
+        MENUITEM "&Select Rows\tCtrl+S",        ID_EDIT_SELECTROWS
+        MENUITEM "Exchange Controls \tCtrl+G",  ID_EDIT_EXCHANGECONTROLS
+        MENUITEM "Ta&g Point As Ray",           ID_EDIT_TAGASRAY
+        MENUITEM SEPARATOR
+        MENUITEM "New P&lot\tF10 ",             32800
+        MENUITEM "New &Block\tF8",              32796
+        MENUITEM SEPARATOR
+        MENUITEM "Find...\tCtrl+F",             57636
+        MENUITEM "Find And Replace...\tCtrl+H", 32814
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Customise Tool Bars...",     32394
+        MENUITEM "&Status Bar",                 59393
+        MENUITEM "&Properties...",              ID_VIEW_PROPERTIES
+        MENUITEM SEPARATOR
+        MENUITEM "Bottom &Right",               40023
+        MENUITEM "Bottom L&eft",                40024
+        MENUITEM "&Top Right",                  40025
+        MENUITEM "Top Le&ft",                   40026
+        MENUITEM SEPARATOR
+        MENUITEM "Tip",                         CG_IDS_TIPOFTHEDAY
+    END
+    POPUP "&Adjustment"
+    BEGIN
+        MENUITEM "&Bowditch",                   40001, CHECKED
+        MENUITEM "&Transit",                    40002
+    END
+    POPUP "&Process"
+    BEGIN
+        MENUITEM "Pick &Boundary Point",        40270
+        MENUITEM "&Polygon Plot\tF7",           40272
+        MENUITEM "Undo Pick",                   40271
+        MENUITEM "&Make Block File",            1186
+        MENUITEM "&Register Transfer",          40282
+        MENUITEM SEPARATOR
+        POPUP "&Conversions"
+        BEGIN
+            MENUITEM "To Utm &and Ltm",             32836
+            MENUITEM "Document to &Utm",            40277
+            MENUITEM "Documents to &Ltm",           40278
+        END
+        MENUITEM "Compute Final Traverse\t F9", ID_PROCESS_COMPUTEFINALTRAVERSE
+        MENUITEM "&Area and Inverse",           ID_PROCESS_AREA_INVERSE, CHECKED
+        MENUITEM "&Lock This Traverse",         ID_PROCESS_LOCKTHISTRAVERSE
+        MENUITEM "Area And Inverse By Selection", ID_PROCESS_AREAANDINVERSEBYSELECTION
+        MENUITEM "&Traverse Simulation",        ID_PROCESS_TRAVERSESIMULATION
+        MENUITEM "Compute &Distance",           32488
+        MENUITEM "Boundary &Length",            32489
+        MENUITEM SEPARATOR
+        MENUITEM "Add To Report...",            126
+        MENUITEM "Export To CSV",               ID_PROCESS_WRITECSV
+        MENUITEM "Export To Excel",             ID_PROCESS_EXPORTTOEXCEL
+    END
+    POPUP "&Settings"
+    BEGIN
+        POPUP "&Data Input Mode"
+        BEGIN
+            MENUITEM "&Normal",                     40242
+            MENUITEM "&Predictive",                 40243
+        END
+        MENUITEM "&Reference Ellipsoid...",     40241
+        MENUITEM "&Grid..",                     40249
+        MENUITEM SEPARATOR
+        POPUP "&Font"
+        BEGIN
+            MENUITEM "&Heading...",                 40244
+            MENUITEM "&Annotations...",             40245
+            MENUITEM "&Form Entries...",            40246
+        END
+        POPUP "R&ow Colours"
+        BEGIN
+            MENUITEM "Traverse Colour A...",        ID_COLOUR_TRAVERSECOLOURA
+            MENUITEM "Traverse Colour B...",        ID_COLOUR_TRAVERSECOLOURB
+            MENUITEM "Header Rows...",              ID_COLOUR_HEADERROWS
+            MENUITEM "Reverse Computation...",      ID_COLOUR_REVERSECOMPUTATION
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "Select &Columns...",          40247
+        MENUITEM "&Project Details...",         40248
+        MENUITEM "Display &Table Columns...",   40250
+        POPUP "&Corrections"
+        BEGIN
+            POPUP "&Angle"
+            BEGIN
+                MENUITEM "&T-t",                        40003
+                MENUITEM "&Zero",                       40004
+            END
+            POPUP "&Azimuth"
+            BEGIN
+                MENUITEM "&Convergence",                40005
+                MENUITEM "T-t",                         40006
+            END
+            POPUP "&Distance"
+            BEGIN
+                MENUITEM "&Slope",                      40007
+                MENUITEM "&Combined Curvature",         40008
+                MENUITEM "&Mean Sea Level",             40009
+                MENUITEM "&Zero",                       40011
+            END
+        END
+        MENUITEM "Document Accessibilit&y...",  32817
+        MENUITEM "Output Formats...",           ID_SETTINGS_OUTPUTFORMATS
+    END
+    POPUP "&Tools"
+    BEGIN
+        MENUITEM "&Calculator",                 32905
+        MENUITEM SEPARATOR
+        MENUITEM "<User defined tools>",        ID_TOOLS_ENTRY
+        MENUITEM SEPARATOR
+    END
+    POPUP "&Window"
+    BEGIN
+        MENUITEM "&New Window",                 57648
+        MENUITEM "&Cascade",                    57650
+        MENUITEM "&Tile",                       57651
+        MENUITEM "&Arrange Icons",              57649
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "TopoGraphicxGIS &Help\tF1",   57670
+        MENUITEM "&Traverse Help",              40021
+        MENUITEM SEPARATOR
+        MENUITEM "&About TopoGraphicxGIS..",    57664
+    END
+END
+
+IDR_TOPOTYPE_CNTR_IP MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                ID_FILE_NEW
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&Close",                      ID_FILE_CLOSE
+        MENUITEM "&Save\tCtrl+S",               ID_FILE_SAVE
+        MENUITEM "Save &As...",                 ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           ID_FILE_PRINT
+        MENUITEM "Print Pre&view",              ID_FILE_PRINT_PREVIEW
+        MENUITEM "P&rint Setup...",             ID_FILE_PRINT_SETUP
+        MENUITEM SEPARATOR
+        MENUITEM "Sen&d...",                    ID_FILE_SEND_MAIL
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    MENUITEM SEPARATOR
+    MENUITEM SEPARATOR
+    POPUP "&Window"
+    BEGIN
+        MENUITEM "&New Window",                 ID_WINDOW_NEW
+        MENUITEM "&Cascade",                    ID_WINDOW_CASCADE
+        MENUITEM "&Tile",                       ID_WINDOW_TILE_HORZ
+        MENUITEM "&Arrange Icons",              ID_WINDOW_ARRANGE
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_TRAVTABLE DLGINIT
+BEGIN
+    IDC_MSFLEXGRID_TRAV, 0x37a, 329, 0
+0x0024, 0x0000, 0x0037, 0x0032, 0x0045, 0x0036, 0x0037, 0x0031, 0x0032, 
+0x0030, 0x002d, 0x0035, 0x0039, 0x0035, 0x0039, 0x002d, 0x0031, 0x0031, 
+0x0063, 0x0066, 0x002d, 0x0039, 0x0031, 0x0046, 0x0036, 0x002d, 0x0043, 
+0x0032, 0x0038, 0x0036, 0x0033, 0x0043, 0x0033, 0x0038, 0x0035, 0x0045, 
+0x0033, 0x0030, 0x0029, 0x0000, 0x0001, 0x0000, 0x0021, 0x0000, 0x004c, 
+0x0000, 0x0000, 0x0001, 0x8001, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0002, 0x8001, 0x0001, 0x0000, 0x2100, 0x3443, 0x0812, 0x0000, 0x5100, 
+0x0069, 0xda00, 0x0032, 0x4200, 0x6f6f, 0x0050, 0x0600, 0x8000, 0x0000, 
+0x0700, 0x0000, 0x0e00, 0x0000, 0x0300, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0500, 0x0000, 0x0880, 0x0000, 0x0f80, 0x0000, 0x1280, 0x0000, 
+0x0d80, 0x0000, 0x0e80, 0x0000, 0x8080, 0x8080, 0xc000, 0xc0c0, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0100, 0x0000, 0x0100, 0x0000, 0xff00, 0xffff, 
+0x01ff, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0200, 0x0100, 0x0000, 
+0x0100, 0x0200, 0x0300, 0x0000, 0x0000, 0x0100, 0x0000, 0x0100, 0x0100, 
+0x0100, 0x0100, 0x0000, 0x0000, 0x0000, 0x0000, 0x0300, 0xe352, 0x910b, 
+0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 0x0000, 0x9000, 0x4401, 
+0x0142, 0x0d00, 0x534d, 0x5320, 0x6e61, 0x2073, 0x6553, 0x6972, 0x0466, 
+0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x6c51, 0x0074, 
+0x0000, 0x0000, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "Firstken ER & SC Nigeria Limited"
+            VALUE "FileDescription", "TopoPlan Application Extension "
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "TopoPlan"
+            VALUE "LegalCopyright", "Copyright (C) 2001 Kehinde O. A. Isijola"
+            VALUE "OriginalFilename", "Trav.DLL"
+            VALUE "ProductName", "TopoPlan Application"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_TOPOTYPE_CNTR_IP ACCELERATORS
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "P",            ID_FILE_PRINT,          VIRTKEY, CONTROL
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT
+    VK_F7,          ID_PROCESS_PLOT,        VIRTKEY, NOINVERT
+    VK_F1,          ID_HELP,                VIRTKEY 
+    VK_F1,          ID_CONTEXT_HELP,        VIRTKEY, SHIFT
+    VK_ESCAPE,      ID_CANCEL_EDIT_CNTR,    VIRTKEY, NOINVERT
+END
+
+IDR_TRAVTYPE ACCELERATORS
+BEGIN
+    VK_ADD,         ID_EDIT_ADDROW,         VIRTKEY, ALT, NOINVERT
+    "G",            ID_EDIT_EXCHANGECONTROLS, VIRTKEY, CONTROL, NOINVERT
+    "G",            ID_EDIT_EXCHANGECONTROLS, VIRTKEY, CONTROL, NOINVERT
+    VK_F8,          ID_EDIT_NEWBLOCK,       VIRTKEY, CONTROL, NOINVERT
+    VK_F10,         ID_EDIT_NEWPLOT,        VIRTKEY, CONTROL, NOINVERT
+    VK_SUBTRACT,    ID_EDIT_REDROW,         VIRTKEY, ALT, NOINVERT
+    "S",            ID_EDIT_SELECTROWS,     VIRTKEY, CONTROL, NOINVERT
+    VK_F9,          ID_PROCESS_COMPUTEFINALTRAVERSE, VIRTKEY, NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_TRAVTABLE, DIALOG
+    BEGIN
+        RIGHTMARGIN, 622
+        VERTGUIDE, 622
+    END
+
+    IDD_DIALOG_TRAV, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 303
+    END
+
+    IDD_DIALOG_SATPOINT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 362
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 214
+    END
+
+    IDD_DIALOG_TRASIM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 252
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 150
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_TRAVTYPE            ICON                    "trav.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    ID_ADJUSTMENT_BOWDITCH  "Selects Bowditch adjustment method"
+    ID_ADJUSTMENT_TRANSIT   "Selects Transit adjustment method"
+    ID_CORRECTIONS_ANGLE_TT "Corrects all angles for T-t errors"
+    ID_CORRECTIONS_ANGLE_ZERO "Corrects all angles for zero constant errors"
+    ID_CORRECTIONS_AZIMUTH_CONVEGENCE 
+                            "Corrects all azimuth values for meridional convergence"
+    ID_CORRECTIONS_AZIMUTH_TT "Corrects all azimuths for T-t errors"
+    ID_CORRECTIONS_DISTANCE_SLOPE "Corrects all distances for slope"
+    ID_CORRECTIONS_DISTANCE_COMBINEDCURVATURE 
+                            "Correct all distances for combined curvature errors"
+    ID_CORRECTIONS_DISTANCE_MEANSEALEVEL 
+                            "Corrects all distances for mean sea level error"
+    ID_CORRECTIONS_DISTANCE_ZERO "Correct all distances for zero error"
+    ID_CORRECTIONS_DISTANCE_ZEROCONSTANT "Corrects distances for zero"
+END
+
+STRINGTABLE
+BEGIN
+    ID_VIEW_TRAVERSELOOPPROPERTIES 
+                            "Shows the current traverse loop properties"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_CONVERSIONS_TOUTM 
+                            "Display coordinates of a point in all grids\nTo UTM/NTM"
+END
+
+STRINGTABLE
+BEGIN
+    ID_SETTINGS_REFERENCEELLIPSOID 
+                            "Sets or change reference ellipsoid parameters"
+    ID_SETTINGS_DATAINPUTMODE_NORMAL "Select normal input mode"
+    ID_SETTINGS_DATAINPUTMODE_PREDICTIVE "Selects predictive input mode"
+    ID_SETTINGS_FONT_HEADING "Sets or changes font for form heading"
+    ID_SETTINGS_FONT_ANNOTATIONS "Sets or changes font for form annotations"
+    ID_SETTINGS_FONT_FORMENTRIES "Sets or changes font for traverse forms"
+    ID_SETTINGS_SELECTCOLUMNS "Selects the columns for printing"
+    ID_SETTINGS_PROJECT_DETAILS "Sets or changes project details"
+    ID_SETTINGS_GRID        "Sets the projection grid for conversions"
+    ID_SETTINGS_DISPLAYTABLECOLUMN 
+                            "Sets or changes the widths of the traverse table columns"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_PICK         "Set or cancel point selection mode"
+    ID_PROCESS_UNDOPICK     "Undo the last point selection"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_PLOT         "Send the selected point data to drawing document"
+    ID_PROCESS_CONVERSIONS  "Converts coordinates to utm, ltm or geodetic values\nTo All"
+    ID_PROCESS_CONVERSIONS_TOLTM 
+                            "Converts coordinates to local transverse mercator values\nTo NTM"
+    ID_PROCESS_CONVERSIONS_TOGEODETIC 
+                            "Converts coordinates to geodetic values\nTo Geodetic"
+    ID_PROCESS_CONVERSIONS_DOCUMENTTOUTM 
+                            "Converts documents to utm coordinates\nTo UTM"
+    ID_PROCESS_CONVERSIONS_DOCUMENTSTOLTM 
+                            "Converts document to ltm coordinates\nTo NTM"
+    ID_PROCESS_AREA_INVERSE "Toggles area and reverse computation mode"
+    ID_PROCESS_REGISTER     "Set or Cancel Register Update Command"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_INIALISETRAVERSE 
+                            "Displays traverse segment of the Electronic Documentation"
+    ID_PROCESS_INITIALISELOOP "Show or hide traverse properties"
+    TRAV_PROCESS_INIT       "View document bottom right"
+    ID_VIEW_BOTTOMLEFT      "View document bottom left"
+    ID_VIEW_TOPRIGHT        "View document top right"
+    ID_VIEW_TOPLEFT         "View document top left"
+    ID_EDIT_REMOVEROW       "Removes a row from the table"
+    ID_EDIT_MOVEROWUP       "Moves current row up by one"
+    ID_EDIT_MOVEROWDOWN     "Move current row down"
+    ID_PROCESS_NEWTRAVERSELOOP "Creates New Traverse Page"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_CLEARS          "Deletes the content of current table\nClear Table"
+    ID_PROCESS_COMPUTEDISTANCE 
+                            "Calculate distance between two points\nComputes Distance"
+    ID_PROCESS_BOUNDARYLENGTH 
+                            "Calculate distance of lines connecting consecutive points\nPerimeter"
+    ID_EDIT_INSERTROW       "Add a row to table above current row\nAdd Row"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_NEXT            "Displaces the next table\nNext Table"
+    ID_EDIT_PREVIOUS        "Displays the contents of the previous table\nPrevious Table"
+    ID_EDIT_ADDROW          "Adds an empty row to the table\nAdd Row"
+    ID_EDIT_NEW             "Add new table\nAdd New Table"
+    ID_EDIT_REDROW          "Deletes last row of current table\nReduce Row"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_PROMPT_BEARING      "Enter bearing [dms] of line %s into this cell"
+    IDS_PROMPT_ANGLE        "Enter angle [dms] at point %s into this cell"
+    IDS_PROMPT_AZIMUTH      "Enter azimuth [dms] from point %s into this cell"
+    IDS_PROMPT_BACKSTATION  "Enter name of back station into this cell"
+    IDS_PROMPT_CORRECTION   "Enter the corrections required into this cell"
+    IDS_PROMPT_SERIAL       "Enter serial number for point %s into this cell"
+    IDS_PROMPT_DISTANCE     "Enter observed distance at point %s into this cell"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_PROMPT_DEFAULT      "Input into this cell will be calculated  if necessary"
+    IDS_PROMPT_INITPOINT    "Enter name on the initial point into this cell"
+    IDS_PROMPT_BACKPOINT    "Enter name of back point into this cell"
+    IDS_PROMPT_OBSERVINGPOINT 
+                            "Enter name or identification  of observing point %s into this cell"
+    IDS_PROMPT_EASTING      "Enter the easting coordinate of point %s "
+    IDS_PROMPT_NORTHING     "Enter the northing coordinate of point %s"
+    IDS_PROMPT_OBSERVEDPOINT "Enter or change observed point idl"
+    IDS_PROMPT_BACKBEARING  "Enter back bearing of line %s into this cell"
+    IDS_XYZPICKER           "Add coordinates (X, Y, Z) of the selected point"
+    IDS_UNDOXYZPICKER       "Remove coordinates (X, Y, Z) of the selected point"
+    IDS_PROMPT_HEIGHT       "Enter height of point %s"
+    IDS_PROMPT_SLOPEANGLE   "Enter slope angle to point %s"
+    IDS_CONFIRM_DRAW        "Please confirm to sent the selected data for drawing"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_CLIPBOARD_OPENFAIL  "Failed to open clipboard"
+    IDS_CLIPBOARD_EMPTYFAIL "Failed to empty clipboard"
+    IDS_CLIPBOARD_SETFAIL   "Failed to set clipboard data"
+    IDS_CLIPBOARD_CLOSEFAIL "Failed to close clipboard"
+    IDS_COLSELECTOR         "Column%d"
+    IDS_TTA_STARTROW        "Pick start destination row for reverse and area computations"
+    IDS_TTA_OTHERROW        "Pick row %d of traverse table "
+    IDS_BLOCKTITLE          "Enter or change block title"
+    IDS_DISPLAY_CURT_LOOP   "Displays the current loop number"
+    IDS_DISPLAY_STNNUM      "Displays the number of Stations in current loop"
+    IDS_DISPLAY_NORTERROR   "Displays error in northing"
+    IDS_DISPLAY_EASTERROR   "Displays easting error"
+    IDS_DISPLAY_TLERROR     "Displays total error in distance"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_CONFIRM_UPDATE      "Please confirm updating the coordinate register"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_DISPLAY_T_AZER      "Shows total azimuth error"
+    IDS_SHOW_LOOP           "Shows total number of loops"
+    IDS_DISPLAY_PS_AZER     "Displays azimuth error per station"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_ENTER_OPOINT2       "Enter or change first theodolite station id"
+    IDS_ENTER_OPOINT1       "Enter or change back station id"
+    IDS_ENTER_CPOINT2       "Enter or change last fore station"
+    IDS_ENTER_CPOINT1       "Enter or change last theodolite station"
+    IDS_PROMPT_STARTING     "STARTING"
+    IDS_CHECKING            "Enter or change check station id"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TO                  " To "
+END
+
+STRINGTABLE
+BEGIN
+    IDS_NORTHING            "Northing of point %s"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_EASTING             "Easting of point %s"
+END
+
+STRINGTABLE
+BEGIN
+    IDR_TRAVTYPE            "\nTraverse\nTraverse Sheet\nTraverse Sheet Files (*.trav)\n.trav\nTraverse.Document\nTraverse Document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_HELP                 "Display help for current task or command\nHelp"
+END
+
+STRINGTABLE
+BEGIN
+    ID_TOPOTOOLS            "Displays and customize the toolbars"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MAKEBLOCKFILE        "Set or Cancel Writes block Command for plotting"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TRAV_HEADER1        "From\tBack Bearing\tCorrection\t\tMeasured\tTotal\tHorizontal\t A to B\tArithmetic\t A to B\tArithmetic\tNorthing\tEasting\t  To   \tSerial\r"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TRAV_HEADER2        "Station\tObserved Angle\tto\tCorrected\tLength\tCorrection\tLength\tNorthing\tSum \tEasting\tSum\tN+   S-\tE+   W-\tStation\tNumber\r"
+    IDS_TRAV_HEADER3F       "A\tForward Bearing\tBearing\tBearing\tin ft\tin ft\tin ft\t+ve -ve\tin ft\t+ve -ve\tin ft\tin ft\tin ft\tB\r"
+    IDS_TRAV_HEADER3M       "A\tForward Bearing\tBearing\tBearing\tin m\tin m\tin m\t+ve -ve\tin m\t+ve -ve\tin m\tin m\tin m\tB\r"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_NEWPLOT         "Begins a new plot computations\nNew Plot"
+    ID_TOOLS_CALCULATOR     "Displays the calculator dialog box"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FINDANDREPLACE  "Finds and replaces specified text "
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_NEWBLOCK        "Starts a new block in a parcelation listing\nNew Block"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_POINTID_HEADER      "To"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FIND            "Finds a specified text in the document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_LOCKTHISTRAVERSE 
+                            "Provides Temporary Lock of Current Traverse Table"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_WRITECSV     "Export Table Data To CSV File"
+    ID_TOOLS_               "<User defined tools>\n<User defined tools>"
+END
+
+STRINGTABLE
+BEGIN
+    CG_IDS_TIPOFTHEDAY      "View Properties"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TRAV_DTL            "Traverse module"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

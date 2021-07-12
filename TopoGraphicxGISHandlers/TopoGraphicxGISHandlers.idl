@@ -1,0 +1,69 @@
+// TopoGraphicxGISHandlers.idl : IDL source for TopoGraphicxGISHandlers
+//
+
+// This file will be processed by the MIDL tool to
+// produce the type library (TopoGraphicxGISHandlers.tlb) and marshalling code.
+
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	object,
+	uuid(CDDCC2DD-37A6-4D49-9CF0-E0D3B8903A7E),
+	pointer_default(unique)
+]
+interface IPreview : IUnknown
+{
+};
+
+[
+	object,
+	uuid(795B9C2F-F5FB-44A4-B9CD-0372F4016B57),
+	pointer_default(unique)
+]
+interface IThumbnail : IUnknown
+{
+};
+
+[
+	object,
+	uuid(184DF506-07A4-4C53-B7CB-996A71CB8ED8),
+	pointer_default(unique)
+]
+interface ISearch : IUnknown
+{
+};
+
+[
+	uuid(96457C11-DA0C-4B5D-B0A7-F0138E622077),
+	version(1.0),
+]
+library TopoGraphicxGISHandlersLib
+{
+	importlib("stdole2.tlb");
+	[
+		uuid(33E38790-28B1-4A60-BDBB-9A2DF318C89E)
+	]
+	coclass Preview
+	{
+		[default] interface IPreviewHandler;
+	};
+	[
+		uuid(AC1EAC0F-129C-498B-87AA-9C9773F0CC54)
+	]
+	coclass Thumbnail
+	{
+		[default] interface IThumbnailProvider;
+	};
+	[
+		uuid(3FB1C8AE-CEEF-46E7-BA4D-F3F4049457F6)
+	]
+	coclass Search
+	{
+		[default] interface IFilter;
+	};
+};
+
+import "shobjidl.idl";
+import "thumbcache.idl";
+import "filter.idl";

@@ -1,0 +1,33 @@
+// TPMS.odl : type library source for TPMS.dll
+
+// This file will be processed by the MIDL compiler to produce the
+// type library (TPMS.tlb).
+
+#include "olectl.h"
+[ uuid(29DCD75A-9E0D-11D5-808A-85F9BB6F1062), version(1.0) ]
+library TPMS
+{
+	importlib("stdole32.tlb");
+	importlib("stdole2.tlb");
+
+
+
+	//{{AFX_APPEND_ODL}}
+	//}}AFX_APPEND_ODL}}
+	//  Primary dispatch interface for ExcelAuto
+		
+	[ uuid(BE86E3FC-3CE3-4000-A879-E98C8BD70AE9) ]
+	dispinterface IExcelAuto
+	{
+		properties:
+		methods:
+	};
+
+	//  Class information for ExcelAuto
+
+	[ uuid(F947471F-0F5A-42E1-9D62-21F704F757C0) ]
+	coclass ExcelAuto
+	{
+		[default] dispinterface IExcelAuto;
+	};
+};

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization Culture="en-us" xmlns="http://wixtoolset.org/schemas/v4/wxl">
+	<String Id="YOURLOCID">Your localized string</String>
+  <String Id="filesource">C:\TopoGraphicxGIS20\Release\</String>
+  <String Id="MW5filesource">C:\TopoGraphicxGIS20\Release\Plugins\</String>
+  <String Id="MW5Pluginsource">C:\TopoGraphicxGIS20\bin\x86\Release\Plugins\</String>
+  <String Id="iconsource">C:\TopoGraphicxGIS20\res\</String>
+  <String Id="icosource">C:\TopoGraphicxGIS20\Setup2.1\Binary\</String>
+  <String Id="helpsource">C:\TopoGraphicxGIS20\HelpFiles\</String>
+  <String Id="mfcsource">C:\Windows\System32\</String>
+  <String Id="bmpsource">C:\TopoGraphicxGIS20\HelpFiles\Images\</String>
+  <String Id="stardatasrc">C:\TopoGraphicxGIS20\Release\</String>
+  <String Id="samplefilesource1">C:\Users\KEHINDE ISIJOLA\Documents\</String>
+  <String Id="samplefilesource2">C:\TopoGraphicxGIS20\SampleData\</String>
+  <String Id="MSFlxGrdSource">C:\Windows\System32\</String>
+  <String Id="CustomActionDll">C:\TopoGraphicxGIS20\Setup2.1\</String>
+</WixLocalization>

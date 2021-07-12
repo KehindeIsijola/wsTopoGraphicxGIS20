@@ -1,0 +1,1535 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="3DContourDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="3DContourView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="3DGrapher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Aboutbox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ADDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AlineAdjust.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AltitudeCorrections.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AppComponents.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AsbuiltDetails.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AstroDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AstroFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AstroTypes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AstroView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="calendar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CalendarBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDMap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ChildFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ChildHomeFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Common2CPC.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsultancyComponents.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="contourConrec.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ContourConrecDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ContourConrecView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ContourDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ContourView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ControlProperty.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CorDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomProperties.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DesktopAlertDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DetailProperty.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DFCComponents.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Dib.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FeesDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FeesFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FeesTypes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FeesView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="filenewd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FileView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FolderBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeoReferenceDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GLSurfaceView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="homeieDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="homeieVw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IconComboBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InflationAdjustment.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InputReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InputView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InsPreview.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IpFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LayerObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LegendView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelStatus.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelTypes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="listDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ListFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ListProperty.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ListTypes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ListViews.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LoopProperty.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MSNVisualManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MyPropertyPage1.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MyPropertySheet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OptionDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OutputView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="pageset.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ProductValidation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ProjectComponents.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ProjectPersonnels.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PropertiesViewBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="propset.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="rectdlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SettingOutDetails.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StarDirection.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StarPrediction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StartPage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SunPosition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="tabstop.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Theodolite.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TipDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoGraphicxGIS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoGraphicxGISView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TravSimulation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ViewTree.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WorkspaceBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="XYZCollector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Surfer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoGraphicxGISDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AttributeDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AttributeTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CoorInput.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QueryControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LineStyleMenuItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LineComboBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="myCMFCRibbonButton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BingAPIKey.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QueryBuilder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RegisterSet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CntrItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SrvrItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DatabaseTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CreateShapeFile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ComboItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EditItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EditList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LayerAttribFields.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ShapefileGeometryTypes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ProjectionControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CSpeechReco.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ProjectionSelectionDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="linkitem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ExternalTools.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PointDataInput.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoPadframe.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoPaddoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoPaditem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoPadview.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoPadCntrItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RepDataFormat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RepFormat.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="COCX.cpp" />
+    <ClCompile Include="ProjectionView.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="3DContourDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="3DContourView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="3DData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="3DGrapher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Aboutbox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ADDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AlineAdjust.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AltitudeCorrections.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AppComponents.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AsbuiltDetails.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AstroDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AstroFrame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AstroTypes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AstroView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseException.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="calendar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CalendarBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CDMap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChildFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChildHomeFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Common2CPC.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="comresource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsultancyComponents.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ContourConrec.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ContourConrecDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ContourConrecView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ContourDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ContourView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ControlProperty.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CorDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Corrections.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomProperties.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DesktopAlertDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DetailProperty.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DFCComponents.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Dib.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FeesDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FeesFrame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FeesTypes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FeesView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="filenewd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FileView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FolderBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeoReferenceDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GLSurfaceView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Grapher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="homeieDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="homeieVw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IconComboBox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InflationAdjustment.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InputReader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InputView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InsPreview.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Interpolater.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InverseDist.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IpFrame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Kriging.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LayerObject.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LegendView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelFrame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelStatus.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelTypes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="listDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ListFrame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Listing.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ListProperty.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ListTypes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ListViews.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LoopProperty.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapObject.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Matrix.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MSNVisualManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MyPropertyPage1.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MyPropertySheet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OptionDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OutputView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ProductValidation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ProjectComponents.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ProjectPersonnels.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PropertiesViewBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="propset.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="rectdlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RepCntrItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SettingOutDetails.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StarDirection.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StarPrediction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StartPage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SunPosition.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Surfer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="tabstop.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Theodolite.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TipDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoGraphicxGIS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoGraphicxGISDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoGraphicxGISView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TpSymbols.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TravSimulation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Userdefines.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ViewTree.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WorkspaceBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="XYZCollector.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="pageset.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AttributeDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AttributeTable.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CoorInput.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="QueryControl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LineStyleMenuItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LineComboBox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapPanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MyCMFCRibbonButton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BingAPIKey.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RegisterSet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="QueryBuilder.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CntrItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SrvrItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DatabaseTable.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LayerSourceHelper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CreateShapeFile.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EditList.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ComboItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EditItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LayerAttribFields.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ShapefileGeometryTypes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ProjectionControl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CSpeechReco.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ProjectionSelectionDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="linkitem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ExternalTools.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PointDataInput.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoPadCntrItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoPaddoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoPadframe.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoPaditem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoPadview.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RepDataFormat.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RepFormat.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="COCX.h" />
+    <ClInclude Include="ProjectionView.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\TopoGraphicxGIS.rc2" />
+    <None Include="ReadMe.txt" />
+    <None Include="TopoGraphicxGIS.reg" />
+    <None Include="res\binresou.bin" />
+    <None Include="packages.config" />
+    <None Include="Resources\Thumbs.db">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="ClassDiagram.cd" />
+    <None Include="res\3dgmove.cur">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\delete.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\dynamichelp.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\explore.htm">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="explore.htm">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\explorer.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\explorer_hc.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\fileview.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\fileview_hc.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\flag.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\icon1.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\Home2.avi">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\icons.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\iconss.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\info.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\idb_png2.bin">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\litebulb.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\logo.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\magnify.cur">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\mail.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="..\dev\MapWinGIS\AxInterop.MapWinGIS.dll">
+      <Filter>Source Files\Dll Files</Filter>
+    </None>
+    <None Include="..\dev\MapWinGIS\Interop.MapWinGIS.dll">
+      <Filter>Source Files\Dll Files</Filter>
+    </None>
+    <None Include="res\output_bar.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\OurCompany.htm">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\output_wnd.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\output_wnd_hc.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\pages.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\pages_hc.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\pages_small.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\pages_small_hc.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\pencil.cur">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\properti.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\properties.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\properties_hc.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\properties_wnd.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\properties_wnd_hc.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\RegistrationPage.htm">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\ribbon.mfcribbon-ms">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\ribbon1.mfcribbon-ms">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\ribbon2.mfcribbon-ms">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\sort_hc.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\StartPage.htm">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="..\Users\KEHINDE ISIJOLA\Downloads\Compressed\mapwindow5-02\src\MW5.Tools\Manuals\Template.html">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\TitleGraphics.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\Toolbar256.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\TopoGraphicxGIS.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\TopoGraphicxGISDoc.ico">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\UserDownload.htm">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\UserImages.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\UserList.htm">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\workspace.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\Zooming.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="resource.hm">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="res\menuimages.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\menuimages24.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\menuimages_hc.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\LSToolbar.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </None>
+    <None Include="res\nodrop.cur" />
+    <None Include="cpp.hint">
+      <Filter>Source Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\ActivePlugin.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\add.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\AddLayer.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\AddLayer1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Angle.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Apple.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\calculator.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Camera.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\category2.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\categoryGray.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Caution.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\color_scheme.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\color_scheme1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\ColorWheel.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Copy of Hammer.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Copy.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\delete.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Dice.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Disk.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\down.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\down1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\DropDown.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Error.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\file_close.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\file_new.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\file_saveas.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\FileFolder.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\FileGrid.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\FileImage.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\FileLine.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\FilePoint.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\FilePolygon.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\FolderOpen.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Hammer.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Hammer1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\HammerSmall.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\HammerSmall.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\HammerSmall1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\InactivePlugin.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\info.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Label.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\layer_add.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\layout_zoom_full_extent.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\layout_zoom_in.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\layout_zoom_out.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Legend.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\LinkData.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Logo48.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\map.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\MapWindowLogoPale.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\MapWindowLogoPale1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\MapWinLogo.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\mnuLayerAdd.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\mnuLayerClear.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\NewModel.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\NewModel.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\NewShape.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\NewShapefile.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\NorthArrow.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\PageSetup.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Pan.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\PanMap.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\PluginSubmenu.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\printer.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\printer_icon.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Rectangle.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\redbluearrows.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\refresh.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\refresh1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\reverse.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\reverse2.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\reverse3.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\RunModel.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\save.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\ScaleBar.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\script.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\script1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\select.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\select_all.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\select_none.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\table.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\table_edit.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\table_edit.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\table_edit1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\text.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\up.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\valid.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\zoom.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\zoom_full_extent.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\zoom_in.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\zoom_out.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\zoom1.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\ZoomFullMap.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\ZoomFullView.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\ZoomInMap.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Resources\ZoomOutMap.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\bitmap1.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\bmp00001.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\bmpZoom.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\bmpZoom.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\buttons.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\CogoView.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\coldtool.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\filesmall.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\filesmall.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\filelarge.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\font_bar.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\formatlarge.PNG">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\formatsmall.PNG">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\homelarge.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\homesmall.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\hottoolb.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\hottoolb.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\homeieDoc.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\icons_large.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\internet.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\lineweight.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\list.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\logo6363.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="HelpFiles\Images\Peregun6464.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\mfc\visual c++ 2008 feature pack\drawclient\res\png2.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\PNG_TopoSettings.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\prop24.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Report\res\Reportdoc.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\ribbonicons.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\ribbonicons.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\t9smallBMP.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\TitleGraphics16.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="..\MFC\general\Scribble\res\toolbar.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="Report\res\toolbar.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\toolbar1.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\toolbarlist.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\TopoComputations.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\TopoGraphicsMap.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\TopoGraphicsMap.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\TopoHome.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\wafer.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\writelarge.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\writesmall.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\zoom_too.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\ZoomProject.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\TopoGraphicxGISICON.ico">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\StatusBarImage.PNG">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\filelarge.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\formatlarge.PNG">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\formatsmall.PNG">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\homelarge.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\homesmall.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\lineweight.png">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\main.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\LineStyles.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\MapPreviewPanel.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\DashStyles.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\Toolbar.bmp">
+      <Filter>Header Files\Resources</Filter>
+    </Image>
+    <Image Include="res\main2.bmp">
+      <Filter>Resources</Filter>
+    </Image>
+    <Image Include="res\measuring_tool.bmp">
+      <Filter>Resources</Filter>
+    </Image>
+    <Image Include="res\bitmap_c.bmp" />
+    <Image Include="res\bitmap_e.bmp" />
+    <Image Include="res\bitmap_f.bmp" />
+    <Image Include="res\bmp00004.bmp" />
+    <Image Include="res\bitmap_h.bmp" />
+    <Image Include="res\bitmap_m.bmp" />
+    <Image Include="res\bitmap_u.bmp" />
+    <Image Include="res\bmp00008.bmp" />
+    <Image Include="res\bmp00009.bmp" />
+    <Image Include="res\bmp00003.bmp" />
+    <Image Include="res\bmp00005.bmp" />
+    <Image Include="res\bmp00006.bmp" />
+    <Image Include="res\bmp00007.bmp" />
+    <Image Include="res\TreeViewStateImages.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMeInfo.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="Trans\Release\vc.nativecodeanalysis.all.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{50de2635-6132-4578-90ed-589381d30066}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{9798b11c-ee84-4cd9-981f-91c5338fe9fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Dll Files">
+      <UniqueIdentifier>{33d77685-9478-4ca5-8a53-11a1f9718add}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Resources">
+      <UniqueIdentifier>{f4a83e9c-74ca-4d82-bf05-f3e3bb2ce0d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Properties">
+      <UniqueIdentifier>{45f286c4-3570-4cfc-bec7-4616e6ebbf85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{c4963430-a0f6-46a4-81f0-24e1aa4324ac}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="TopoGraphicxGIS.rc" />
+  </ItemGroup>
+</Project>

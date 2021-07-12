@@ -1,0 +1,55 @@
+.topic HIDC_COLTOPRINT1
+Select this button to print column one in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT10                   
+Select this button to print column ten in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT11                   
+Select this button to print column eleven in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT12                   
+Select this button to print column twelve in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT13                   
+Select this button to print column thirteen in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT14                   
+Select this button to print column fourteen in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT15                   
+Select this button to print column fifteen in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT2                    
+Select this button to print column two in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT3                    
+Select this button to print column three in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT4                    
+Select this button to print column four in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT5                    
+Select this button to print column five in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT6                    
+Select this button to print column six in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT7                    
+Select this button to print column seven in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT8                    
+Select this button to print column eight in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_COLTOPRINT9                    
+Select this button to print column nine in the tabular form. The selection is saved with the document.
+                     
+.topic HIDC_FOOTER1                       
+Click this button for a Dialog Box to select first page footer items to include in the printed document of the tabular form. The selection is saved with the document.                    
+.topic HIDC_FOOTER2                        
+Click this button for a Dialog Box to select footer items for all pages to include in the printed document of the tabular form. The selection is saved with the document.
+
+.topic HIDC_HEADER1                       
+Click this button for a Dialog Box to select first page header items to include in the printed document of the tabular form. The selection is saved with the document.
+
+.topic HIDC_HEADER2                        
+Click this button for a Dialog Box to select header items for all pages to include in the printed document of the tabular form. The selection is saved with the document.                    

@@ -1,0 +1,23 @@
+HKCR
+{
+	NoRemove CLSID
+	{
+		ForceRemove {98015540-86d5-48c6-b304-c349a5b601f7} = s 'Thumbnail Handler Class'
+		{
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+			TypeLib = s '{944e55e7-a52d-488b-9520-a717925a7c90}'
+			Version = s '1.0'
+		}
+	}
+
+	NoRemove .tGIS
+	{
+		NoRemove ShellEx
+		{
+			ForceRemove {E357FCCD-A995-4576-B01F-234630154E96} = s '{98015540-86d5-48c6-b304-c349a5b601f7}'
+		}
+	}
+}

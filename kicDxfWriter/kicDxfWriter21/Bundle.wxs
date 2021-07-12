@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+    xmlns:bal="http://wixtoolset.org/schemas/v4/wxs/bal"
+    xmlns:util="http://wixtoolset.org/schemas/v4/wxs/util"
+    xmlns:netfx="http://wixtoolset.org/schemas/v4/wxs/netfx">
+    
+    <Bundle Name="kicDxfWriter Survey Software 2.1"
+            Version="2.0.0.0"
+                Manufacturer="!(loc.Manufacturer)"
+                HelpTelephone="!(loc.HelpPhone)"
+                HelpUrl="!(loc.HelpUrl)"
+                UpdateUrl="!(loc.UpdateUrl)"
+                AboutUrl="!(loc.AboutUrl)"
+                IconSourceFile ="!(loc.IconSource)"
+                UpgradeCode="77381432-6e62-4c6e-96e4-84b5f49ee48c">
+
+        <BootstrapperApplicationRef   Id="WixStandardBootstrapperApplication.RtfLicense">
+            <bal:WixStandardBootstrapperApplication
+              LicenseFile="Licensefile.rtf" LogoFile="Peregun6464.png"/>
+        </BootstrapperApplicationRef>
+
+        <Chain>
+            <PackageGroupRef Id="NetFx46Redist"/>
+            <!-- TODO: Define the list of chained packages. -->
+            <!-- <MsiPackage SourceFile="path\to\your.msi" /> -->
+            <MsiPackage SourceFile="!(loc.TargetPath)SetupDxfWriter.msi" 
+            Vital="yes" Visible="no" />
+        </Chain>
+    </Bundle>
+</Wix>

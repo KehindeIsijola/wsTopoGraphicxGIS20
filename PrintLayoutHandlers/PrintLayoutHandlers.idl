@@ -1,0 +1,35 @@
+// PrintLayoutHandlers.idl : IDL source for PrintLayoutHandlers
+//
+
+// This file will be processed by the MIDL tool to
+// produce the type library (PrintLayoutHandlers.tlb) and marshalling code.
+
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	object,
+	uuid(111b6968-6ac6-49e4-aa4a-67da10066f22),
+	pointer_default(unique)
+]
+interface IPreview : IUnknown
+{
+};
+
+[
+	uuid(69e34bf1-44d2-49c7-8440-980d4b2e76cd),
+	version(1.0),
+]
+library PrintLayoutHandlersLib
+{
+	importlib("stdole2.tlb");
+	[
+		uuid(17234b90-c5e9-4c8b-ba91-2e83d326d893)
+	]
+	coclass Preview
+	{
+		[default] interface IPreviewHandler;
+	};
+};
+
+import "shobjidl.idl";

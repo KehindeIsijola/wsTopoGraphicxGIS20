@@ -1,0 +1,1089 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Components">
+      <UniqueIdentifier>{2facadb5-d0f2-48c6-a9f4-05e46b45030c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Components\CategoriesControl">
+      <UniqueIdentifier>{acb7c4f8-7ef4-45c6-92bc-0dfa51b9382f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Components\Legend">
+      <UniqueIdentifier>{f2315c56-3286-4436-8adf-5208ccf2bf49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Drawing">
+      <UniqueIdentifier>{f5599389-e133-488f-9c70-4640dcbe1a74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Geometries">
+      <UniqueIdentifier>{2804bcf0-49d7-42f0-a632-a919fd5e9761}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Forms">
+      <UniqueIdentifier>{c62f86bf-342a-4cd0-8d48-ba25c75503e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Layout">
+      <UniqueIdentifier>{934d5949-4fff-4f09-8547-0e0ad232703a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Layout\Components">
+      <UniqueIdentifier>{c4dc7094-8892-4169-a111-d6d4b0dcd0bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Layout\Elements">
+      <UniqueIdentifier>{bbf5de87-bdb3-420f-a459-44b504b61a52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Map">
+      <UniqueIdentifier>{c55d86da-13a0-44e4-aeb6-6eaaa2d4d3ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main">
+      <UniqueIdentifier>{53cc5ed3-a806-470b-8b66-69d5f2270bba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Components\GradientControls">
+      <UniqueIdentifier>{05a7dc8f-a470-4a51-bb79-d5b888895512}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Components\ColorControls">
+      <UniqueIdentifier>{487d85f0-c0ed-42ad-a980-8eb25e8e4e9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Map\MapTools">
+      <UniqueIdentifier>{7896afcf-6727-4970-a774-2b99f337a730}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Map\Components">
+      <UniqueIdentifier>{d9f33d9b-0594-4f2a-b299-4d12ddd04df5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Map\Drawing">
+      <UniqueIdentifier>{3c65ba9e-643b-4ac4-a224-ee8b76e4c962}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Map\Drawing\Labels">
+      <UniqueIdentifier>{04447818-b7b0-4787-9951-003736b54a22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Map\Drawing\Vectors">
+      <UniqueIdentifier>{32a5445a-c94b-4397-ad5a-45cce41c8d35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\EventArguments">
+      <UniqueIdentifier>{715cb38f-cc0b-4427-828e-152ba0eec428}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{3fcb1165-235f-47c8-8c8c-98211ed3d1ed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Projections">
+      <UniqueIdentifier>{3ce4095e-ba37-4561-a591-97408d445a94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Forms\Editors">
+      <UniqueIdentifier>{9d254193-536f-40f8-8447-ccac6377139e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Projections\Transforms">
+      <UniqueIdentifier>{2042813f-b2f1-4343-bf93-806ba4aaa7d8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Serializaion">
+      <UniqueIdentifier>{80a25765-a7cf-4181-b405-d7e313bd9648}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Geometries\ExtensionMethods">
+      <UniqueIdentifier>{d2e08bf7-743f-4459-91cd-6ce0a2feb93f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis">
+      <UniqueIdentifier>{32e0e915-68f2-46d7-9d3a-6273383e4798}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis\Topology">
+      <UniqueIdentifier>{aa6ababb-8607-4d55-89fd-c78993d12782}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis\Topology\Operation">
+      <UniqueIdentifier>{ba1db2dd-cf97-4b86-a026-be835858ea57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis\Topology\Operation\Distance">
+      <UniqueIdentifier>{0cdadd97-1bad-44f1-aca4-a14bf0d3d59d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis\Topology\Algorithm">
+      <UniqueIdentifier>{3a2e76ac-22fa-4b03-8854-f201cc70d0c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis\Topology\Utilities">
+      <UniqueIdentifier>{efc443de-20d2-44b5-9882-cf1c6245cdfd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis\Topology\GeometryGraph">
+      <UniqueIdentifier>{5e3f2125-84b8-4402-853a-ae2b6925ed90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis\Topology\Index">
+      <UniqueIdentifier>{c1a414f8-ad00-4b92-ac6d-3f5b75edabf5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis\Topology\Index\Quadtree">
+      <UniqueIdentifier>{148efc88-cd1d-4f2e-a763-be419de0b5f3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="PrintLayoutControl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\floating_point_to_integer.h">
+      <Filter>Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\LayoutEnums.h">
+      <Filter>Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\stringhelper.h">
+      <Filter>Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\tangible_event.h">
+      <Filter>Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\tangible_filesystem.h">
+      <Filter>Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Components\LayoutDocToolStrip.h">
+      <Filter>Layout\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Components\LayoutInsertToolStrip.h">
+      <Filter>Layout\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Components\LayoutListBox.h">
+      <Filter>Layout\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Components\LayoutMapToolStrip.h">
+      <Filter>Layout\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Components\LayoutMenuStrip.h">
+      <Filter>Layout\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Components\LayoutPropertyGrid.h">
+      <Filter>Layout\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Components\LayoutZoomToolStrip.h">
+      <Filter>Layout\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Components\MapWrapper.h">
+      <Filter>Layout\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Elements\LayoutBitmap.h">
+      <Filter>Layout\Elements</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Elements\LayoutElement.h">
+      <Filter>Layout\Elements</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Elements\LayoutLegend.h">
+      <Filter>Layout\Elements</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Elements\LayoutMap.h">
+      <Filter>Layout\Elements</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Elements\LayoutNorthArrow.h">
+      <Filter>Layout\Elements</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Elements\LayoutRectangle.h">
+      <Filter>Layout\Elements</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Elements\LayoutScaleBar.h">
+      <Filter>Layout\Elements</Filter>
+    </ClInclude>
+    <ClInclude Include="Layouts\Elements\LayoutText.h">
+      <Filter>Layout\Elements</Filter>
+    </ClInclude>
+    <ClInclude Include="Forms\PageSetupForm.h">
+      <Filter>Forms</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\CategoryControls\TabColorControl.h">
+      <Filter>Components\CategoriesControl</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\ColorControls\ColorButton.h">
+      <Filter>Components\ColorControls</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\Legend\Group.h">
+      <Filter>Components\Legend</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\Legend\IGroup.h">
+      <Filter>Components\Legend</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\Legend\ILegend.h">
+      <Filter>Components\Legend</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\Legend\ILegendHandler.h">
+      <Filter>Components\Legend</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\Legend\Legend.h">
+      <Filter>Components\Legend</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\Legend\DrawLegendItemArgs.h">
+      <Filter>Components\Legend</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\Category.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\CopyBase.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\Descriptor.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\DrawArgs.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\Enums.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\Group.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\IFrame.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\ILabel.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\ILabelContainer.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\ILayer.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\ILayerCollection.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\ILegendItem.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\IMatchable.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\IProj.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\Layer.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\LayerCollection.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\LayerFrame.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\Position2D.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\ScaleModes.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\Coordinate.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\CoordinateF.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\Enums.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\Envelope.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\LinearRing.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\LineSegment.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\LineString.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\Location.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\Point.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\ChunkEventArgs.h">
+      <Filter>Map</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\MapTools\GeoMouseArgs.h">
+      <Filter>Map\MapTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\MapTools\IMapFunction.h">
+      <Filter>Map\MapTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\MapTools\LabelSelectFunction.h">
+      <Filter>Map\MapTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\MapTools\MapFunction.h">
+      <Filter>Map\MapTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\MapTools\PanFunction.h">
+      <Filter>Map\MapTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\MapTools\SelectFunction.h">
+      <Filter>Map\MapTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\MapTools\ZoomFunction.h">
+      <Filter>Map\MapTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Components\IMap.h">
+      <Filter>Map\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Components\Map.h">
+      <Filter>Map\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Components\PluginManager.h">
+      <Filter>Map\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\IMapFrame.h">
+      <Filter>Map\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\IMapGroup.h">
+      <Filter>Map\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\IMapLayerCollection.h">
+      <Filter>Map\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\MapDrawArgs.h">
+      <Filter>Map\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\MapFrame.h">
+      <Filter>Map\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\MapGroup.h">
+      <Filter>Map\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\MapLayerCollection.h">
+      <Filter>Map\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\Labels\MapLabelLayer.h">
+      <Filter>Map\Drawing\Labels</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\Vectors\ClipArgs.h">
+      <Filter>Map\Drawing\Vectors</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\Vectors\IMapFeatureLayer.h">
+      <Filter>Map\Drawing\Vectors</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\Vectors\MapPointLayer.h">
+      <Filter>Map\Drawing\Vectors</Filter>
+    </ClInclude>
+    <ClInclude Include="Main\EventArguments\LayerEventArgs.h">
+      <Filter>Main\EventArguments</Filter>
+    </ClInclude>
+    <ClInclude Include="Main\ChangeEventList.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Main\IChangeEventList.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Main\IParentItem.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Main\IProgHandler.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Main\Global.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\ProjectionInfo.h">
+      <Filter>Projections</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\LegendItem.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Data\IDataSet.h">
+      <Filter>Data</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\ISelectable.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\IRenderable.h">
+      <Filter>Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="TopoImages.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\GradientControls\GradientSlider.h">
+      <Filter>Components\GradientControls</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\GradientControls\HueHandle.h">
+      <Filter>Components\GradientControls</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\GradientControls\HueSlider.h">
+      <Filter>Components\GradientControls</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\GradientControls\RoundedHandle.h">
+      <Filter>Components\GradientControls</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\GradientControls\TwoColorHandle.h">
+      <Filter>Components\GradientControls</Filter>
+    </ClInclude>
+    <ClInclude Include="Components\GradientControls\TwoColorSlider.h">
+      <Filter>Components\GradientControls</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\GeographicInfo.h">
+      <Filter>Projections</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\AngularUnit.h">
+      <Filter>Projections</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\Datum.h">
+      <Filter>Projections</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\Meridian.h">
+      <Filter>Projections</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\DatumTypes.h">
+      <Filter>Projections</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\IEsriString.h">
+      <Filter>Projections</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\Proj4Datums.h">
+      <Filter>Projections</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\Spheroid.h">
+      <Filter>Projections</Filter>
+    </ClInclude>
+    <ClInclude Include="Forms\Editors\LayoutMapEditor.h">
+      <Filter>Forms\Editors</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\Transforms\TransformManager.h">
+      <Filter>Projections\Transforms</Filter>
+    </ClInclude>
+    <ClInclude Include="Projections\Transforms\ITransform.h">
+      <Filter>Projections\Transforms</Filter>
+    </ClInclude>
+    <ClInclude Include="Serialization\SerializationFormatter.h">
+      <Filter>Serializaion</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\ExtensionMethods\InsufficientDimensionsException.h">
+      <Filter>Geometries\ExtensionMethods</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\IMapLayer.h">
+      <Filter>Map\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Drawing\Vectors\IFeatureLayer.h">
+      <Filter>Map\Drawing\Vectors</Filter>
+    </ClInclude>
+    <ClInclude Include="Map\Drawing\MapArgs.h">
+      <Filter>Map\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\Geometry.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\GeometryFactory.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Operation\Distance\DistanceOp.h">
+      <Filter>Analysis\Topology\Operation\Distance</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Operation\Distance\GeometryLocation.h">
+      <Filter>Analysis\Topology\Operation\Distance</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Algorithm\PointLocator.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Algorithm\CGAlgorithms.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Algorithm\LineIntersector.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Algorithm\RobustDeterminant.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Algorithm\RobustLineIntersector.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Algorithm\IntersectionTypes.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Algorithm\HCoordinate.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Algorithm\NotRepresentableException.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Utilities\Assert.h">
+      <Filter>Analysis\Topology\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\GeometryGraph.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\PlanarGraph.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\DirectedEdge.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\DirectedEdgeStar.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\Edge.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\EdgeEnd.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\Label.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\Node.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\NodeFactory.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\NodeMap.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\QuadrantOp.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\Position.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\TopologyLocation.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\GraphComponent.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\EdgeEndStar.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Algorithm\SimplePointInAreaLocator.h">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\GeometryGraph\EdgeList.h">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\Quadtree.h">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\Root.h">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\NodeBase.h">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\IntervalSize.h">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\DoubleBits.h">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Utilities\HexConverter.h">
+      <Filter>Analysis\Topology\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\Node.h">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\Key.h">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\ISpatialIndex.h">
+      <Filter>Analysis\Topology\Index</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\IIndexVisitor.h">
+      <Filter>Analysis\Topology\Index</Filter>
+    </ClInclude>
+    <ClInclude Include="Analysis\Topology\Index\IItemVisitor.h">
+      <Filter>Analysis\Topology\Index</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\GeometryCollectionEnumerator.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometries\GeometryCollection.h">
+      <Filter>Geometries</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="PrintLayoutControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AssemblyInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\LayoutEnums.cpp">
+      <Filter>Layout</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Components\LayoutDocToolStrip.cpp">
+      <Filter>Layout\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Components\LayoutInsertToolStrip.cpp">
+      <Filter>Layout\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Components\LayoutListBox.cpp">
+      <Filter>Layout\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Components\LayoutMapToolStrip.cpp">
+      <Filter>Layout\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Components\LayoutMenuStrip.cpp">
+      <Filter>Layout\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Components\LayoutPropertyGrid.cpp">
+      <Filter>Layout\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Components\LayoutZoomToolStrip.cpp">
+      <Filter>Layout\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Components\MapWrapper.cpp">
+      <Filter>Layout\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Elements\LayoutBitmap.cpp">
+      <Filter>Layout\Elements</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Elements\LayoutElement.cpp">
+      <Filter>Layout\Elements</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Elements\LayoutLegend.cpp">
+      <Filter>Layout\Elements</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Elements\LayoutMap.cpp">
+      <Filter>Layout\Elements</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Elements\LayoutNorthArrow.cpp">
+      <Filter>Layout\Elements</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Elements\LayoutRectangle.cpp">
+      <Filter>Layout\Elements</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Elements\LayoutScaleBar.cpp">
+      <Filter>Layout\Elements</Filter>
+    </ClCompile>
+    <ClCompile Include="Layouts\Elements\LayoutText.cpp">
+      <Filter>Layout\Elements</Filter>
+    </ClCompile>
+    <ClCompile Include="Forms\PageSetupForm.cpp">
+      <Filter>Forms</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\CategoryControls\TabColorControl.cpp">
+      <Filter>Components\CategoriesControl</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\ColorControls\ColorButton.cpp">
+      <Filter>Components\ColorControls</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\Legend\Group.cpp">
+      <Filter>Components\Legend</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\Legend\IGroup.cpp">
+      <Filter>Components\Legend</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\Legend\ILegend.cpp">
+      <Filter>Components\Legend</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\Legend\ILegendHandler.cpp">
+      <Filter>Components\Legend</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\Legend\Legend.cpp">
+      <Filter>Components\Legend</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\Legend\DrawLegendItemArgs.cpp">
+      <Filter>Components\Legend</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\Category.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\CopyBase.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\Descriptor.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\DrawArgs.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\Enums.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\Group.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\IFrame.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\ILabel.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\ILabelContainer.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\ILayer.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\ILayerCollection.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\ILegendItem.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\IMatchable.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\IProj.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\Layer.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\LayerCollection.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\LayerFrame.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\Position2D.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\ScaleModes.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\Coordinate.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\CoordinateF.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\Enums.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\Envelope.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\LinearRing.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\LineSegment.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\LineString.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\Location.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\Point.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\ChunkEventArgs.cpp">
+      <Filter>Map</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\MapTools\GeoMouseArgs.cpp">
+      <Filter>Map\MapTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\MapTools\IMapFunction.cpp">
+      <Filter>Map\MapTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\MapTools\LabelSelectFunction.cpp">
+      <Filter>Map\MapTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\MapTools\MapFunction.cpp">
+      <Filter>Map\MapTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\MapTools\PanFunction.cpp">
+      <Filter>Map\MapTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\MapTools\SelectFunction.cpp">
+      <Filter>Map\MapTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\MapTools\ZoomFunction.cpp">
+      <Filter>Map\MapTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Components\IMap.cpp">
+      <Filter>Map\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Components\Map.cpp">
+      <Filter>Map\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Components\PluginManager.cpp">
+      <Filter>Map\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\IMapFrame.cpp">
+      <Filter>Map\Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\IMapGroup.cpp">
+      <Filter>Map\Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\IMapLayerCollection.cpp">
+      <Filter>Map\Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\MapDrawArgs.cpp">
+      <Filter>Map\Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\MapFrame.cpp">
+      <Filter>Map\Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\MapGroup.cpp">
+      <Filter>Map\Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\MapLayerCollection.cpp">
+      <Filter>Map\Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\Labels\MapLabelLayer.cpp">
+      <Filter>Map\Drawing\Labels</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\Vectors\ClipArgs.cpp">
+      <Filter>Map\Drawing\Vectors</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\Vectors\IMapFeatureLayer.cpp">
+      <Filter>Map\Drawing\Vectors</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\Vectors\MapPointLayer.cpp">
+      <Filter>Map\Drawing\Vectors</Filter>
+    </ClCompile>
+    <ClCompile Include="Main\EventArguments\LayerEventArgs.cpp">
+      <Filter>Main\EventArguments</Filter>
+    </ClCompile>
+    <ClCompile Include="Main\ChangeEventList.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Main\IChangeEventList.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Main\IParentItem.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Main\IProgHandler.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Main\Global.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\ProjectionInfo.cpp">
+      <Filter>Projections</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\LegendItem.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Data\IDataSet.cpp">
+      <Filter>Data</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\ISelectable.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\IRenderable.cpp">
+      <Filter>Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="TopoImages.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\GradientControls\GradientSlider.cpp">
+      <Filter>Components\GradientControls</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\GradientControls\HueHandle.cpp">
+      <Filter>Components\GradientControls</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\GradientControls\HueSlider.cpp">
+      <Filter>Components\GradientControls</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\GradientControls\RoundedHandle.cpp">
+      <Filter>Components\GradientControls</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\GradientControls\TwoColorHandle.cpp">
+      <Filter>Components\GradientControls</Filter>
+    </ClCompile>
+    <ClCompile Include="Components\GradientControls\TwoColorSlider.cpp">
+      <Filter>Components\GradientControls</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\GeographicInfo.cpp">
+      <Filter>Projections</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\AngularUnit.cpp">
+      <Filter>Projections</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\Datum.cpp">
+      <Filter>Projections</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\Meridian.cpp">
+      <Filter>Projections</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\DatumTypes.cpp">
+      <Filter>Projections</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\IEsriString.cpp">
+      <Filter>Projections</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\Proj4Datums.cpp">
+      <Filter>Projections</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\Spheroid.cpp">
+      <Filter>Projections</Filter>
+    </ClCompile>
+    <ClCompile Include="Forms\Editors\LayoutMapEditor.cpp">
+      <Filter>Forms\Editors</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\Transforms\TransformManager.cpp">
+      <Filter>Projections\Transforms</Filter>
+    </ClCompile>
+    <ClCompile Include="Projections\Transforms\ITransform.cpp">
+      <Filter>Projections\Transforms</Filter>
+    </ClCompile>
+    <ClCompile Include="Serialization\SerializationFormatter.cpp">
+      <Filter>Serializaion</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\ExtensionMethods\InsufficientDimensionsException.cpp">
+      <Filter>Geometries\ExtensionMethods</Filter>
+    </ClCompile>
+    <ClCompile Include="Drawing\Vectors\IFeatureLayer.cpp">
+      <Filter>Map\Drawing\Vectors</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\MapArgs.cpp">
+      <Filter>Map\Drawing</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\Geometry.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\GeometryFactory.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Operation\Distance\DistanceOp.cpp">
+      <Filter>Analysis\Topology\Operation\Distance</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Operation\Distance\GeometryLocation.cpp">
+      <Filter>Analysis\Topology\Operation\Distance</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Algorithm\PointLocator.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Algorithm\CGAlgorithms.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Algorithm\LineIntersector.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Algorithm\RobustDeterminant.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Algorithm\RobustLineIntersector.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Algorithm\IntersectionTypes.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Algorithm\HCoordinate.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Algorithm\NotRepresentableException.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Utilities\Assert.cpp">
+      <Filter>Analysis\Topology\Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\GeometryGraph.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\PlanarGraph.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\DirectedEdge.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\DirectedEdgeStar.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\Edge.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\EdgeEnd.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\Label.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\Node.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\NodeFactory.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\NodeMap.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\QuadrantOp.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\Position.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\TopologyLocation.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\GraphComponent.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\EdgeEndStar.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Algorithm\SimplePointInAreaLocator.cpp">
+      <Filter>Analysis\Topology\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\GeometryGraph\EdgeList.cpp">
+      <Filter>Analysis\Topology\GeometryGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\Quadtree.cpp">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\Root.cpp">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\NodeBase.cpp">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\IntervalSize.cpp">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\DoubleBits.cpp">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Utilities\HexConverter.cpp">
+      <Filter>Analysis\Topology\Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\Node.cpp">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\Key.cpp">
+      <Filter>Analysis\Topology\Index\Quadtree</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\ISpatialIndex.cpp">
+      <Filter>Analysis\Topology\Index</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\IIndexVisitor.cpp">
+      <Filter>Analysis\Topology\Index</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis\Topology\Index\IItemVisitor.cpp">
+      <Filter>Analysis\Topology\Index</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\GeometryCollectionEnumerator.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometries\GeometryCollection.cpp">
+      <Filter>Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="Map\Drawing\IMapLayer.cpp">
+      <Filter>Map\Drawing</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="app.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="app.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Layouts\Components\LayoutControl.resx">
+      <Filter>Layout\Components</Filter>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintLayoutControl.resx">
+      <Filter>Header Files</Filter>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

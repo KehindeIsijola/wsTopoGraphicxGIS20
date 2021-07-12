@@ -1,0 +1,7 @@
+; Level.def : Declares the module parameters for the DLL.
+
+LIBRARY      "Level"
+;DESCRIPTION  'Level Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here

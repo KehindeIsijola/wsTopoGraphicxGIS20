@@ -1,0 +1,152 @@
+﻿#pragma once
+
+#include <any>
+#include "tangible_event.h"
+
+//********************************************************************************************************
+// Product Name: MapWindow.dll Alpha
+// Description:  The core libraries for the MapWindow 6.0 project.
+//
+//********************************************************************************************************
+// The contents of this file are subject to the Mozilla Public License Version 1.1 (the "License"); 
+// you may not use this file except in compliance with the License. You may obtain a copy of the License at 
+// http://www.mozilla.org/MPL/ 
+//
+// Software distributed under the License is distributed on an "AS IS" basis, WITHOUT WARRANTY OF 
+// ANY KIND, either expressed or implied. See the License for the specificlanguage governing rights and 
+// limitations under the License. 
+//
+// The Original Code is MapWindow.dll
+//
+// The Initial Developer of this Original Code is Ted Dunsford. Created in Fall 2007.
+// 
+// Contributor(s): (Open source contributors should list themselves and their modifications here). 
+//
+//********************************************************************************************************
+using namespace MapWindow::Drawing;
+namespace MapWindow
+{
+	namespace Forms
+	{
+
+
+		/// <summary>
+		/// A Dialog that can be useful for showing properties
+		/// </summary>
+		class PropertyDialog : public System::Windows::Forms::Form
+		{
+
+	//		#region Private Variables
+
+
+		private:
+			IWindowsFormsEditorService *_dialogProvider;
+
+			// Designer variables
+			System::Windows::Forms::PropertyGrid *propertyGrid1;
+			System::Windows::Forms::Button *cmdOK;
+			System::Windows::Forms::Button *cmdCancel;
+			System::Windows::Forms::Button *cmdApply;
+
+
+			/// <summary>
+			/// Required designer variable.
+			/// </summary>
+			System::ComponentModel::IContainer *components = nullptr;
+
+	//		#endregion
+
+	//		#region Constructors
+
+			/// <summary>
+			/// This creates a new instance of the Dialog
+			/// </summary>
+		public:
+			virtual ~PropertyDialog()
+			{
+				this->Dispose(true);
+
+				delete _dialogProvider;
+				delete propertyGrid1;
+				delete cmdOK;
+				delete cmdCancel;
+				delete cmdApply;
+				delete components;
+			}
+
+			PropertyDialog();
+
+			/// <summary>
+			/// This creates a new instance of the Dialog
+			/// </summary>
+			/// <param name="dialogProvider">A Dialog provider... this doesn't seem to do anything yet</param>
+			PropertyDialog(IWindowsFormsEditorService *dialogProvider);
+
+
+
+
+
+	//		#endregion
+
+	//		#region Windows Form Designer generated code
+
+			/// <summary>
+			/// Required method for Designer support - do not modify
+			/// the contents of this method with the code editor.
+			/// </summary>
+		private:
+			void InitializeComponent();
+
+	//		#endregion
+
+	//		#region Properties
+
+			/// <summary>
+			/// This provides access to the property grid on this dialog
+			/// </summary>
+		public:
+			PropertyGrid *getPropertyGrid() const;
+			void setPropertyGrid(PropertyGrid *value);
+
+	//		#endregion
+
+	//		#region Events
+
+			/// <summary>
+			/// This event occurs when someone presses the apply button
+			/// </summary>
+			TangibleEvent<EventHandler> *ChangesApplied = new TangibleEvent<EventHandler>();
+
+			/// <summary>
+			/// Fires the ChangesApplied event
+			/// </summary>
+		protected:
+			virtual void OnChangesApplied();
+
+	//		#endregion
+
+	//		#region EventHandlers
+
+
+		private:
+			void cmdApply_click(std::any sender, EventArgs *e);
+
+			void cmdOK_click(std::any sender, EventArgs *e);
+
+			void cmdCancel_click(std::any sender, EventArgs *e);
+
+	//		#endregion
+
+	//		#region Private Functions
+
+			/// <summary>
+			/// Clean up any resources being used.
+			/// </summary>
+			/// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+			void Dispose(bool disposing);
+
+	//		#endregion
+
+		};
+	}
+}

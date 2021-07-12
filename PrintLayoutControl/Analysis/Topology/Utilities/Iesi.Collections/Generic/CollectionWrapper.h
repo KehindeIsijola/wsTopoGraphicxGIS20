@@ -1,0 +1,148 @@
+﻿#pragma once
+
+#include "EnumerableWrapper.h"
+
+//********************************************************************************************************
+// Product Name: MapWindow.dll Alpha
+// Description:  The basic module for MapWindow version 6.0
+//********************************************************************************************************
+// The contents of this file are subject to the Mozilla Public License Version 1.1 (the "License"); 
+// you may not use this file except in compliance with the License. You may obtain a copy of the License at 
+// http://www.mozilla.org/MPL/  Alternately, you can access an earlier version of this content from
+// the Net Topology Suite, which is protected by the GNU Lesser Public License
+// http://www.gnu.org/licenses/lgpl.html and the sourcecode for the Net Topology Suite
+// can be obtained here: http://sourceforge.net/projects/nts.
+//
+// Software distributed under the License is distributed on an "AS IS" basis, WITHOUT WARRANTY OF 
+// ANY KIND, either expressed or implied. See the License for the specificlanguage governing rights and 
+// limitations under the License. 
+//
+// The Original Code is from the Net Topology Suite
+//
+// The Initial Developer to integrate this code into MapWindow 6.0 is Ted Dunsford.
+// 
+// Contributor(s): (Open source contributors should list themselves and their modifications here). 
+//
+//********************************************************************************************************
+using namespace System;
+using namespace System::Collections::Generic;
+using namespace System::Collections;
+using namespace System::Text;
+
+namespace Iesi
+{
+	namespace Collections
+	{
+		namespace Generic
+		{
+			/// <summary>
+			/// Generic Collection wrapper
+			/// </summary>
+			/// <typeparam name="T"></typeparam>
+			generic<typename T>
+			public ref class CollectionWrapper : EnumerableWrapper<T>, ICollection<T>
+			{
+			private:
+				ICollection ^innerCollection;
+
+				/// <summary>
+				/// Constructor for CollectionWrapper
+				/// </summary>
+				/// <param name="toWrap">The Collection to Wrap</param>
+			public:
+				CollectionWrapper(ICollection ^toWrap) : EnumerableWrapper<T>(toWrap)
+				{
+					this->innerCollection = toWrap;
+				}
+
+
+				#pragma region ICollection<T> Members
+
+				/// <summary>
+				/// Throws a readonly exception
+				/// </summary>
+				/// <param name="item"></param>
+				virtual void Add(T item) sealed
+				{
+					ThrowReadOnlyException();
+				}
+
+				/// <summary>
+				///  Throws a readonly exception
+				/// </summary>
+				virtual void Clear() sealed
+				{
+					ThrowReadOnlyException();
+				}
+
+				/// <summary>
+				/// Returns a boolean that is true if this collection contains item
+				/// </summary>
+				/// <param name="item">The item to test</param>
+				/// <returns>A Boolean that is true if this collection contains item</returns>
+				virtual bool Contains(T item) sealed
+				{
+					for each (Object ^o in innerCollection)
+					{
+						if (safe_cast<Object^>(item) == o)
+						{
+							return true;
+						}
+					}
+					return false;
+				}
+
+				/// <summary>
+				/// Copies all the members of array to this set
+				/// </summary>
+				/// <param name="array">The array to copy</param>
+				/// <param name="arrayIndex">The index with which to start copying</param>
+				virtual void CopyTo(array<T> ^array_Renamed, int arrayIndex) sealed
+				{
+					innerCollection->CopyTo(array_Renamed, arrayIndex);
+				}
+
+				/// <summary>
+				/// The integer count
+				/// </summary>
+				property int Count
+				{
+					virtual int get() sealed
+					{
+						return innerCollection->Count;
+					}
+				}
+
+				/// <summary>
+				/// Always returns True
+				/// </summary>
+				property bool IsReadOnly
+				{
+					virtual bool get() sealed
+					{
+						return true; //always return true since the old ICollection does not support mutation
+					}
+				}
+
+				/// <summary>
+				/// Throws a readonly exception
+				/// </summary>
+				/// <param name="item"></param>
+				/// <returns></returns>
+				virtual bool Remove(T item) sealed
+				{
+					return ThrowReadOnlyException();
+				}
+
+				#pragma endregion
+
+			private:
+				bool ThrowReadOnlyException()
+				{
+					throw gcnew NotSupportedException("The ICollection is read-only.");
+
+				}
+			};
+		}
+	}
+}

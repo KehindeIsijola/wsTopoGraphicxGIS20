@@ -1,0 +1,47 @@
+.topic HIDD_DLG_TABLEFMT
+This is the tabular form culumn control dialog box. The column defined by the user is saved into the document.
+
+.topic HIDC_SLIDER1
+Slide or click on this window to set new column width for  the Fro Station (A) column in the tabular form. Minimum position collapses this column, it is then hidden from view.The width set  will be saved with the tabular form document. 
+
+.topic HIDC_SLIDER2
+Slide or click on this window to set new column width for  the bearings, and angles column in the tabular form. Minimum position collapses this column, it is then hidden from view. The column width set  will be saved with the tabular form document. 
+
+.topic HIDC_SLIDER3
+Slide or click on this window to set new column width for the correction to bearings column in the tabular form. Minimum position collapses this column, it is then hidden from view.The width set  will be saved with the tabular form document.
+ 
+.topic HIDC_SLIDER4
+Slide or click on this window to set new column width for  the corrected bearings column in the tabular form. Minimum position collapses this column, it is then hidden from view.The width set  will be saved with the tabular form document.
+ 
+.topic HIDC_SLIDER5
+Slide or click on this window to set new column width for  the delta easting column in the tabular form. Minimum position collapses this column, it is then hidden from view.The width set  will be saved with the tabular form document.
+ 
+.topic HIDC_SLIDER6
+Slide or click on this window to set new column width for the delta northing column in the tabular form. Minimum position collapses this column, it is then hidden from view.The width set  will be saved with the tabular form document.
+ 
+.topic HIDC_SLIDER7
+Slide or click on this window to set new column width for the easting coordinate column in the tabular form. Minimum position collapses this column, it is then hidden from view. The width set  will be saved with the tabular form document.
+ 
+.topic HIDC_SLIDER8
+Slide or click on this window to set new column width for  the horizontal distance column in the tabular form. Minimum position collapses this column, it is then hidden from view. The width set  will be saved with the tabular form document. 
+
+.topic HIDC_SLIDER9
+Slide or click on this window to set new column width for  the northing coordinate column in the tabular form. Minimum position collapses this column, it is then hidden from view.The width set  will be saved with the tabular form document. 
+
+.topic HIDC_SLIDER10
+Slide or click on this window to set new column width for  the easting partial sum column in the tabular form. Minimum position collapses this column, it is then hidden from view. The width set  will be saved with the tabular form document. 
+
+.topic HIDC_SLIDER11
+Slide or click on this window to set new column width for  the serial number column in the tabular form. Minimum position collapses this column, it is then hidden from view. The width set  will be saved with the tabular form document. 
+
+.topic HIDC_SLIDER12
+Slide or click on this window to set new column width for  the To Station (B) column in the tabular form. Minimum position collapses this column, it is then hidden from view. The width set  will be saved with the tabular form document. 
+
+.topic HIDC_SLIDER13
+Slide or click on this window to set new column width for  the total correction column in the tabular form. Minimum position collapses this column, it is then hidden from view. The width set  will be saved with the tabular form document. 
+
+.topic HIDC_SLIDER14
+Slide or click on this window to set new column width for  the northing partial sum column in the tabular form. Minimum position collapses this column, it is then hidden from view. The width set  will be saved with the tabular form document. 
+
+.topic HIDC_SLIDER15
+Slide or click on this window to set new column width for  the northing partial sum column in the tabular form. Minimum position collapses this column, it is then hidden from view. The width set  will be saved with the tabular form document. 

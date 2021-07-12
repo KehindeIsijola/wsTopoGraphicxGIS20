@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<TileProviders xmlns ="http://www.mapwindow.org/mapwingis/">
+  <!-- Tile groups displayed at the settings window. Providers are mapped to a group
+  by GroupId attribute. -->
+  <TileGroups>
+    <TileGroup Id ="0" Name ="OpenStreetMap" Expanded ="1"/>
+    <TileGroup Id ="1" Name ="Bing Maps" Expanded ="1"/>
+    <TileGroup Id ="2" Name ="Google Maps" Expanded ="1"/>
+    <TileGroup Id ="3" Name ="Ovi Maps" Expanded ="1"/>
+    <TileGroup Id ="4" Name ="Yahoo Maps" Expanded ="1"/>
+    <TileGroup Id ="5" Name ="Yandex Maps" Expanded ="1"/>
+    <TileGroup Id ="6" Name ="Dutch" Expanded ="1"/>
+  </TileGroups>
+  
+  <!-- Default  providers. The purpose of this list is to be able to specify the version. 
+  Some providers need fresh one to answer the requests. Also it's possible to change the
+  name of provider and it's group. Providers are bound by id to MapWinGIS.tkTileProvider
+  enumeration. -->
+  <DefaultProviders>
+      <DefaultProvider Id ="0" GroupId ="0" Name ="OpenStreetMap" Version ="" Selected ="1" />
+      <DefaultProvider Id ="1" GroupId ="0" Name ="OpenCycleMap" Version ="" Selected ="1" />
+      <DefaultProvider Id ="2" GroupId ="0" Name ="OpenTransportMap" Version ="" Selected ="1" />
+      <DefaultProvider Id ="3" GroupId ="1" Name ="BingMaps" Version ="790" Selected ="1" />
+      <DefaultProvider Id ="4" GroupId ="1" Name ="BingSatellite" Version ="790" Selected ="1" />
+      <DefaultProvider Id ="5" GroupId ="1" Name ="BingHybrid" Version ="790" Selected ="1" />
+      <DefaultProvider Id ="6" GroupId ="2" Name ="GoogleMaps" Version ="m@177000000" Selected ="1" />
+      <DefaultProvider Id ="7" GroupId ="2" Name ="GoogleSatellite" Version ="110" Selected ="1" />
+      <DefaultProvider Id ="8" GroupId ="2" Name ="GoogleHybrid" Version ="h@177000000" Selected ="1" />
+      <DefaultProvider Id ="9" GroupId ="2" Name ="GoogleTerrain" Version ="t@128,r@177000000" Selected ="1" />
+      <DefaultProvider Id ="10" GroupId ="3" Name ="OviMaps" Version ="" Selected ="1" />
+      <DefaultProvider Id ="11" GroupId ="3" Name ="OviSatellite" Version ="" Selected ="1" />
+      <DefaultProvider Id ="12" GroupId ="3" Name ="OviHybrid" Version ="" Selected ="1" />
+      <DefaultProvider Id ="13" GroupId ="3" Name ="OviTerrain" Version ="" Selected ="1" />
+      <DefaultProvider Id ="14" GroupId ="4" Name ="YandexMaps" Version ="2.19.5" Selected ="1" />
+      <DefaultProvider Id ="15" GroupId ="4" Name ="YandexSatellite" Version ="1.19.0" Selected ="1" />
+      <DefaultProvider Id ="16" GroupId ="4" Name ="YandexHybrid" Version ="2.19.5" Selected ="1" />
+      <DefaultProvider Id ="17" GroupId ="5" Name ="YahooMaps" Version ="4.3" Selected ="1" />
+      <DefaultProvider Id ="18" GroupId ="5" Name ="YahooSatellite" Version ="1.9" Selected ="1" />
+      <DefaultProvider Id ="19" GroupId ="5" Name ="YahooHybrid" Version ="4.3" Selected ="1" />
+  </DefaultProviders>
+
+  <!-- Custom providers. UrlPattern is expected to have {zoom}, {x}, {y} part in it.
+  Any other variable elements aren't supported in this version.-->
+  <CustomProviders>
+    <CustomProvider Id ="1025" Name ="brtachtergrondkaart" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/brtachtergrondkaart/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1026" Name ="bagviewer" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/bagviewer/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1027" Name ="top10nl" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/top10nl/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1028" Name ="top250raster" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/top250raster/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1029" Name ="top50raster" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/top50raster/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1030" Name ="top50vector" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/top50vector/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1031" Name ="aan" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/aan/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1032" Name ="bgt" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/bgt/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1033" Name ="natura2000" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/natura2000/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1034" Name ="bgtachtergrondkaart" Projection = "1" Selected ="1" GroupId ="6"
+                    UrlPattern ="http://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/bgtachtergrondkaart/{zoom}/{x}/{y}.png8"/>
+    <CustomProvider Id ="1035" Name ="Skobbler" Projection = "0" Selected ="1" GroupId ="0"
+                    UrlPattern ="http://st-tiles.skobbler.net/osm_tiles2/{zoom}/{x}/{y}.png"/>
+    <CustomProvider Id ="1036" Name ="OpenStreenMapCustom" Projection = "0" Selected ="1" GroupId ="0"
+                    UrlPattern ="http://{switch:a,b,c}.tile.openstreetmap.org/{zoom}/{x}/{y}.png"/>
+  </CustomProviders>
+  
+  <!-- Projections to use with custom providers. 
+  Probably more extended setup for projection can be specified here later. -->
+  <Projections>
+    <Projection Id ="0" Name ="Spherical Mercator" />
+    <Projection Id ="1" Name ="Amersfoort" />
+  </Projections>
+</TileProviders>

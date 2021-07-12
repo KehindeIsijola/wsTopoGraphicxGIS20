@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization Culture="en-us" xmlns="http://wixtoolset.org/schemas/v4/wxl">
+    <String Id="Manufacturer">Kehinde Isijola And Company</String>
+    <String Id="BundleName">TopoGraphicxGIS Survey Software</String>
+    <String Id="HelpPhone">+2348033027256</String>
+    <String Id="HelpUrl">www.isurvey.com/help</String>
+    <String Id="UpdateUrl">www.isurvey.com/update</String>
+    <String Id="AboutUrl">www.isurvey.com/about</String>
+    <String Id="IconSource">C:\TopoGraphicxGIS20\res\TopoGraphicxGIS.ico</String>
+    <String Id="LicensePath">C:\TopoGraphicxGIS20\HelpFiles\Licensefile.rtf</String>
+    <String Id="TargetPath">C:\TopoGraphicxGIS20\TopGraphicxGIS\bin\Release\</String>
+    <String Id="LogoPath">C:\TopoGraphicxGIS20\HelpFiles\Images\Peregun6464.png</String>
+</WixLocalization>

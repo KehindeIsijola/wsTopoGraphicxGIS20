@@ -1,0 +1,218 @@
+.topic HIDC_EDIT_INPUT
+This is the tabular form culumn control dialog box. The column defined by the user is saved into the document.
+
+.topic HIDC_COMBO_INPUT
+This is the tabular form culumn control dialog box. The column defined by the user is saved into the document.
+
+.topic HIDC_DATETIMEPICKER_INPUT
+This is the tabular form culumn control dialog box. The column defined by the user is saved into the document.
+
+.topic HIDC_CAL_EDIT
+Type entries on this edit box. It also displays the calculation output.
+
+.topic HIDC_INV_CHECK
+Check this box to perform inverse operation. For example inverse cosine instead of cosine.
+
+.topic HIDC_HYP_CHECK
+Check this box to compute hyperbolic functions.
+
+.topic HIDC_STATIC
+This is the tabular form culumn control dialog box. The column defined by the user is saved into the document.
+
+.topic HIDC_DMS_RADIO
+Check this box to select degree minute second mode of angular input.
+
+.topic HIDC_RADIAN_RADIO
+Check this box to select radian mode of angular input.
+
+.topic HIDC_GRAD_RADIO
+Check this box to select grad mode of angular input.
+
+.topic HIDC_DEC_RADIO
+Check this box to select decimal arithmetic mode.
+
+.topic HIDC_HEX_RADIO
+Check this box to select hexadezimal arithmetic mode.
+
+.topic HIDC_OCT_RADIO
+Check this box to select octal arithmetic mode.
+
+.topic HIDC_BIN_RADIO
+Check this box to select binary arithmetic mode.
+
+.topic 0x80a0002b
+press C for hex value.
+
+.topic 0x80a0002c
+press D for hex value.
+
+.topic 0x80a0002d
+press E for hex value.
+
+.topic 0x80a0002e
+press F for hex value.
+
+.topic 0x80a0002a
+press B for hex value.
+
+.topic 0x80a0001f
+press for number 1.
+
+.topic 0x80a00020
+press for number 2.
+
+.topic 0x80a00021
+press for number 3.
+
+.topic 0x80a0006f
+press for /.
+
+.topic 0x80a00029
+press for A.
+
+.topic 0x80a00022
+press for number 4.
+
+.topic 0x80a00023
+press for number 5.
+
+.topic 0x80a00024
+press for number 6.
+
+.topic 0x80a0006a
+press for * multiplication sign.
+
+.topic HID_MEMORYCANCEL
+Cancels the edit box and associated memory. 
+
+.topic 0x80a00025
+press for number 7.
+
+.topic 0x80a00026
+press for number 8.
+
+.topic 0x80a00027
+press for number 9.
+
+.topic 0x80a0006d
+press for - minius sign.
+
+.topic HID_MEMORYRECALL
+Recalls the value in the memory. 
+
+.topic HID_PERCENT
+Computes percentage of value given by last operations. 
+
+.topic 0x80a0006e
+press for . period sign.
+
+.topic 0x80a0001e
+press for number 0.
+
+.topic 0x80a0006b
+press for + addition sign.
+
+.topic HID_MEMORYPLUS
+Adds current value to the internal memory. 
+
+.topic HID_OPENBRACKET
+Starts a bracketed operation. 
+
+.topic HID_CLOSEBRACKET
+Completes a bracketed operation. 
+
+.topic 0x80a0000d
+press for = equal sign.
+
+.topic HID_EQUATION
+Section not implemented. 
+
+.topic HID_COSINE
+Computes cosine of angular value. Computes hyperbolic cosine if Hyp is ckecked. Computes inverse cosine if Inv is checked. 
+
+.topic HID_SINE
+Computes sine of angular value. Computes hyperbolic sine if Hyp is ckecked. Computes inverse sines if Inv is checked. 
+
+.topic HID_TANGENT
+Computes tangent of angular value. Computes hyperbolic tangent if Hyp is ckecked. Computes inverse tangent if Inv is checked. 
+
+.topic HID_EXPONENTIATION
+Computes exponential of entered value as e to a power. 
+
+.topic HID_POWERTWO
+Computes power two of the entered value. 
+
+.topic HID_POWERY
+Raises the entered value to the power of memory 1. 
+
+.topic HID_NATLOG
+Computes natural logarithm of entered value. Computes inverse log if Inv is checked. 
+
+.topic HID_LOG
+Computes base 10 logarithm of entered value. Computes inverse log if Inv is checked. 
+
+.topic HID_INVERSEX
+Computes inverse of entered value. 
+
+.topic HID_FACTORIAL
+Compute factorial of entered value. 
+
+.topic HID_E
+Furnishes the value of the base of natural logarithm. 
+
+.topic HID_PI
+Furnishes the value of pi.
+
+.topic 0x80a00008
+press for backspace.
+
+.topic HID_MATRIX_DETERMINANT
+Computes determinant of values in memories Min1, Min2, Min3,etc.
+
+.topic HID_CONTENT_CANCEL
+Cancels the Content of memories Min1, Min2, Min3,etc.
+
+.topic HID_MATRIX_INVERSE
+Computes inverse of matrix of values in memories Min1, Min2, Min3,etc. 
+
+.topic 0x80a0001b
+press for Cancel.
+
+.topic HID_SQUARE_ROOT
+Computes square root of entered value. 
+
+.topic HID_RADIAN2DMS
+Converts radian to degree minute second. Performs inverse computation if Inv is checked. 
+
+.topic HID_REC2POLAR
+Converts rectangular coordinates to polar coordinates. Performs inverse computation if Inv is checked. Store on value in Min1. 
+
+.topic HID_MEAN_SEA_LEVEL
+Computes Mean Sea Level Height. Store one value in Min1. 
+
+.topic HID_SAG
+Computes sag correction. Enter distance and store / in Min1 and ? in Min 2.. 
+
+.topic HID_SLOPE_DISTANCE
+Computes slope correction using angle or height difference. Store angle or height difference in Min1. Check Inv for angle slope and uncheck for height difference. 
+
+.topic HID_TEMPERATURE
+Computes temperature correction. Enter expansion coefficient in Min1, field temperature in Min2 and standard temperature in Min3. 
+
+.topic HID_TENSION
+Computes tension correction. Enter cross-sectional area in Min1, field tension in Min2 and standard tension in Min3. 
+
+.topic HID_STANDADIZATION
+Computes standadization correction. enter actual length in Min1, nominal length in Min2. 
+
+.topic 14
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 
+
+.topic HIDC_BUTTON_MIN
+Enter values into consecutive memories Min1, Min2, etc. 
+
+.topic HIDC_BUTTON_MINC
+Cancels consecutive memories. 
+
+.topic HIDC_BUTTON_MOUT
+Brings out values of consecutive memoris. Enter 1, 2, 3 etc before clicking button to define index of values to see. Blank uses next index. 

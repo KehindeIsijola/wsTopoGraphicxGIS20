@@ -1,0 +1,72 @@
+﻿#pragma once
+
+//********************************************************************************************************
+// Product Name: TopoGraphicxGIS.dll Alpha
+// Description:  The basic module for TopoGraphicxGIS version 6.0
+//********************************************************************************************************
+// The contents of this file are subject to the Mozilla Public License Version 1.1 (the "License"); 
+// you may not use this file except in compliance with the License. You may obtain a copy of the License at 
+// http://www.mozilla.org/MPL/ 
+//
+// Software distributed under the License is distributed on an "AS IS" basis, WITHOUT WARRANTY OF 
+// ANY KIND, either expressed or implied. See the License for the specificlanguage governing rights and 
+// limitations under the License. 
+//
+// The Original Code is from TopoGraphicxGIS.dll version 6.0
+//
+// The Initial Developer of this Original Code is Ted Dunsford. Created 3/1/2008 1:21:00 PM
+// 
+// Contributor(s): (Open source contributors should list themselves and their modifications here). 
+//
+//********************************************************************************************************
+
+using namespace System;
+using namespace System::Drawing::Design;
+using namespace System::Windows::Forms::Design;
+using namespace TopoGraphicxGIS::Drawing;
+using namespace TopoGraphicxGIS::Main;
+namespace TopoGraphicxGIS
+{
+	namespace Forms
+	{
+
+
+		/// <summary>
+		/// PropertyGridEditor
+		/// </summary>
+		public ref class PointSchemePropertyGridEditor : UITypeEditor
+		{
+		private:
+			IPointScheme ^_original;
+			IPointScheme ^_editCopy;
+
+
+			/// <summary>
+			/// This should launch an open file dialog instead of the usual thing.
+			/// </summary>
+			/// <param name="context">System.ComponentModel.ITypeDescriptorContext</param>
+			/// <param name="provider">IServiceProvider</param>
+			/// <param name="value">The object being displayed</param>
+			/// <returns>A new version of the object if the dialog was ok.</returns>
+		public:
+			virtual Object ^EditValue(System::ComponentModel::ITypeDescriptorContext ^context, IServiceProvider ^provider, Object ^value) override;
+
+		private:
+			void frm_AddItemClicked(Object ^sender, EventArgs ^e);
+
+			void frm_ChangesApplied(Object ^sender, EventArgs ^e);
+
+			/// <summary>
+			/// Either allows the editor to work or else nips it in the butt
+			/// </summary>
+			/// <param name="context">System.ComponentModel.ITypeDescriptorContext</param>
+			/// <returns>UITypeEditorEditStyle</returns>
+		public:
+			virtual UITypeEditorEditStyle GetEditStyle(System::ComponentModel::ITypeDescriptorContext ^context) override;
+
+
+
+
+		};
+	}
+}

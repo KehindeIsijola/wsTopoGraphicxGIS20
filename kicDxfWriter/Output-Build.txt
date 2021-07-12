@@ -1,0 +1,5 @@
+﻿------ Build started: Project: SetupDxfWriter, Configuration: Release x86 ------
+	C:\Program Files (x86)\WiX Toolset v4.0\bin\candle.exe -wx -out obj\Release\ -arch x86 Product.wxs
+	C:\Program Files (x86)\WiX Toolset v4.0\bin\Light.exe -out obj\Release\SetupDxfWriter.msi -pdbout C:\TopoGraphicxGIS20\kicDxfWriter\SetupDxfWriter\obj\Release\SetupDxfWriter.wixpdb -wx -cultures:null -contentsfile obj\Release\SetupDxfWriter.wixproj.BindContentsFileList.txt -outputsfile obj\Release\SetupDxfWriter.wixproj.BindOutputsFileList.txt -builtoutputsfile obj\Release\SetupDxfWriter.wixproj.BindBuiltOutputsFileList.txt -wixprojectfile C:\TopoGraphicxGIS20\kicDxfWriter\SetupDxfWriter\SetupDxfWriter.wixproj obj\Release\Product.wixobj
+	SetupDxfWriter -> C:\TopoGraphicxGIS20\TopGraphicxGIS\bin\Release\SetupDxfWriter.msi
+========== Build: 1 succeeded or up-to-date, 0 failed, 0 skipped ==========

@@ -1,0 +1,200 @@
+# Microsoft Developer Studio Generated Dependency File, included by Fees.mak
+
+.\AsbuiltDetails.cpp : \
+	"..\TipDlg.h"\
+	".\AsbuiltDetails.h"\
+	".\StdAfx.h"\
+	
+
+.\calendar.cpp : \
+	"..\TipDlg.h"\
+	".\calendar.h"\
+	".\StdAfx.h"\
+	
+
+.\ConsultancyComponents.cpp : \
+	"..\TipDlg.h"\
+	".\ConsultancyComponents.h"\
+	".\ProjectPersonnels.h"\
+	".\StdAfx.h"\
+	
+
+.\ControlProperty.cpp : \
+	"..\TipDlg.h"\
+	".\ControlProperty.h"\
+	".\StdAfx.h"\
+	
+
+.\DetailProperty.cpp : \
+	"..\TipDlg.h"\
+	".\DetailProperty.h"\
+	".\StdAfx.h"\
+	
+
+.\DFCComponents.cpp : \
+	"..\TipDlg.h"\
+	".\AsbuiltDetails.h"\
+	".\ControlProperty.h"\
+	".\DetailProperty.h"\
+	".\DFCComponents.h"\
+	".\ProjectPersonnels.h"\
+	".\SettingOutDetails.h"\
+	".\StdAfx.h"\
+	
+
+.\Fees.cpp : \
+	"..\Customs.h"\
+	"..\OutFrame\OutFrame.h"\
+	"..\palette.h"\
+	"..\TipDlg.h"\
+	"..\ToolbarInfo.h"\
+	"..\Toolbars.h"\
+	"..\TopoPlanFrm.h"\
+	"..\TPMS\CellState.h"\
+	"..\TPMS\InputBox.h"\
+	"..\TPMS\ListTabs.h"\
+	"..\TPMS\msflexgrid.h"\
+	"..\TPMS\Point3d.h"\
+	"..\TPMS\TableWidths.h"\
+	"..\TPMS\TabularProcess.h"\
+	"..\TPMS\tpms.h"\
+	"..\TPMS\UGNconversions.h"\
+	"..\TpSymbols.h"\
+	".\ConsultancyComponents.h"\
+	".\DFCComponents.h"\
+	".\Fees.h"\
+	".\FeesDoc.h"\
+	".\FeesView.h"\
+	".\ProjectComponents.h"\
+	".\ProjectPersonnels.h"\
+	".\StdAfx.h"\
+	
+
+.\Fees.rc : \
+	".\res\fees.ico"\
+	".\res\Fees.rc2"\
+	".\resource.hm"\
+	
+
+.\FeesDoc.cpp : \
+	"..\TipDlg.h"\
+	"..\TPMS\CellState.h"\
+	"..\TpSymbols.h"\
+	".\FeesDoc.h"\
+	".\StdAfx.h"\
+	
+
+.\FeesTypes.cpp : \
+	"..\TipDlg.h"\
+	".\FeesTypes.h"\
+	".\StdAfx.h"\
+	
+
+!IF  "$(CFG)" == "Fees - Win32 Release"
+
+.\FeesView.cpp : \
+	"..\Customs.h"\
+	"..\palette.h"\
+	"..\TipDlg.h"\
+	"..\ToolbarInfo.h"\
+	"..\Toolbars.h"\
+	"..\TopoPlanFrm.h"\
+	"..\TPMS\Calculator.h"\
+	"..\TPMS\CellState.h"\
+	"..\TPMS\HeaderFooterSelectors.h"\
+	"..\TPMS\InputBox.h"\
+	"..\TPMS\ListTabs.h"\
+	"..\TPMS\msflexgrid.h"\
+	"..\TPMS\Point3d.h"\
+	"..\TPMS\PrintingColumns.h"\
+	"..\TPMS\TableWidths.h"\
+	"..\TPMS\TabularProcess.h"\
+	"..\TPMS\tpms.h"\
+	"..\TPMS\UGNconversions.h"\
+	"..\TpSymbols.h"\
+	".\ConsultancyComponents.h"\
+	".\DFCComponents.h"\
+	".\FeesDoc.h"\
+	".\FeesTypes.h"\
+	".\FeesView.h"\
+	".\ProjectComponents.h"\
+	".\ProjectPersonnels.h"\
+	".\StdAfx.h"\
+	
+
+!ELSEIF  "$(CFG)" == "Fees - Win32 Debug"
+
+.\FeesView.cpp : \
+	"..\..\Program Files\HTML Help Workshop\include\htmlhelp.h"\
+	"..\Customs.h"\
+	"..\palette.h"\
+	"..\TipDlg.h"\
+	"..\ToolbarInfo.h"\
+	"..\Toolbars.h"\
+	"..\TopoPlanFrm.h"\
+	"..\TPMS\Calculator.h"\
+	"..\TPMS\CellState.h"\
+	"..\TPMS\HeaderFooterSelectors.h"\
+	"..\TPMS\InputBox.h"\
+	"..\TPMS\ListTabs.h"\
+	"..\TPMS\msflexgrid.h"\
+	"..\TPMS\Point3d.h"\
+	"..\TPMS\PrintingColumns.h"\
+	"..\TPMS\TableWidths.h"\
+	"..\TPMS\TabularProcess.h"\
+	"..\TPMS\tpms.h"\
+	"..\TPMS\UGNconversions.h"\
+	"..\TpSymbols.h"\
+	".\ConsultancyComponents.h"\
+	".\DFCComponents.h"\
+	".\FeesDoc.h"\
+	".\FeesTypes.h"\
+	".\FeesView.h"\
+	".\ProjectComponents.h"\
+	".\ProjectPersonnels.h"\
+	".\StdAfx.h"\
+	
+
+!ENDIF 
+
+.\InflationAdjustment.cpp : \
+	"..\TipDlg.h"\
+	".\calendar.h"\
+	".\InflationAdjustment.h"\
+	".\StdAfx.h"\
+	
+
+.\ProjectComponents.cpp : \
+	"..\TipDlg.h"\
+	".\ProjectComponents.h"\
+	".\StdAfx.h"\
+	
+
+.\ProjectPersonnels.cpp : \
+	"..\TipDlg.h"\
+	".\ProjectPersonnels.h"\
+	".\StdAfx.h"\
+	
+
+.\PropertyValue.cpp : \
+	"..\TipDlg.h"\
+	".\PropertyValue.h"\
+	".\StdAfx.h"\
+	
+
+.\RegAdj.cpp : \
+	"..\TipDlg.h"\
+	".\RegAdj.h"\
+	".\StdAfx.h"\
+	
+
+.\SettingOutDetails.cpp : \
+	"..\TipDlg.h"\
+	".\SettingOutDetails.h"\
+	".\StdAfx.h"\
+	
+
+.\StdAfx.cpp : \
+	"..\TipDlg.h"\
+	".\StdAfx.h"\
+	

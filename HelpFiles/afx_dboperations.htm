@@ -1,0 +1,32 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<Title>Database Operations</Title>
+</HEAD>
+<BODY>
+<H2>Database Operations</H2>All databases for which there drivers installed in the system and which use relational database tables. The following database drivers and many other ODBC database drivers be accessed:<BR>SQL Server, Microsoft Access, Microsoft FoxPro, Microsoft Excel, dBASE, Paradox, Microsoft Oracle ODBC and any other ODBC database drivers.<BR>To access databases, go to:<BR><I>Tools|Connect To Database.... </I><BR>This will display the dialog showing the database indicated in the named datasource. You will be asked to select your datasource, which must be a datasource previously defined through a datasource administrator program. See below. In the Select Datasource Dialog, your datasource will either be a File Data Source or a Machine Data Source. You can also create a new file datasource. Select your option using the appropriate Data Source Tab. <I>(See additional information in the help of the Select Data Source Dialog)</I>. <BR>After the user selects required data source, the database records are displayed for viewing for the first database table in the data source.
+<H2>Database Tables</H2>Topographics Presentation expects the database files of the data source to have the following tables:
+<H3>CoordinateBook</H3>This database table must be created to include the following fields: <BR>ID or SerialNo<BR>Point Id<BR>Unit<BR>Northing<BR>Easting<BR>Height<BR>Origin<BR>Location<BR>Notes.<BR>The CoordinateBook table will be used by any database table where any of the fields is a beacon list field, where the sorround beacons of a polygonal area or series of beacons of any feature are listed.
+ <H3>ParcelRecords</H3>This database table must be created to include the following fields: <BR>ID or SerialNo<BR>ParcelId<BR>ParcelType<BR>FirstName<BR>OtherNames<BR>LastName<BR>Street<BR>City<BR>PhoneNumber<BR>Date<BR>SurveyId or PlanNumber<BR>LayoutId<BR>Perimeter Beacons<BR>Notes. 
+ <H3>Surveyors Register</H3>This database table must be created to include the following all text fields: <BR>ID or SerialNo<BR>PlanNumber<BR>Title<BR>BeaconNumbers<BR>Locality<BR>Date<BR>Notes. <BR>.Other tables may be available and will also be displayed for viewing and editing
+<H2>Beacon List Formats</H2>The value in the beacon list field to be used to access the CoordinateBook must conform to the following formats:<BR>CP1-CP4<BR>CP1,CP2,CP3,CP4<BR>CP1-CP4,CP8,CP10-CP16<BR>PBCA289A-PBCA400A<BR>The beacon format takes the form above or in combination as in 3. The beacons in the list with hyphen must generally conform to<BR>[a][b][c]<BR> where<BR>[a] - alphabetical prefix<BR>[b] - number series<BR>[c] - alphabetical surfix.<BR>Even though prefix and surfix are optional, it is advisable that at least one of the two be always present.<BR>Other things to note:<BR>In the beacon list<BR>PBCA289A-PBCA400A,<BR>The numbers in the series must be arranged such that the first will be less than the second in the pair. For all number petterns, the non-numeric part must be in the same relative positions, For example in SURCON set of numbers in the following hyphenated list<BR>SC/OG/A3010CM-SC/OG/A3040CN<BR>The slashes must be in the same positions or the data in the field will be rejected.
+<H3>Registering A Database
+</H3>A database to be used must be registered before it can be accessed. You must register the Database through the ODBC Data Source Administrator Tool.
+<H3>Step By Step To Register A Database</H3>
+1. Select <I>Start | Settings | Control Panel | Administrator Tools | Data Sources(ODBC).
+</I>This will bring up the ODBC Data Source Administrator Window.<BR><BR> 2. Go to the User DSN page, and click the Add button to add your data source.<BR><BR> 3. Select the appropriate database driver, Microsoft&#174 Access&#174 Driver if your database is created using Microsoft Access Database Software. This will bring up the ODBC Setup Windows for the selected driver.<BR><BR> 4. Type in the data source name of your choice. For Topographic Plan Expert, the suggested name is CoordinateBook.  Add descriptive text for the data source name. <BR><BR> 5. In the Database group box, click Select  and provide the database name. Suggested name is Coordinate Register.mdb or Coordinate Book.mdb. Provide the full filename, including path. <BR><BR> 6. Click Ok on all the dialog boxes to exit the ODBC Data Source Administrator.</P><P>Follow the above procedure to register as many database files as you may need in your work</P><H3>Working With A Data Source</H3>Invoke the database windows from Topgraphic Plan Expert through the menu <I><B>Process : Register.<BR></B></I> If the database has not been opened, the data source  dialog will prompt you for the data source to use. Select the data source name you enter in (4) above. You may need to look for your data source name in a location different from the default given in this window. After the dialog is opened, it can then be manipulated from inside the documents. Use the Add, Update, Delete, Refresh and Close buttons to perform operations that may be required. Additions from the documents to the opened database can be effected through the process of <A HREF = "afx_selectingrows.htm">point selection</A> and calling the menu <I><B>Process | Register</B></I>
+
+<HR>
+<ADDRESS>
+Kehinde O. A. Isijola, kehindeisijola@yahoo.com
+</ADDRESS>
+<P>
+&#169 Copyright 2005 Kehinde O. A. Isijola. All rights Reserved.
+</P>
+<P>
+ Last Modified February, 2005.
+</P>
+
+</BODY>
+</HTML>

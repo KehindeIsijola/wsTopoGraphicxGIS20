@@ -1,0 +1,44 @@
+.topic HIDD_DIALOG_TABLEFMT
+This is the tabular form culumn control dialog box. The column defined by the user is saved into the document.
+
+.topic HIDC_SLIDER_FROMA
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 
+
+.topic HIDC_SLIDER_BEARING
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 
+
+.topic HIDC_SLIDER_BRGCOR
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document.
+ 
+.topic HIDC_SLIDER_CORDBRG
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document.
+ 
+.topic HIDC_SLIDER_DELEAST
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document.
+ 
+.topic HIDC_SLIDER_DELNORTH
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document.
+ 
+.topic HIDC_SLIDER_EASTING
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document.
+ 
+.topic HIDC_SLIDER_HORDIS
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 
+
+.topic HIDC_SLIDER_NORTHING
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 
+
+.topic HIDC_SLIDER_PATSUME
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 
+
+.topic HIDC_SLIDER_SERIALNUMBER
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 
+
+.topic HIDC_SLIDER_TOSTATIONB
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 
+
+.topic HIDC_SLIDER_TOTALCOR
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 
+
+.topic HIDC_SLIDER_PATSUMN
+Slide or click on this window to set new column width for  the corresponding column in the tabular form. Minimum position collapses the corresponding column. The width set  will be saved with the tabular for document. 

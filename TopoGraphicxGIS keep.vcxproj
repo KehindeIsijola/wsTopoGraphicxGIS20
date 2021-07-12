@@ -1,0 +1,798 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\WiX.3.11.2\build\wix.props" Condition="Exists('packages\WiX.3.11.2\build\wix.props')" />
+  <Import Project="TopoGraphicxGISv30\packages\WiX.3.11.1\build\wix.props" Condition="Exists('TopoGraphicxGISv30\packages\WiX.3.11.1\build\wix.props')" />
+  <Import Project="packages\WiX.3.11.0\build\wix.props" Condition="Exists('packages\WiX.3.11.0\build\wix.props')" />
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Template|Win32">
+      <Configuration>Template</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <ProjectGuid>{F8C99F49-2D89-40AD-A085-8EF40887CFFD}</ProjectGuid>
+    <RootNamespace>TopoGraphicxGIS</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">.\</SolutionDir>
+    <RestorePackages>true</RestorePackages>
+    <SccProjectName>SAK</SccProjectName>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccProvider>SAK</SccProvider>
+    <WindowsTargetPlatformVersion>10.0.18362.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CLRSupport>true</CLRSupport>
+    <PlatformToolset>v141</PlatformToolset>
+    <WindowsAppContainer>false</WindowsAppContainer>
+    <UseOfAtl>Dynamic</UseOfAtl>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <CLRSupport>true</CLRSupport>
+    <PlatformToolset>v141</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <UseOfAtl>false</UseOfAtl>
+    <WindowsAppContainer>false</WindowsAppContainer>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Template|Win32'">
+    <PlatformToolset>v141</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\Debug</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(Configuration)\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</LinkIncremental>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(Configuration)\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</LinkIncremental>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(IncludePath)</IncludePath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(LibraryPath)</LibraryPath>
+    <SourcePath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(SourcePath)</SourcePath>
+    <IgnoreImportLibrary Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</IgnoreImportLibrary>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <RunCodeAnalysis>true</RunCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <CodeAnalysisRuleSet>MixedMinimumRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_UNICODE;WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <AdditionalIncludeDirectories>C:\Program Files\HTML Help Workshop\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>
+      </ForcedIncludeFiles>
+      <DisableLanguageExtensions>false</DisableLanguageExtensions>
+      <StringPooling>true</StringPooling>
+      <ExceptionHandling>false</ExceptionHandling>
+      <SmallerTypeCheck>false</SmallerTypeCheck>
+      <CompileAsWinRT>false</CompileAsWinRT>
+      <CompileAs>CompileAsCpp</CompileAs>
+      <EnablePREfast>true</EnablePREfast>
+      <MinimalRebuild>false</MinimalRebuild>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <EnableParallelCodeGeneration>false</EnableParallelCodeGeneration>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalLibraryDirectories>C:\Program Files\HTML Help Workshop\Lib</AdditionalLibraryDirectories>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AssemblyDebug>true</AssemblyDebug>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <NoEntryPoint>false</NoEntryPoint>
+      <AdditionalDependencies>Htmlhelp.lib;opengl32.lib;glu32.lib;$(OutDir)PrintLayoutDll.lib</AdditionalDependencies>
+      <ProgramDatabaseFile>$(IntDir)vc$(PlatformToolsetVersion).pdb</ProgramDatabaseFile>
+      <EnableCOMDATFolding>false</EnableCOMDATFolding>
+      <LinkTimeCodeGeneration>Default</LinkTimeCodeGeneration>
+    </Link>
+    <ProjectReference>
+      <UseLibraryDependencyInputs>true</UseLibraryDependencyInputs>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>_UNICODE;WIN32;_WINDOWS;_VIEW2;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Create</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <AdditionalIncludeDirectories>C:\Program Files\HTML Help Workshop\include</AdditionalIncludeDirectories>
+      <AdditionalUsingDirectories>
+      </AdditionalUsingDirectories>
+      <StringPooling>true</StringPooling>
+      <CompileAs>CompileAsCpp</CompileAs>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+      <AdditionalDependencies>Htmlhelp.lib;opengl32.lib;glu32.lib</AdditionalDependencies>
+      <LinkTimeCodeGeneration>Default</LinkTimeCodeGeneration>
+      <AdditionalLibraryDirectories>EpsgReference.dll</AdditionalLibraryDirectories>
+      <ForceFileOutput>MultiplyDefinedSymbolOnly</ForceFileOutput>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="3DContourDoc.cpp" />
+    <ClCompile Include="3DContourView.cpp" />
+    <ClCompile Include="3DGrapher.cpp" />
+    <ClCompile Include="Aboutbox.cpp" />
+    <ClCompile Include="ADDlg.cpp" />
+    <ClCompile Include="AlineAdjust.cpp" />
+    <ClCompile Include="AltitudeCorrections.cpp" />
+    <ClCompile Include="AppComponents.cpp" />
+    <ClCompile Include="AsbuiltDetails.cpp" />
+    <ClCompile Include="AstroDoc.cpp" />
+    <ClCompile Include="AstroFrame.cpp" />
+    <ClCompile Include="AstroTypes.cpp" />
+    <ClCompile Include="AstroView.cpp" />
+    <ClCompile Include="AttributeDialog.cpp" />
+    <ClCompile Include="AttributeTable.cpp" />
+    <ClCompile Include="BingAPIKey.cpp" />
+    <ClCompile Include="calendar.cpp" />
+    <ClCompile Include="CalendarBar.cpp" />
+    <ClCompile Include="CDMap.cpp" />
+    <ClCompile Include="ChildFrm.cpp" />
+    <ClCompile Include="ChildHomeFrm.cpp" />
+    <ClCompile Include="CntrItem.cpp" />
+    <ClCompile Include="ComboItem.cpp" />
+    <ClCompile Include="ConsultancyComponents.cpp" />
+    <ClCompile Include="contourConrec.cpp" />
+    <ClCompile Include="ContourConrecDoc.cpp" />
+    <ClCompile Include="ContourConrecView.cpp" />
+    <ClCompile Include="ControlProperty.cpp" />
+    <ClCompile Include="CoorInput.cpp" />
+    <ClCompile Include="CreateShapeFile.cpp" />
+    <ClCompile Include="CSpeechReco.cpp" />
+    <ClCompile Include="ProjectionControl.cpp" />
+    <ClCompile Include="ProjectionSelectionDialog.cpp" />
+    <ClCompile Include="ShapefileGeometryTypes.cpp" />
+    <ClCompile Include="DatabaseTable.cpp" />
+    <ClCompile Include="EditItem.cpp" />
+    <ClCompile Include="EditList.cpp" />
+    <ClCompile Include="LayerAttribFields.cpp" />
+    <ClCompile Include="QueryBuilder.cpp" />
+    <ClCompile Include="CustomProperties.cpp" />
+    <ClCompile Include="DetailProperty.cpp" />
+    <ClCompile Include="DFCComponents.cpp" />
+    <ClCompile Include="FeesDoc.cpp" />
+    <ClCompile Include="FeesFrame.cpp" />
+    <ClCompile Include="FeesTypes.cpp" />
+    <ClCompile Include="FeesView.cpp" />
+    <ClCompile Include="FileView.cpp" />
+    <ClCompile Include="GeoReferenceDlg.cpp" />
+    <ClCompile Include="homeieDoc.cpp" />
+    <ClCompile Include="homeieVw.cpp" />
+    <ClCompile Include="InflationAdjustment.cpp" />
+    <ClCompile Include="InsPreview.cpp" />
+    <ClCompile Include="LayerObject.cpp" />
+    <ClCompile Include="LevelDoc.cpp" />
+    <ClCompile Include="LevelFrame.cpp" />
+    <ClCompile Include="LevelStatus.cpp" />
+    <ClCompile Include="LevelTypes.cpp" />
+    <ClCompile Include="LevelView.cpp" />
+    <ClCompile Include="LineComboBox.cpp" />
+    <ClCompile Include="LineStyleMenuItem.cpp" />
+    <ClCompile Include="MapData.cpp" />
+    <ClCompile Include="MapObject.cpp" />
+    <ClCompile Include="Common2CPC.cpp" />
+    <ClCompile Include="ContourDoc.cpp" />
+    <ClCompile Include="ContourView.cpp" />
+    <ClCompile Include="CorDialog.cpp" />
+    <ClCompile Include="DesktopAlertDlg.cpp" />
+    <ClCompile Include="Dib.cpp" />
+    <ClCompile Include="filenewd.cpp" />
+    <ClCompile Include="LegendView.cpp" />
+    <ClCompile Include="FolderBar.cpp" />
+    <ClCompile Include="GLSurfaceView.cpp" />
+    <ClCompile Include="IconComboBox.cpp" />
+    <ClCompile Include="InputReader.cpp" />
+    <ClCompile Include="InputView.cpp" />
+    <ClCompile Include="IpFrame.cpp" />
+    <ClCompile Include="listDoc.cpp" />
+    <ClCompile Include="ListFrame.cpp" />
+    <ClCompile Include="ListProperty.cpp" />
+    <ClCompile Include="ListTypes.cpp" />
+    <ClCompile Include="ListViews.cpp" />
+    <ClCompile Include="LoopProperty.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="MapPanel.cpp" />
+    <ClCompile Include="MSNVisualManager.cpp" />
+    <ClCompile Include="myCMFCRibbonButton.cpp" />
+    <ClCompile Include="MyPropertyPage1.cpp" />
+    <ClCompile Include="MyPropertySheet.cpp" />
+    <ClCompile Include="OptionDlg.cpp" />
+    <ClCompile Include="OutputView.cpp" />
+    <ClCompile Include="pageset.cpp" />
+    <ClCompile Include="ProductValidation.cpp" />
+    <ClCompile Include="ProjectComponents.cpp" />
+    <ClCompile Include="ProjectPersonnels.cpp" />
+    <ClCompile Include="PropertiesViewBar.cpp" />
+    <ClCompile Include="propset.cpp" />
+    <ClCompile Include="QueryControl.cpp" />
+    <ClCompile Include="rectdlg.cpp" />
+    <ClCompile Include="RegisterSet.cpp" />
+    <ClCompile Include="RepCntrItem.cpp" />
+    <ClCompile Include="RepDoc.cpp" />
+    <ClCompile Include="RepFrame.cpp" />
+    <ClCompile Include="RepView.cpp" />
+    <ClCompile Include="SatStation.cpp" />
+    <ClCompile Include="SettingOutDetails.cpp" />
+    <ClCompile Include="SrvrItem.cpp" />
+    <ClCompile Include="StarDirection.cpp" />
+    <ClCompile Include="StarPrediction.cpp" />
+    <ClCompile Include="StartPage.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="SunPosition.cpp" />
+    <ClCompile Include="Surfer.cpp" />
+    <ClCompile Include="tabstop.cpp" />
+    <ClCompile Include="Theodolite.cpp" />
+    <ClCompile Include="TipDlg.cpp" />
+    <ClCompile Include="TopoFrm.cpp" />
+    <ClCompile Include="TopoGraphicxGIS.cpp" />
+    <ClCompile Include="TopoGraphicxGISDoc.cpp" />
+    <ClCompile Include="TopoGraphicxGISView.cpp" />
+    <ClCompile Include="TravSimulation.cpp" />
+    <ClCompile Include="ViewTree.cpp" />
+    <ClCompile Include="WaferPainterDoc.cpp" />
+    <ClCompile Include="WaferPainterView.cpp" />
+    <ClCompile Include="WorkspaceBar.cpp" />
+    <ClCompile Include="XYZCollector.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="3DContourDoc.h" />
+    <ClInclude Include="3DContourView.h" />
+    <ClInclude Include="3DData.h" />
+    <ClInclude Include="3DGrapher.h" />
+    <ClInclude Include="Aboutbox.h" />
+    <ClInclude Include="ADDlg.h" />
+    <ClInclude Include="AlineAdjust.h" />
+    <ClInclude Include="AltitudeCorrections.h" />
+    <ClInclude Include="AppComponents.h" />
+    <ClInclude Include="AsbuiltDetails.h" />
+    <ClInclude Include="AstroDoc.h" />
+    <ClInclude Include="AstroFrame.h" />
+    <ClInclude Include="AstroTypes.h" />
+    <ClInclude Include="AstroView.h" />
+    <ClInclude Include="AttributeDialog.h" />
+    <ClInclude Include="AttributeTable.h" />
+    <ClInclude Include="BaseData.h" />
+    <ClInclude Include="BaseException.h" />
+    <ClInclude Include="BingAPIKey.h" />
+    <ClInclude Include="calendar.h" />
+    <ClInclude Include="CalendarBar.h" />
+    <ClInclude Include="CDMap.h" />
+    <ClInclude Include="ChildFrm.h" />
+    <ClInclude Include="ChildHomeFrm.h" />
+    <ClInclude Include="CntrItem.h" />
+    <ClInclude Include="ComboItem.h" />
+    <ClInclude Include="ConsultancyComponents.h" />
+    <ClInclude Include="ContourConrec.h" />
+    <ClInclude Include="ContourConrecDoc.h" />
+    <ClInclude Include="ContourConrecView.h" />
+    <ClInclude Include="ControlProperty.h" />
+    <ClInclude Include="CoorInput.h" />
+    <ClInclude Include="CreateShapeFile.h" />
+    <ClInclude Include="CSpeechReco.h" />
+    <ClInclude Include="ProjectionControl.h" />
+    <ClInclude Include="ProjectionSelectionDialog.h" />
+    <ClInclude Include="ShapefileGeometryTypes.h" />
+    <ClInclude Include="CustomItem.h" />
+    <ClInclude Include="DatabaseTable.h" />
+    <ClInclude Include="EditItem.h" />
+    <ClInclude Include="EditList.h" />
+    <ClInclude Include="LayerAttribFields.h" />
+    <ClInclude Include="LayerSourceHelper.h" />
+    <ClInclude Include="QueryBuilder.h" />
+    <ClInclude Include="CustomProperties.h" />
+    <ClInclude Include="DetailProperty.h" />
+    <ClInclude Include="DFCComponents.h" />
+    <ClInclude Include="FeesDoc.h" />
+    <ClInclude Include="FeesFrame.h" />
+    <ClInclude Include="FeesTypes.h" />
+    <ClInclude Include="FeesView.h" />
+    <ClInclude Include="FileView.h" />
+    <ClInclude Include="GeoReferenceDlg.h" />
+    <ClInclude Include="Header.h" />
+    <ClInclude Include="homeieDoc.h" />
+    <ClInclude Include="homeieVw.h" />
+    <ClInclude Include="InflationAdjustment.h" />
+    <ClInclude Include="InsPreview.h" />
+    <ClInclude Include="LayerObject.h" />
+    <ClInclude Include="LevelDoc.h" />
+    <ClInclude Include="LevelFrame.h" />
+    <ClInclude Include="LevelStatus.h" />
+    <ClInclude Include="LevelTypes.h" />
+    <ClInclude Include="LevelView.h" />
+    <ClInclude Include="LineComboBox.h" />
+    <ClInclude Include="LineStyleMenuItem.h" />
+    <ClInclude Include="MapData.h" />
+    <ClInclude Include="MapObject.h" />
+    <ClInclude Include="Common2CPC.h" />
+    <ClInclude Include="comresource.h" />
+    <ClInclude Include="ContourDoc.h" />
+    <ClInclude Include="ContourView.h" />
+    <ClInclude Include="CorDialog.h" />
+    <ClInclude Include="Corrections.h" />
+    <ClInclude Include="DesktopAlertDlg.h" />
+    <ClInclude Include="Dib.h" />
+    <ClInclude Include="filenewd.h" />
+    <ClInclude Include="LegendView.h" />
+    <ClInclude Include="FolderBar.h" />
+    <ClInclude Include="GLSurfaceView.h" />
+    <ClInclude Include="Grapher.h" />
+    <ClInclude Include="IconComboBox.h" />
+    <ClInclude Include="InputReader.h" />
+    <ClInclude Include="InputView.h" />
+    <ClInclude Include="Interpolater.h" />
+    <ClInclude Include="InverseDist.h" />
+    <ClInclude Include="IpFrame.h" />
+    <ClInclude Include="Kriging.h" />
+    <ClInclude Include="listDoc.h" />
+    <ClInclude Include="ListFrame.h" />
+    <ClInclude Include="Listing.h" />
+    <ClInclude Include="ListProperty.h" />
+    <ClInclude Include="ListTypes.h" />
+    <ClInclude Include="ListViews.h" />
+    <ClInclude Include="LoopProperty.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="MapPanel.h" />
+    <ClInclude Include="Matrix.h" />
+    <ClInclude Include="MSNVisualManager.h" />
+    <ClInclude Include="MyCMFCRibbonButton.h" />
+    <ClInclude Include="MyPropertyPage1.h" />
+    <ClInclude Include="MyPropertySheet.h" />
+    <ClInclude Include="OptionDlg.h" />
+    <ClInclude Include="OutputView.h" />
+    <ClInclude Include="pageset.h" />
+    <ClInclude Include="ProductValidation.h" />
+    <ClInclude Include="ProjectComponents.h" />
+    <ClInclude Include="ProjectPersonnels.h" />
+    <ClInclude Include="PropertiesViewBar.h" />
+    <ClInclude Include="propset.h" />
+    <ClInclude Include="QueryControl.h" />
+    <ClInclude Include="rectdlg.h" />
+    <ClInclude Include="RegisterSet.h" />
+    <ClInclude Include="RepCntrItem.h" />
+    <ClInclude Include="RepDoc.h" />
+    <ClInclude Include="RepFrame.h" />
+    <ClInclude Include="Report\RepViews.h" />
+    <ClInclude Include="RepView.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="SatStation.h" />
+    <ClInclude Include="SettingOutDetails.h" />
+    <ClInclude Include="SrvrItem.h" />
+    <ClInclude Include="StarDirection.h" />
+    <ClInclude Include="StarPrediction.h" />
+    <ClInclude Include="StartPage.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="SunPosition.h" />
+    <ClInclude Include="Surfer.h" />
+    <ClInclude Include="tabstop.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="Theodolite.h" />
+    <ClInclude Include="TipDlg.h" />
+    <ClInclude Include="TopoFrm.h" />
+    <ClInclude Include="TopoGraphicxGIS.h" />
+    <ClInclude Include="TopoGraphicxGISDoc.h" />
+    <ClInclude Include="TopoGraphicxGISView.h" />
+    <ClInclude Include="TpSymbols.h" />
+    <ClInclude Include="TravSimulation.h" />
+    <ClInclude Include="Userdefines.h" />
+    <ClInclude Include="ViewTree.h" />
+    <ClInclude Include="WaferPainterDoc.h" />
+    <ClInclude Include="WaferPainterView.h" />
+    <ClInclude Include="WorkspaceBar.h" />
+    <ClInclude Include="XYZCollector.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\dev\MapWinGIS\AxInterop.MapWinGIS.dll" />
+    <None Include="..\dev\MapWinGIS\Interop.MapWinGIS.dll" />
+    <None Include="..\Users\KEHINDE ISIJOLA\Downloads\Compressed\mapwindow5-02\src\MW5.Tools\Manuals\Template.html" />
+    <None Include="ClassDiagram.cd" />
+    <None Include="cpp.hint" />
+    <None Include="explore.htm">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="packages.config" />
+    <None Include="resource.hm" />
+    <None Include="Resources\Thumbs.db" />
+    <None Include="res\3dgmove.cur" />
+    <None Include="res\binresou.bin" />
+    <None Include="res\explore.htm">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="res\Home2.avi" />
+    <None Include="res\idb_png2.bin" />
+    <None Include="res\magnify.cur" />
+    <None Include="res\nodrop.cur" />
+    <None Include="res\OurCompany.htm" />
+    <None Include="res\pencil.cur" />
+    <None Include="res\RegistrationPage.htm">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="res\delete.bmp" />
+    <None Include="res\dynamichelp.ico" />
+    <None Include="res\explorer.bmp" />
+    <None Include="res\explorer_hc.bmp" />
+    <None Include="res\fileview.bmp" />
+    <None Include="res\fileview_hc.bmp" />
+    <None Include="res\flag.bmp" />
+    <None Include="res\icon1.ico" />
+    <None Include="res\icons.bmp" />
+    <None Include="res\iconss.bmp" />
+    <None Include="res\info.bmp" />
+    <None Include="res\litebulb.bmp" />
+    <None Include="res\logo.bmp" />
+    <None Include="res\mail.ico" />
+    <None Include="res\menuimages.bmp" />
+    <None Include="res\menuimages24.bmp" />
+    <None Include="res\menuimages_hc.bmp" />
+    <None Include="res\output_bar.ico" />
+    <None Include="res\output_wnd.ico" />
+    <None Include="res\output_wnd_hc.ico" />
+    <None Include="res\pages.bmp" />
+    <None Include="res\pages_hc.bmp" />
+    <None Include="res\pages_small.bmp" />
+    <None Include="res\pages_small_hc.bmp" />
+    <None Include="res\properti.ico" />
+    <None Include="res\properties.bmp" />
+    <None Include="res\properties_hc.bmp" />
+    <None Include="res\properties_wnd.ico" />
+    <None Include="res\properties_wnd_hc.ico" />
+    <None Include="res\ribbon.mfcribbon-ms" />
+    <None Include="res\ribbon1.mfcribbon-ms" />
+    <None Include="res\ribbon2.mfcribbon-ms" />
+    <None Include="res\sort_hc.bmp" />
+    <None Include="res\TitleGraphics.bmp">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="res\LSToolbar.bmp" />
+    <None Include="res\Toolbar256.bmp" />
+    <None Include="res\TopoGraphicxGIS.ico" />
+    <None Include="res\TopoGraphicxGIS.rc2" />
+    <None Include="res\TopoGraphicxGISDoc.ico" />
+    <None Include="res\UserImages.bmp" />
+    <None Include="res\workspace.bmp" />
+    <None Include="res\StartPage.htm">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="res\UserDownload.htm">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="res\UserList.htm">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="res\Zooming.bmp" />
+    <None Include="ReadMe.txt" />
+    <None Include="TopoGraphicxGIS.reg" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="TopoGraphicxGIS.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\MFC\general\Scribble\res\toolbar.bmp" />
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\filelarge.png" />
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\filesmall.png" />
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\formatlarge.PNG" />
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\formatsmall.PNG" />
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\homelarge.png" />
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\homesmall.png" />
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\lineweight.png" />
+    <Image Include="..\mfc\visual c++ 2008 feature pack\drawclient\res\png2.png" />
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\prop24.bmp" />
+    <Image Include="..\MFC\Visual C++ 2008 Feature Pack\DrawClient\res\ribbonicons.png" />
+    <Image Include="HelpFiles\Images\Peregun6464.png" />
+    <Image Include="Report\res\Reportdoc.ico" />
+    <Image Include="Report\res\toolbar.bmp" />
+    <Image Include="Resources\ActivePlugin.ico" />
+    <Image Include="Resources\add.png" />
+    <Image Include="Resources\AddLayer.png" />
+    <Image Include="Resources\AddLayer1.png" />
+    <Image Include="Resources\Angle.ico" />
+    <Image Include="Resources\Apple.png" />
+    <Image Include="Resources\calculator.png" />
+    <Image Include="Resources\Camera.ico" />
+    <Image Include="Resources\category2.png" />
+    <Image Include="Resources\categoryGray.png" />
+    <Image Include="Resources\Caution.png" />
+    <Image Include="Resources\ColorWheel.ico" />
+    <Image Include="Resources\color_scheme.png" />
+    <Image Include="Resources\color_scheme1.png" />
+    <Image Include="Resources\Copy of Hammer.png" />
+    <Image Include="Resources\Copy.png" />
+    <Image Include="Resources\delete.png" />
+    <Image Include="Resources\Dice.png" />
+    <Image Include="Resources\Disk.ico" />
+    <Image Include="Resources\down.png" />
+    <Image Include="Resources\down1.png" />
+    <Image Include="Resources\DropDown.ico" />
+    <Image Include="Resources\Error.png" />
+    <Image Include="Resources\FileFolder.png" />
+    <Image Include="Resources\FileGrid.png" />
+    <Image Include="Resources\FileImage.png" />
+    <Image Include="Resources\FileLine.png" />
+    <Image Include="Resources\FilePoint.png" />
+    <Image Include="Resources\FilePolygon.png" />
+    <Image Include="Resources\file_close.png" />
+    <Image Include="Resources\file_new.png" />
+    <Image Include="Resources\file_saveas.png" />
+    <Image Include="Resources\FolderOpen.png" />
+    <Image Include="Resources\Hammer.png" />
+    <Image Include="Resources\Hammer1.png" />
+    <Image Include="Resources\HammerSmall.ico" />
+    <Image Include="Resources\HammerSmall.png" />
+    <Image Include="Resources\HammerSmall1.png" />
+    <Image Include="Resources\InactivePlugin.ico" />
+    <Image Include="Resources\info.png" />
+    <Image Include="Resources\Label.png" />
+    <Image Include="Resources\layer_add.ico" />
+    <Image Include="Resources\layout_zoom_full_extent.ico" />
+    <Image Include="Resources\layout_zoom_in.ico" />
+    <Image Include="Resources\layout_zoom_out.ico" />
+    <Image Include="Resources\Legend.png" />
+    <Image Include="Resources\LinkData.png" />
+    <Image Include="Resources\Logo48.ico" />
+    <Image Include="Resources\map.png" />
+    <Image Include="Resources\MapWindowLogoPale.png" />
+    <Image Include="Resources\MapWindowLogoPale1.png" />
+    <Image Include="Resources\MapWinLogo.png" />
+    <Image Include="Resources\mnuLayerAdd.png" />
+    <Image Include="Resources\mnuLayerClear.png" />
+    <Image Include="Resources\NewModel.ico" />
+    <Image Include="Resources\NewModel.png" />
+    <Image Include="Resources\NewShape.ico" />
+    <Image Include="Resources\NewShapefile.ico" />
+    <Image Include="Resources\NorthArrow.png" />
+    <Image Include="Resources\PageSetup.ico" />
+    <Image Include="Resources\Pan.ico" />
+    <Image Include="Resources\PanMap.png" />
+    <Image Include="Resources\PluginSubmenu.ico" />
+    <Image Include="Resources\printer.png" />
+    <Image Include="Resources\printer_icon.ico" />
+    <Image Include="Resources\Rectangle.png" />
+    <Image Include="Resources\redbluearrows.png" />
+    <Image Include="Resources\refresh.png" />
+    <Image Include="Resources\refresh1.png" />
+    <Image Include="Resources\reverse.png" />
+    <Image Include="Resources\reverse2.png" />
+    <Image Include="Resources\reverse3.png" />
+    <Image Include="Resources\RunModel.png" />
+    <Image Include="Resources\save.ico" />
+    <Image Include="Resources\ScaleBar.png" />
+    <Image Include="Resources\script.png" />
+    <Image Include="Resources\script1.png" />
+    <Image Include="Resources\select.ico" />
+    <Image Include="Resources\select_all.png" />
+    <Image Include="Resources\select_none.png" />
+    <Image Include="Resources\table.png" />
+    <Image Include="Resources\table_edit.ico" />
+    <Image Include="Resources\table_edit.png" />
+    <Image Include="Resources\table_edit1.png" />
+    <Image Include="Resources\text.png" />
+    <Image Include="Resources\up.png" />
+    <Image Include="Resources\valid.png" />
+    <Image Include="Resources\zoom.png" />
+    <Image Include="Resources\zoom1.png" />
+    <Image Include="Resources\ZoomFullMap.png" />
+    <Image Include="Resources\ZoomFullView.png" />
+    <Image Include="Resources\ZoomInMap.png" />
+    <Image Include="Resources\ZoomOutMap.png" />
+    <Image Include="Resources\zoom_full_extent.ico" />
+    <Image Include="Resources\zoom_in.ico" />
+    <Image Include="Resources\zoom_out.ico" />
+    <Image Include="res\bitmap1.bmp" />
+    <Image Include="res\bitmap_c.bmp" />
+    <Image Include="res\bitmap_e.bmp" />
+    <Image Include="res\bitmap_f.bmp" />
+    <Image Include="res\bitmap_h.bmp" />
+    <Image Include="res\bitmap_m.bmp" />
+    <Image Include="res\bitmap_u.bmp" />
+    <Image Include="res\bmp00001.bmp" />
+    <Image Include="res\bmp00003.bmp" />
+    <Image Include="res\bmp00004.bmp" />
+    <Image Include="res\bmp00005.bmp" />
+    <Image Include="res\bmp00006.bmp" />
+    <Image Include="res\bmp00007.bmp" />
+    <Image Include="res\bmp00008.bmp" />
+    <Image Include="res\bmp00009.bmp" />
+    <Image Include="res\bmpZoom.bmp" />
+    <Image Include="res\bmpZoom.png" />
+    <Image Include="res\buttons.bmp" />
+    <Image Include="res\CogoView.ico" />
+    <Image Include="res\coldtool.bmp" />
+    <Image Include="res\DashStyles.bmp" />
+    <Image Include="res\filelarge.png" />
+    <Image Include="res\filesmall.bmp" />
+    <Image Include="res\font_bar.bmp" />
+    <Image Include="res\formatlarge.PNG" />
+    <Image Include="res\formatsmall.PNG" />
+    <Image Include="res\homeieDoc.ico" />
+    <Image Include="res\homelarge.png" />
+    <Image Include="res\homesmall.png" />
+    <Image Include="res\hottoolb.bmp" />
+    <Image Include="res\hottoolb.png" />
+    <Image Include="res\icons_large.bmp" />
+    <Image Include="res\internet.png" />
+    <Image Include="res\LineStyles.bmp" />
+    <Image Include="res\lineweight.png" />
+    <Image Include="res\list.ico" />
+    <Image Include="res\logo6363.png" />
+    <Image Include="res\main.bmp" />
+    <Image Include="res\main2.bmp" />
+    <Image Include="res\MapPreviewPanel.bmp" />
+    <Image Include="res\measuring_tool.bmp" />
+    <Image Include="res\PNG_TopoSettings.png" />
+    <Image Include="res\ribbonicons.png" />
+    <Image Include="res\StatusBarImage.PNG" />
+    <Image Include="res\t9smallBMP.bmp" />
+    <Image Include="res\TitleGraphics16.bmp" />
+    <Image Include="res\Toolbar.bmp" />
+    <Image Include="res\toolbar1.bmp" />
+    <Image Include="res\toolbarlist.bmp" />
+    <Image Include="res\TopoComputations.bmp" />
+    <Image Include="res\TopoGraphicsMap.bmp" />
+    <Image Include="res\TopoGraphicsMap.png" />
+    <Image Include="res\TopoGraphicxGISICON.ico" />
+    <Image Include="res\TopoHome.bmp" />
+    <Image Include="res\TreeViewStateImages.bmp" />
+    <Image Include="res\wafer.ico" />
+    <Image Include="res\writelarge.bmp" />
+    <Image Include="res\writesmall.bmp" />
+    <Image Include="res\ZoomProject.bmp" />
+    <Image Include="res\zoom_too.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="kicDxfDoc">
+      <HintPath>Release\kicDxfDoc.dll</HintPath>
+    </Reference>
+    <Reference Include="netDxf">
+      <HintPath>Release\netDxf.dll</HintPath>
+    </Reference>
+    <Reference Include="SpeechReco">
+      <HintPath>Release\SpeechReco.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.6\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections">
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Json">
+      <HintPath>..\Users\KEHINDE ISIJOLA\.nuget\packages\system.json\4.6.0\lib\netstandard2.0\System.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TDxfDocument">
+      <HintPath>dxflib sources\TestDxfDocument\bin\Release\TDxfDocument.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMeInfo.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="Trans\Release\vc.nativecodeanalysis.all.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\dev\MWGISSource\src\MapWinGIS.vcxproj">
+      <Project>{1ab93398-2de6-4043-bf6d-d438a794fb86}</Project>
+    </ProjectReference>
+    <ProjectReference Include="PrintLayoutDll\PrintLayoutDll.vcxproj">
+      <Project>{b0871a59-4d88-4135-9e6e-29fc88f5845f}</Project>
+      <CopyLocalSatelliteAssemblies>true</CopyLocalSatelliteAssemblies>
+    </ProjectReference>
+    <ProjectReference Include="PrintLayoutHandlers\PrintLayoutHandlers.vcxproj">
+      <Project>{3e1b1ad1-284c-4dbe-a00c-01020b57fe70}</Project>
+    </ProjectReference>
+    <ProjectReference Include="ProjectionViewerLib\ProjectionViewerLib.csproj">
+      <Project>{4d51e1c6-6bf4-483a-8062-61a3b27e56cd}</Project>
+    </ProjectReference>
+    <ProjectReference Include="RTKLIB-TopoX\app\rnx2rtkp\msc\msc.vcxproj">
+      <Project>{830901ee-9359-489f-ba7e-04289f28d5e0}</Project>
+    </ProjectReference>
+    <ProjectReference Include="TPMS\TPMS.vcxproj">
+      <Project>{9b908909-e376-4ab5-9a91-bcef03285ea3}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="SpeechLib.5.4.dll">
+      <Guid>c866ca3a-32f7-11d2-9602-00c04f8ee628</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>4</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>false</Isolated>
+    </COMReference>
+    <COMReference Include="{4d51e1c6-6bf4-483a-8062-61a3b27e56cd}">
+      <Guid>4d51e1c6-6bf4-483a-8062-61a3b27e56cd</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="$(SolutionDir)\.nuget\NuGet.targets" Condition="Exists('$(SolutionDir)\.nuget\NuGet.targets')" />
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="TopoGraphicxGIS.rc" _x007B_54F4C2F7-ED40-43B7-9D6F-E45965DF7F95_x007D_="CMap1" />
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Enable NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('$(SolutionDir)\.nuget\NuGet.targets')" Text="$([System.String]::Format('$(ErrorText)', '$(SolutionDir)\.nuget\NuGet.targets'))" />
+    <Error Condition="!Exists('packages\WiX.3.11.0\build\wix.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\WiX.3.11.0\build\wix.props'))" />
+    <Error Condition="!Exists('TopoGraphicxGISv30\packages\WiX.3.11.1\build\wix.props')" Text="$([System.String]::Format('$(ErrorText)', 'TopoGraphicxGISv30\packages\WiX.3.11.1\build\wix.props'))" />
+    <Error Condition="!Exists('packages\WiX.3.11.2\build\wix.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\WiX.3.11.2\build\wix.props'))" />
+  </Target>
+</Project>

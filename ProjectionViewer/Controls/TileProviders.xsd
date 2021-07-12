@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema attributeFormDefault="unqualified" 
+           elementFormDefault="qualified" 
+           xmlns:target ="http://www.mapwindow.org/mapwingis/"
+           targetNamespace="http://www.mapwindow.org/mapwingis/" 
+           xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <!-- Global types defintions -->
+  <xs:simpleType name ="projection">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="0"/> <!-- Spherical Mercator -->
+      <xs:enumeration value="1"/> <!-- Amersfoort -->
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name ="mybool">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="0"/>
+      <xs:enumeration value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <!-- Document contents-->
+  <xs:element name="TileProviders">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="TileGroups">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element maxOccurs="unbounded" name="TileGroup">
+                <xs:complexType>
+                  <xs:attribute name="Id" type="xs:unsignedByte" use="required" />
+                  <xs:attribute name="Name" type="xs:string" use="required" />
+                  <xs:attribute name="Expanded" type="target:mybool" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DefaultProviders">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element maxOccurs="unbounded" name="DefaultProvider">
+                <xs:complexType>
+                  <xs:attribute name="Id" type="xs:unsignedByte" use="required" />
+                  <xs:attribute name="GroupId" type="xs:unsignedByte" use="required" />
+                  <xs:attribute name="Name" type="xs:string" use="required" />
+                  <xs:attribute name="Version" type="xs:string" use="optional" />
+                  <xs:attribute name="Selected" type="target:mybool" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="CustomProviders">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element maxOccurs="unbounded" name="CustomProvider">
+                <xs:complexType>
+                  <xs:attribute name="Id" type="xs:unsignedShort" use="required" />
+                  <xs:attribute name="Name" type="xs:string" use="required" />
+                  <xs:attribute name="Projection" type="target:projection" use="required" />
+                  <xs:attribute name="Selected" type="target:mybool" use="required" />
+                  <xs:attribute name="GroupId" type="xs:unsignedByte" use="required" />
+                  <xs:attribute name="UrlPattern" type="xs:string" use="required" />
+                  <xs:attribute name="MaxScale" type="xs:int" use="optional" />
+                  <xs:attribute name="MinScale" type="xs:int" use="optional" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Projections">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element maxOccurs="unbounded" name="Projection">
+                <xs:complexType>
+                  <xs:attribute name="Id" type="xs:unsignedShort" use="required" />
+                  <xs:attribute name="Name" type="target:projection" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

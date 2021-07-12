@@ -1,0 +1,580 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+//#include "..\comresource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.rc""\r\n"
+    "#include ""afxprint.rc""\r\n"
+    "#include ""afxolesv.rc""\r\n"
+    "\0"
+END
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.rc""\r\n"
+    "#include ""afxprint.rc""\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_REPORTTYPE          ICON                    "res\\report.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_REPORTTYPE_INPLACE  BITMAP                  "res\\itoolbar.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_REPORTTYPE MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                ID_FILE_NEW
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&Close",                      ID_FILE_CLOSE
+        MENUITEM "&Save\tCtrl+S",               ID_FILE_SAVE
+        MENUITEM "Save &As...",                 ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "Save As Text",                ID_FILE_SAVEASTEXT
+        MENUITEM "Encripted File",              ID_FILE_ENCRIPTED
+        MENUITEM SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           ID_FILE_PRINT
+        MENUITEM "Print Pre&view",              ID_FILE_PRINT_PREVIEW
+        MENUITEM "Page Se&tup...",              ID_PAGE_SETUP
+        MENUITEM "P&rint Setup...",             ID_FILE_PRINT_SETUP
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "Document Accessibilit&y...",  32817
+        MENUITEM "E&xit\tAlt+F4",               ID_APP_EXIT
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               ID_EDIT_UNDO
+        MENUITEM SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",              ID_EDIT_PASTE
+        MENUITEM "Paste &Special...",           ID_EDIT_PASTE_SPECIAL
+        MENUITEM "&Delete\tDel",                ID_EDIT_CLEAR
+        MENUITEM SEPARATOR
+        MENUITEM "&Find...",                    ID_EDIT_FIND
+        MENUITEM "Find &Next\tF3",              ID_EDIT_REPEAT
+        MENUITEM "&Replace...",                 ID_EDIT_REPLACE
+        MENUITEM SEPARATOR
+        MENUITEM "Select &All",                 ID_EDIT_SELECT_ALL
+        MENUITEM "&Word Wrap",                  ID_WORD_WRAP
+        MENUITEM SEPARATOR
+        MENUITEM "Insert &New Object...",       ID_OLE_INSERT_NEW
+        MENUITEM "Lin&ks...",                   ID_OLE_EDIT_LINKS
+        MENUITEM "<<OLE VERBS GO HERE>>",       ID_OLE_VERB_FIRST
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Toolbar",                    ID_VIEW_TOOLBAR
+        MENUITEM "&Status Bar",                 ID_VIEW_STATUS_BAR
+        MENUITEM SEPARATOR
+        MENUITEM "Set Ta&b Stops...",           ID_SET_TABSTOPS
+        MENUITEM "Set &Font...",                ID_CHOOSE_FONT
+        MENUITEM "Set &Printer Font...",        ID_CHOOSE_PRINT_FONT
+        MENUITEM "&Mirror Display Font",        ID_MIRROR_DISPLAY_FONT
+        MENUITEM SEPARATOR
+        MENUITEM "Tip",                         CG_IDS_TIPOFTHEDAY
+        MENUITEM "Properties",                  ID_VIEW_PROPERTIES
+    END
+    POPUP "&Insert"
+    BEGIN
+        MENUITEM "&Text Template",              ID_PROCESS_INSERTTEXTTEMPLATE
+        MENUITEM "&Calculator Result",          ID_PROCESS_CALCULATOR
+    END
+    POPUP "Tools"
+    BEGIN
+        MENUITEM "Calculator",                  34775
+    END
+    POPUP "&Window"
+    BEGIN
+        MENUITEM "&Cascade",                    ID_WINDOW_CASCADE
+        MENUITEM "&Tile",                       ID_WINDOW_TILE_HORZ
+        MENUITEM "&Arrange Icons",              ID_WINDOW_ARRANGE
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About TopoGraphicxGIS...",          ID_APP_ABOUT
+        MENUITEM "Report Help",                 ID_HELP_REPORTHELP
+    END
+END
+
+IDR_CNTR_REPORTTYPE_IP MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                ID_FILE_NEW
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&Close",                      ID_FILE_CLOSE
+        MENUITEM "&Save\tCtrl+S",               ID_FILE_SAVE
+        MENUITEM "Save &As...",                 ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           ID_FILE_PRINT
+        MENUITEM "Print Pre&view",              ID_FILE_PRINT_PREVIEW
+        MENUITEM "P&rint Setup...",             ID_FILE_PRINT_SETUP
+        MENUITEM SEPARATOR
+        MENUITEM "Sen&d...",                    ID_FILE_SEND_MAIL
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    MENUITEM SEPARATOR
+    MENUITEM SEPARATOR
+    POPUP "&Window"
+    BEGIN
+        MENUITEM "&New Window",                 ID_WINDOW_NEW
+        MENUITEM "&Cascade",                    ID_WINDOW_CASCADE
+        MENUITEM "&Tile",                       ID_WINDOW_TILE_HORZ
+        MENUITEM "&Arrange Icons",              ID_WINDOW_ARRANGE
+    END
+END
+
+IDR_REPORTTYPE_INPLACE MENU
+BEGIN
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               ID_EDIT_UNDO
+        MENUITEM SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",              ID_EDIT_PASTE
+        MENUITEM "&Delete\tDel",                ID_EDIT_CLEAR
+        MENUITEM SEPARATOR
+        MENUITEM "&Find...",                    ID_EDIT_FIND
+        MENUITEM "Find &Next\tF3",              ID_EDIT_REPEAT
+        MENUITEM "&Replace...",                 ID_EDIT_REPLACE
+        MENUITEM SEPARATOR
+        MENUITEM "Select &All",                 ID_EDIT_SELECT_ALL
+        MENUITEM "&Word Wrap",                  ID_WORD_WRAP
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "Set Ta&b Stops...",           ID_SET_TABSTOPS
+        MENUITEM "Set &Font...",                ID_CHOOSE_FONT
+        MENUITEM "Set &Printer Font...",        ID_CHOOSE_PRINT_FONT
+        MENUITEM "&Mirror Display Font",        ID_MIRROR_DISPLAY_FONT
+        MENUITEM SEPARATOR
+        MENUITEM "&Update Now...",              ID_VIEW_UPDATENOW
+    END
+    MENUITEM SEPARATOR
+    MENUITEM SEPARATOR
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About SuperPad...",          ID_APP_ABOUT
+    END
+END
+
+IDR_REPORTTYPE_EMBEDDED MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\aCtrl+N",                ID_FILE_NEW
+        MENUITEM "&Open...\aCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&Close",                      ID_FILE_CLOSE
+        MENUITEM "&Update <container>",         ID_FILE_UPDATE
+        MENUITEM "Save Copy &As...",            ID_FILE_SAVE_COPY_AS
+        MENUITEM SEPARATOR
+        MENUITEM "&Print...\aCtrl+P",           ID_FILE_PRINT
+        MENUITEM "Print Pre&view",              ID_FILE_PRINT_PREVIEW
+        MENUITEM "Page Se&tup...",              ID_PAGE_SETUP
+        MENUITEM "P&rint Setup...",             ID_FILE_PRINT_SETUP
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit && return to <container>\aAlt+F4", ID_APP_EXIT
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               ID_EDIT_UNDO
+        MENUITEM SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",              ID_EDIT_PASTE
+        MENUITEM "&Delete\tDel",                ID_EDIT_CLEAR
+        MENUITEM SEPARATOR
+        MENUITEM "&Find...",                    ID_EDIT_FIND
+        MENUITEM "Find &Next\tF3",              ID_EDIT_REPEAT
+        MENUITEM "&Replace...",                 ID_EDIT_REPLACE
+        MENUITEM SEPARATOR
+        MENUITEM "Select &All",                 ID_EDIT_SELECT_ALL
+        MENUITEM "&Word Wrap",                  ID_WORD_WRAP
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Toolbar",                    ID_VIEW_TOOLBAR
+        MENUITEM "&Status Bar",                 ID_VIEW_STATUS_BAR
+        MENUITEM SEPARATOR
+        MENUITEM "Set Ta&b Stops...",           ID_SET_TABSTOPS
+        MENUITEM "Set &Font...",                ID_CHOOSE_FONT
+        MENUITEM "Set &Printer Font...",        ID_CHOOSE_PRINT_FONT
+        MENUITEM "&Mirror Display Font",        ID_MIRROR_DISPLAY_FONT
+    END
+    POPUP "&Window"
+    BEGIN
+        MENUITEM "&Cascade",                    ID_WINDOW_CASCADE
+        MENUITEM "&Tile",                       ID_WINDOW_TILE_HORZ
+        MENUITEM "&Arrange Icons",              ID_WINDOW_ARRANGE
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About TopoGraphicxGIS...",          ID_APP_ABOUT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_REPORTTYPE_INPLACE ACCELERATORS
+BEGIN
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL, NOINVERT
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL, NOINVERT
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY, ALT, NOINVERT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT, NOINVERT
+    VK_F3,          ID_EDIT_REPEAT,         VIRTKEY, NOINVERT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL, NOINVERT
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT, NOINVERT
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL, NOINVERT
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL, NOINVERT
+    VK_ESCAPE,      ID_CANCEL_INPLACE,      VIRTKEY, NOINVERT
+END
+
+IDR_REPTYPE_CNTR_IP ACCELERATORS
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "P",            ID_FILE_PRINT,          VIRTKEY, CONTROL
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT
+    VK_F1,          ID_CONTEXT_HELP,        VIRTKEY, SHIFT
+    VK_F1,          ID_HELP,                VIRTKEY 
+    VK_ESCAPE,      ID_CANCEL_EDIT_CNTR,    VIRTKEY, NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_SET_TABSTOPS DIALOG 0, 0, 161, 46
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Set Tab Stops"
+FONT 8, "Helv"
+BEGIN
+    LTEXT           "&Tab Stops:",IDC_STATIC,6,14,37,8
+    EDITTEXT        IDC_EDIT_TABS,50,12,49,12,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,111,4,40,15
+    PUSHBUTTON      "Cancel",IDCANCEL,111,23,40,14
+END
+
+IDD_PAGE_SETUP DIALOG 0, 0, 195, 73
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Page Setup"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "&Header:",IDC_STATIC,7,8,30,9
+    EDITTEXT        IDC_HEADER,37,7,106,13,ES_AUTOHSCROLL
+    CONTROL         "File Time",IDC_HEADER_FILE,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,6,23,49,10
+    CONTROL         "System Time",IDC_HEADER_SYSTEM,"Button",BS_AUTORADIOBUTTON,58,23,61,10
+    LTEXT           "&Footer:",IDC_STATIC,7,41,29,9
+    EDITTEXT        IDC_FOOTER,37,40,106,13,ES_AUTOHSCROLL
+    CONTROL         "File Time",IDC_FOOTER_FILE,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,6,56,49,10
+    CONTROL         "System Time",IDC_FOOTER_SYSTEM,"Button",BS_AUTORADIOBUTTON,58,56,61,10
+    DEFPUSHBUTTON   "OK",IDOK,147,5,42,14
+    PUSHBUTTON      "Cancel",IDCANCEL,147,23,42,14
+END
+
+IDD_INSERTION_PREVIEW_DLG DIALOGEX 0, 0, 330, 193
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION
+CAPTION "Insertion Preview"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,273,15,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,218,15,50,14
+    LISTBOX         IDC_INSERTION_LIST,233,59,76,110,LBS_USETABSTOPS | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_INSERT,7,15,206,149,ES_MULTILINE | ES_WANTRETURN
+    PUSHBUTTON      "Insert",IDC_BTN_INSERT,243,36,55,13
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_INSERTION_PREVIEW_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 323
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 186
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_NEW             "Create a new document"
+    ID_FILE_OPEN            "Open an existing document"
+    ID_FILE_CLOSE           "Close the active document"
+    ID_FILE_SAVE            "Save the active document"
+    ID_FILE_SAVE_AS         "Save the active document with a new name"
+    ID_FILE_PRINT_SETUP     "Change the printer and printing options"
+    ID_FILE_PRINT           "Print the active document"
+    ID_FILE_PRINT_PREVIEW   "Display full pages"
+END
+
+STRINGTABLE
+BEGIN
+    ID_APP_ABOUT            "Display program information, version number and copyright"
+    ID_APP_EXIT             "Quit the application; prompts to save documents"
+    ID_HELP_INDEX           "List Help topics"
+    ID_HELP_USING           "Display instructions about how to use help"
+    ID_CONTEXT_HELP         "Display help for clicked on buttons, menus and windows"
+    ID_HELP                 "Display help for current task or command"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_CLEAR           "Erase the selection"
+    ID_EDIT_COPY            "Copy the selection and puts it on the Clipboard"
+    ID_EDIT_CUT             "Cut the selection and puts it on the Clipboard"
+    ID_EDIT_FIND            "Find the specified text"
+    ID_EDIT_PASTE           "Insert Clipboard contents"
+    ID_EDIT_REPEAT          "Repeat last find command"
+    ID_EDIT_REPLACE         "Replace specific text with different text"
+    ID_EDIT_SELECT_ALL      "Select the entire document"
+    ID_EDIT_UNDO            "Undo the last action"
+END
+
+STRINGTABLE
+BEGIN
+    ID_VIEW_TOOLBAR         "Show or hide the toolbar"
+    ID_VIEW_STATUS_BAR      "Show or hide the status bar"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PAGE_SETUP           "Set headers, footers, and margins"
+    ID_CHOOSE_PRINT_FONT    "Set font for printing"
+    ID_TOOLS_CALCULATOR     "View Calculator"
+    IDS_INS_PREVIEW         "Insertion Text Preview "
+    IDS_INSERTION0          "Introduction:INTRODUCTION\r\nThis report contains details of work performed to actualise the project.\r\n"
+    IDS_INSERTION1          "Coordinate Listing:COORDINATE LISTING\r\nBelow is a List of Coordinates in the form Point Id, Northing, Easting\r\n\r\n"
+    IDS_INSERTION2          "Commissionning:COMMISSIONING\r\nMessrs <Kehinde Isijola & Co> was commissioned by the <Lands And Housing Office> vide the letter Reference No. <XXXXXX> dated <21st October, 2007> to <establish Horizontal and Vertical Control> at <Yaba, Lagos>\r\n\r\n"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCCLOSE         "Close the active window and prompts to save the documents"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+    AFX_IDS_MDICHILD        "Activate this window"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_PREVIEW_CLOSE   "Close print preview mode"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "Report"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+    AFX_IDS_HELPMODEMESSAGE "Select an object on which to get Help"
+END
+
+STRINGTABLE
+BEGIN
+    IDR_REPORTTYPE          "\nReport\nReport (Text) Document\nReport Files (*.rpt)\n.rpt\nReport.Document\nTopoGraphicxGIS Report Document\nReport\nReport Files"
+END
+
+STRINGTABLE
+BEGIN
+    ID_CHOOSE_FONT          "Select display font for this window"
+END
+
+STRINGTABLE
+BEGIN
+    ID_SET_TABSTOPS         "Set tab stops for this window"
+    ID_WORD_WRAP            "Toggle on/off word-wrap mode"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_DISK_SPACE_UNAVAIL  "Unavailable"
+    IDS_DISK_SPACE          "%lu KB Free"
+    IDS_MATH_COPR_NOTPRESENT "Not present"
+    IDS_MATH_COPR_PRESENT   "Present"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_PHYSICAL_MEM        "%lu KB"
+END
+
+STRINGTABLE
+BEGIN
+    IDP_ERR_GET_PRINTER_DC  "Cannot get printer device context."
+    IDP_ERR_GET_DEVICE_DEFAULTS "Cannot get printer device defaults."
+END
+
+STRINGTABLE
+BEGIN
+    ID_MIRROR_DISPLAY_FONT  "Use same font for printing as for display"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_INSERTION3          "Area Computations:AREA COMPUTATIONS, etc.\r\nListed below, plot by plot, are the reverse computations of distance and bearing and the area for each plot\r\n\r\n"
+    IDS_INSERTION4          "Sorround Beacons:SORROUND BEACONS\r\nListed below are the beacons sorrounding each plot\r\n\r\n"
+    IDS_INSERTION5          "Reconnaissance:RECONNAISSANCE\r\nA thorough recce of the project was carried out to locate existing control points and to determine the optimum locations of the traverse stations. The selection of the traverse stations were guided by:\r\n\tIntervisibility between stations\r\n\tSafety of the survey beacons.\r\nThe control beacons were located at points where they could not be easily destroyed. The minimum distance of 250m between consecutive control points could not be strictly adhered to as there were many bends along the routes which traverse stations had to be established.\r\nA total of 30 stations were established.\r\n\r\n"
+    IDS_INSERTION6          "Line Clearing:LINE CLEARING\r\nSubstantial cutting and clearing were carried out to obtain intervisibility between consecutive stations. A total distance of < 5 > kilometre was clearing.\r\n\r\n"
+    IDS_INSERTION7          "Project Specifications:PROJECT SPECIFICATIONS\r\nThe project specifications were given as follows:\r\nMonumentations:\r\n\tIn accodance with Federal Survey Specifications for Township Mapping.\r\nTraverse\r\n\tIn accordance with Federal Survey Specifications.\r\nLevelling:\r\n\tIn accordance with Federal Survey Specifications.\r\nNote:All specifications are attached as appendices to this report\r\n\r\n  "
+    IDS_INSERTION8          "Scope Of Work:SCOPE OF WORK\r\nThe survey works include the following:\r\n\tReconnaissane (Recce).\r\n\tLine Clearing and preparationr\r\n\tConstruction of standard survey beacons at each <survey> stations.\r\n\tTraverse survey for the determination of the Y, X coordinates of the survey beacons.\r\n\tAzimuth observations.\r\n\tSpirit levelling for determining the heights of survey beacons.\r\n\tData processing.\r\n\tDescription of the positions of the established controls.\r\n\tTechnical report.\r\n\r\n"
+    IDS_INSERTION9          "Equipment Used1:EQUIPMENT USED\r\nThe following equipments were used for fieldwork:\r\n\tWild T2 Theodolie for angular observtions.\r\n\tWild D1 4L (Electronic Distance Measuring) EDM Eduipment with accessories.\r\n\tOther basic survey equipments\r\n\r\n"
+    IDS_INSERTION10         "Equipment Used2:EQUIPMENTS USED\r\n\t1. South Total Station NTS-325\r\n\t2. Ashtech Pro-Mark II Single Frequency Receiver\r\n\tMeasuring Chain\r\n\tOther basic survey equipments\r\n"
+    IDS_INSERTION11         "Instrumentation:INSTRUMENTATION\r\nIn keeping with the technical requirements provided for this project, the following equipments were deployed to site for effective and accurate data acquisition\r\n\r\n"
+    IDS_INSERTION12         "Survey Information:SURVEY INFORMATION\r\nThe survey information for the project was obtained from the <Federal Survey Department>.\r\nInformation obtained includes:\r\n\tItem Number;\r\n\tPlan Number;\r\n\tComputation Number;\r\n\tPillar Numbers; and\r\n\tCoordinates of Existing Control Points.\r\nNote:All information obtained are attached as appendices to this report.\r\n"
+    IDS_INSERTION13         "Construction of survey beacons:CONSTRUCTION OF SURVEY BEACONS\r\nThe survey beacons were constructed <in-situ>. Each pillar was constructed to dimensions of <300mm> by <300mm> by <1000mm> buried about <200mm> above the ground. The mixture is of four parts sand, two parts gravel and one part cement. Each pillar was reinforced with 1200mm long by 40mm diameter galvanized iron pipe with the centre marked by a brass bolt. Identification numbers were written on the pillars in consecutive order.\r\n\r\n"
+    IDS_INSERTION14         "Levelling:LEVELLING\r\nThe height of the <survey> beacons were determined by <third> order spirit levelling. Each consecutive <survey> beacon was levelled in both directions. The distances between level and staff stations were made equal to eliminate collimation errors. The distances were not graeter than <25m>. The misclosure of each line was checked to be within third order levelling accuracy given as M = 16mm x square root of the distance of levelling."
+    IDS_INSERTION15         "Survey Station Descriptions:SURVEY STATION DESCRIPTION\r\nThe location of each established control point was described with reference to existing cultural, natural and man-made features. Compass bearings were taken from the station to these features. Distances to accessible features were also measured. The data so obtained were plotted on ""Station Description Sheet"" which form part of this report."
+    IDS_INSERTION16         "Data Processing:DATA PROCESSING\r\nThe data processing was performed using Topographic Plan Expert V1.0 with the following processing capabilities:"
+    IDS_INSERTION17         "Notice to Owner/Occupier:NOTICE TO OWNER/OCCUPIER\r\nAll owners/occupiers of properties were served prior notice of intention to carry out survey. The aim is to make them aware of intentions to survey and to be prepared for the day stated in the notice.\r\nThis made them to respond positively and made the survey exercise trouble free. Serving of notice is a survey regulation requirement.\r\n\r\n"
+    IDS_INSERTION18         "Detailling:DETAILLING\r\nAll details within and around the property were taken using <total station equipment>. All field bookings are included in the appendix at the end of this report. Details, which include building position and dimensions, roads, drainages, etc., were taken where they exist.\r\n\r\n"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_INSERTION19         "Pillaring and numbering:PILLARING AND NUMBERING\r\nThe process of pillaring started as soon as all points were identified and marked. Specified dimensions for <the boundary> pillars were made and emplaced at the marked points. All prefixes and numbers of existing pillars were retained.\r\n\r\n"
+    IDS_INSERTION20         "Reconnaissance (Recce):RECONNAISSANCE (RECCE)\r\nThis exercise commenced as soon as we finished the serving of notices to all owners/occupiers. This period was also used to access the entire area so as to come up with a plan to ensure that the survey work is carried out with utmost care and accuracy as demanded by the technical specifications.\r\nAll points to be used for pillars were marked and existing pillars noted. Reactions of the people to surveyors were noted and found to be <cordial> with <no> dangers envisaged.\r\n"
+    IDS_INSERTION21         "Levelling Reduction and adjustment:LEVELLING REDUCTION AND ADJUSTMENT\r\nThe levelling was adjusted by the <rise and fall> method. The mean of the first and second levelling to each point was taken as the unadjusted height.\r\nThe misclosure in height in the forward and backward levelling was <0.035>m against the expected accuracy given by 16mm x square root <10> or <51>mm.\r\nThe misclosure was distributed cummulatively over level of the consecutive points.\r\n\r\n"
+    IDS_INSERTION22         "The final coordinates:\tHE FINAL COORDINATES\r\nThe final coordinates are listed below.\r\n"
+    IDS_INSERTION23         "Materials submitted:MATERIALS SUBMITTED\r\nThe following materials are submitted on the project.\r\n\t<1> copy of this technical report.\r\n\tAll the Topographic Plan Expert v1.0 documents.\r\n\t<5> traverse field books.\r\n\t<2> astronomical observation field books.\r\n\t<2> levelling field books.\r\n\r\n"
+    IDS_INSERTION24         "bearing:BEARING\r\nThe closing error in bearing for each azimuth control line as given by the difference between the deduced and observed bearing/azimuth on the control line or the closing station, is distributed among the stations within the bearing/azimuth control lines.\r\n"
+    IDS_INSERTION25         "Linear accuracy:LINEAR ACCURACY\r\nThe linear closing errors in the northing and easting were <0.0135>m and <0.232>m respectively over a distance of <10.004>km; which give a linear accuracy of 137,000>.\r\n\r\n"
+    IDS_INSERTION_END       "End Of Report ***:"
+END
+
+STRINGTABLE
+BEGIN
+    CG_IDS_TIPOFTHEDAY      "View tips of the day"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "afxres.rc"
+#include "afxprint.rc"
+#include "afxolesv.rc"
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

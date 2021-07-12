@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?define iconsource= "C:\TopoGraphicxGIS20\res\" ?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+	<Fragment>
+    <UI>
+      <Dialog Id="InvalidPidDlg"
+
+              Width="260"
+              Height="85"
+              Title="[ProductName] Setup"
+              NoMinimize="yes">
+
+        <Control   Id="myMaskedEdit"
+                  Type="MaskedEdit"
+                  Text="[PIDTemplate]"
+                  Property="PIDKEY"
+                  Height="17"
+                  Width="150"
+                  X="50"
+                  Y="50"
+                 />
+
+        <Control   Id="myPathEdit"
+                   Type="PathEdit"
+                   Property="INSTALLFOLDER"
+                   Height="17"
+                   Width="200"
+                   X="50"
+                   Y="50" />
+
+        <Control    Id="myEdit"
+                    Type="Edit"
+                    Property="USER_NAME"
+                    Text="{\Tahoma_Bold}{50}"
+                    Height="17"
+                    Width="100"
+                    X="50"
+                    Y="50" />
+
+        <Control Id="Back"
+                 Type="PushButton"
+                 X="180"
+                 Y="243"
+                 Width="100"
+                 Height="17"
+                 Text="Back">
+          <!--Publish Event="NewDialog"   Value="InstallDlg" /-->
+          <Publish Event="EndDialog"  Value="Return" />
+        </Control>
+
+        <Control Id="OKButton"
+                 Type="PushButton"
+                 Height="17"
+                 Width="56"
+                 X="50"
+                 Y="70"
+                 Text="OK">
+
+          <Publish Event="SetTargetPath"
+                   Value="INSTALLFOLDER"
+                   Order="1">1</Publish>
+        </Control>
+
+      </Dialog>
+
+
+    </UI>
+
+    <!-->Binary Id="Exclaim.ico" SourceFile="$(var.iconsource)Exclaim.ico" /-->
+    <Icon Id="Exclaim" SourceFile="$(var.iconsource)TopoGraphicxGIS.ico" />
+
+    <InstallUISequence>
+      <Show Dialog="InvalidPidDlg"   Before="ExecuteAction" />
+    </InstallUISequence>
+  </Fragment>
+</Wix>

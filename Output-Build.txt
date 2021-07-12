@@ -1,0 +1,18 @@
+﻿1>------ Build started: Project: TopoGraphicxGIS, Configuration: Release Win32 ------
+1>Restoring NuGet packages...
+1>To prevent NuGet from downloading packages during build, open the Visual Studio Options dialog, click on the Package Manager node and uncheck 'Allow NuGet to download missing packages'.
+1>All packages listed in packages.config are already installed.
+1>pageset.cpp
+1>MainFrm.obj : warning LNK4248: unresolved typeref token (0100001C) for '_IMAGELIST'; image may not run
+1>LegendView.obj : warning LNK4248: unresolved typeref token (0100001A) for '_IMAGELIST'; image may not run
+1>filenewd.obj : warning LNK4248: unresolved typeref token (0100001A) for '_IMAGELIST'; image may not run
+1>CustomProperties.obj : warning LNK4248: unresolved typeref token (0100001A) for '_IMAGELIST'; image may not run
+1>CalendarBar.obj : warning LNK4248: unresolved typeref token (0100001A) for '_IMAGELIST'; image may not run
+1>AppComponents.obj : warning LNK4248: unresolved typeref token (0100001A) for '_IMAGELIST'; image may not run
+1>TopoGraphicxGISView.obj : warning LNK4248: unresolved typeref token (01000022) for '_TREEITEM'; image may not run
+1>FolderBar.obj : warning LNK4248: unresolved typeref token (0100002C) for '_TREEITEM'; image may not run
+1>LegendView.obj : warning LNK4248: unresolved typeref token (0100001B) for '_TREEITEM'; image may not run
+1>FileView.obj : warning LNK4248: unresolved typeref token (0100001B) for '_TREEITEM'; image may not run
+1>TopoGraphicxGIS.vcxproj -> C:\TopoGraphicxGIS20\.\Release\TopoGraphicxGIS.exe
+1>Done building project "TopoGraphicxGIS.vcxproj".
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========

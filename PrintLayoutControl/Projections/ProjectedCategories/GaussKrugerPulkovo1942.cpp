@@ -1,0 +1,197 @@
+﻿using namespace System;
+
+#include "GaussKrugerPulkovo1942.h"
+#include "../ProjectionInfo.h"
+
+namespace TopoGraphicxGIS
+{
+	namespace Projections
+	{
+		namespace ProjectedCategories
+		{
+
+			GaussKrugerPulkovo1942::GaussKrugerPulkovo1942()
+			{
+				Pulkovo19423DegreeGKCM102E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=102 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM105E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=105 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM108E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=108 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM111E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=111 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM114E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=114 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM117E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=117 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM120E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=120 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM123E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=123 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM126E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=126 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM129E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=129 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM132E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=132 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM135E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=135 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM138E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=138 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM141E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=141 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM144E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=144 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM147E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=147 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM150E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=150 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM153E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=153 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM156E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=156 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM159E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=159 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM162E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=162 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM165E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=165 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM168E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=168 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM168W = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-168 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM171E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=171 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM171W = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-171 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM174E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=174 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM174W = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-174 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM177E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=177 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM177W = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-177 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM180E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=180 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM21E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=21 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM24E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=24 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM27E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=27 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM30E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=30 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM33E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=33 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM36E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=36 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM39E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=39 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM42E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=42 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM45E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=45 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM48E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=48 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM51E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=51 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM54E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=54 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM57E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=57 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM60E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=60 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM63E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=63 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM66E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=66 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM69E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=69 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM72E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=72 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM75E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=75 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM78E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=78 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM81E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=81 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM84E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=84 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM87E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=87 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM90E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=90 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM93E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=93 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM96E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=96 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKCM99E = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=99 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone10 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=30 +k=1.000000 +x_0=10500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone11 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=33 +k=1.000000 +x_0=11500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone12 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=36 +k=1.000000 +x_0=12500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone13 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=39 +k=1.000000 +x_0=13500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone14 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=42 +k=1.000000 +x_0=14500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone15 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=45 +k=1.000000 +x_0=15500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone16 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=48 +k=1.000000 +x_0=16500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone17 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=51 +k=1.000000 +x_0=17500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone18 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=54 +k=1.000000 +x_0=18500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone19 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=57 +k=1.000000 +x_0=19500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone20 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=60 +k=1.000000 +x_0=20500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone21 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=63 +k=1.000000 +x_0=21500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone22 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=66 +k=1.000000 +x_0=22500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone23 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=69 +k=1.000000 +x_0=23500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone24 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=72 +k=1.000000 +x_0=24500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone25 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=75 +k=1.000000 +x_0=25500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone26 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=78 +k=1.000000 +x_0=26500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone27 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=81 +k=1.000000 +x_0=27500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone28 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=84 +k=1.000000 +x_0=28500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone29 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=87 +k=1.000000 +x_0=29500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone30 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=90 +k=1.000000 +x_0=30500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone31 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=93 +k=1.000000 +x_0=31500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone32 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=96 +k=1.000000 +x_0=32500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone33 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=99 +k=1.000000 +x_0=33500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone34 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=102 +k=1.000000 +x_0=34500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone35 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=105 +k=1.000000 +x_0=35500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone36 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=108 +k=1.000000 +x_0=36500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone37 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=111 +k=1.000000 +x_0=37500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone38 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=114 +k=1.000000 +x_0=38500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone39 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=117 +k=1.000000 +x_0=39500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone40 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=120 +k=1.000000 +x_0=40500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone41 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=123 +k=1.000000 +x_0=41500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone42 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=126 +k=1.000000 +x_0=42500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone43 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=129 +k=1.000000 +x_0=43500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone44 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=132 +k=1.000000 +x_0=44500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone45 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=135 +k=1.000000 +x_0=45500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone46 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=138 +k=1.000000 +x_0=46500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone47 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=141 +k=1.000000 +x_0=47500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone48 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=144 +k=1.000000 +x_0=48500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone49 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=147 +k=1.000000 +x_0=49500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone50 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=150 +k=1.000000 +x_0=50500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone51 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=153 +k=1.000000 +x_0=51500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone52 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=156 +k=1.000000 +x_0=52500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone53 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=159 +k=1.000000 +x_0=53500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone54 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=162 +k=1.000000 +x_0=54500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone55 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=165 +k=1.000000 +x_0=55500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone56 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=168 +k=1.000000 +x_0=56500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone57 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=171 +k=1.000000 +x_0=57500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone58 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=174 +k=1.000000 +x_0=58500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone59 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=177 +k=1.000000 +x_0=59500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone60 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=180 +k=1.000000 +x_0=60500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone61 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-177 +k=1.000000 +x_0=61500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone62 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-174 +k=1.000000 +x_0=62500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone63 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-171 +k=1.000000 +x_0=63500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone64 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-168 +k=1.000000 +x_0=64500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone7 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=21 +k=1.000000 +x_0=7500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone8 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=24 +k=1.000000 +x_0=8500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo19423DegreeGKZone9 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=27 +k=1.000000 +x_0=9500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone10 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=57 +k=1.000000 +x_0=10500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone10N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=57 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone11 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=63 +k=1.000000 +x_0=11500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone11N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=63 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone12 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=69 +k=1.000000 +x_0=12500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone12N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=69 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone13 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=75 +k=1.000000 +x_0=13500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone13N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=75 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone14 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=81 +k=1.000000 +x_0=14500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone14N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=81 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone15 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=87 +k=1.000000 +x_0=15500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone15N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=87 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone16 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=93 +k=1.000000 +x_0=16500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone16N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=93 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone17 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=99 +k=1.000000 +x_0=17500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone17N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=99 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone18 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=105 +k=1.000000 +x_0=18500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone18N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=105 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone19 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=111 +k=1.000000 +x_0=19500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone19N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=111 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone2 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=9 +k=1.000000 +x_0=2500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone20 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=117 +k=1.000000 +x_0=20500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone20N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=117 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone21 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=123 +k=1.000000 +x_0=21500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone21N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=123 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone22 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=129 +k=1.000000 +x_0=22500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone22N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=129 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone23 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=135 +k=1.000000 +x_0=23500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone23N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=135 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone24 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=141 +k=1.000000 +x_0=24500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone24N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=141 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone25 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=147 +k=1.000000 +x_0=25500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone25N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=147 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone26 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=153 +k=1.000000 +x_0=26500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone26N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=153 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone27 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=159 +k=1.000000 +x_0=27500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone27N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=159 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone28 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=165 +k=1.000000 +x_0=28500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone28N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=165 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone29 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=171 +k=1.000000 +x_0=29500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone29N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=171 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone2N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=9 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone3 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=15 +k=1.000000 +x_0=3500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone30 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=177 +k=1.000000 +x_0=30500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone30N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=177 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone31 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-177 +k=1.000000 +x_0=31500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone31N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-177 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone32 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-171 +k=1.000000 +x_0=32500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone32N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=-171 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone3N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=15 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone4 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=21 +k=1.000000 +x_0=4500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone4N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=21 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone5 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=27 +k=1.000000 +x_0=5500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone5N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=27 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone6 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=33 +k=1.000000 +x_0=6500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone6N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=33 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone7 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=39 +k=1.000000 +x_0=7500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone7N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=39 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone8 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=45 +k=1.000000 +x_0=8500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone8N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=45 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone9 = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=51 +k=1.000000 +x_0=9500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+				Pulkovo1942GKZone9N = gcnew ProjectionInfo("+proj=tmerc +lat_0=0 +lon_0=51 +k=1.000000 +x_0=500000 +y_0=0 +ellps=krass +units=m +no_defs ");
+
+			}
+		}
+	}
+}

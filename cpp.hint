@@ -1,0 +1,6 @@
+// Hint files help the Visual Studio IDE interpret Visual C++ identifiers
+// such as names of functions and macros.
+// For more information see https://go.microsoft.com/fwlink/?linkid=865984
+#define GetRValue(rgb) (LOBYTE(rgb))
+#define TRY { AFX_EXCEPTION_LINK _afxExceptionLink; try {
+#define EVENT_DELEGATE_ENTRY(MEMBER, ARG0, ARG1) void MEMBER(ARG0 arg0,ARG1 arg1) { if(m_p_native_target == NULL) throw gcnew System::ArgumentNullException("Delegate call failed: Native sink was not attached or has already detached from the managed proxy (m_p_native_target == NULL). Hint: see if native sink was destructed or not constructed properly"); m_p_native_target->MEMBER(arg0,arg1); }

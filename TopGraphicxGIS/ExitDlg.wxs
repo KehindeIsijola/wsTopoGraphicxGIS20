@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Fragment>
+    <UI>
+
+      <Dialog Id="ExitDlg"
+              Width="370"
+              Height="270"
+                Title="[ProductName] Setup"  >
+
+        <Control Id="Finish"
+                Type="PushButton"
+                X="180"
+                Y="243"
+                Width="56"
+                Height="17"
+                Default="yes"
+                Cancel="yes"
+                Text="Finish">
+          <Publish Event="EndDialog"    Value="Exit" />
+        </Control>
+
+        <Control Id="Description"
+                 Type="Text"
+                 X="50"
+                 Y="70"
+                 Width="220"
+                 Height="80"
+                 Text="[ProductName] setup has completed successfully. Click 'Finish' to exit the Setup Wizard."/>
+
+      </Dialog>
+      
+    </UI>
+    <InstallUISequence>
+      <Show Dialog="ExitDlg"     OnExit="success" />
+    </InstallUISequence>
+    <AdminUISequence>
+      <Show Dialog="ExitDlg" OnExit="success" />
+    </AdminUISequence>
+  </Fragment>
+</Wix>

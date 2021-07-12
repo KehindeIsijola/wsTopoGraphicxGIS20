@@ -1,0 +1,1435 @@
+ <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<Title>Creating Dxf File</Title>
+</HEAD>
+<BODY><P>
+Here is a screenshot of kicDxfWriter<A HREF = "Screenshot.bmp">                      <IMG ALIGN =TOP | CENTER | RIGHT SRC = "Screenshot.bmp"  ISMAP> </A>  </P
+
+What is a DXF File  
+<P>
+<STRONG>DXF files is a type of drawing interchange file used to transfer data between various applications.
+A DXF (drawing interchange format) file is either a binary or an ASCII representation of a drawing file. It is often used to share drawing data between other CAD programs.</P>
+<P>You can convert a DXF file to DWG format by opening the file and saving it in DWG format. You can then work with the resulting drawing file as you would with any other drawing file</STRONG>.<HR>
+<I>Source: AutoCad 2010 Help</I></P>
+<P>To open a DXF file</P><P>
+Click File menu Open.</P><P>
+In the<I> Select File dialog box, </I>, in the<I> Files of Type box</I>, select DXF (*.dxf). </P><P>
+Find and select the DXF file you want to import, or enter the name of the DXF file at<I> File Name</I>. textbox </P><P>Merge files menu to invoke Merge File Dialog.</P>
+<STRONG><P>Settings Menu... invokes a Properties Dialog box.</P> <P>From it, the following items can be set:</P>
+<I><P>Locality of survey</P>
+<P>Reference Plan Number</P>
+<P>Show Area (true or false) to show area items as part of drawing</P>
+<P>Show Area Listing for tabular listing of areas in drawing</P>
+<P>State/Province/Region </P>
+<P>Surveyor's Address</P>
+<P>Surveyor's Name</P>
+<P>Title on the Survey</P>
+</I><P>And the following information are displayed:</P>
+<I><P>Area Listing text size</P>
+<P>Area text size</P>
+<P>BeaconId text size</P>
+<P>Block And Plot text size</P>
+<P>Coordinates  text size</P>
+<P>Date text size</P>
+<P>Distance And Bearing(db)
+text size</P>
+<P>Orientation Text size</P>
+<P>Other Plan Items text size</P>
+<P>Plan Number text size</P>
+<P>Scale Text size</P>
+<P>Surveyor's Name text size</P>
+<P>Title Buddy (all items associated with title) text size</P>
+<P>Title text size</P>
+</I></STRONG><P>Edit Menu:</P>
+<P><STRONG>Use Parcelation menu to add another plot ie to increase the index of plot numbering. This may be done automatically if the textboxs for plot and block are filled appropriately.
+</STRONG<STRONG>></P>
+<P>Use Clear Notes And Comments menu</P><P> to remove all items on the Notes And Comments column. This is to aid recomputation or entry of new items in this column.</P>
+</STRONG>
+<STRONG><P>Use Tag Current Row... menu</P><P> to invoke the TagForm Dialog. This also be done through the Combobox of the Tag Column.</P>
+</STRONG>
+<STRONG><P>Use Find And Replace... menu</P> <P>to invoke Find And Replace Dialog.</P>
+</STRONG>
+
+<I>Source: AutoCad 2010 Help</I><HR>
+<P>SIDE PANEL</P>
+<P>Block and Plot Windows shows the current Block and Plot Numbers.</P>
+<P><I>Repeat Header CheckBox</I></P>
+<STRONG>Check this box to always include the header above all plot listing.
+</STRONG><P><I>Compute Button</I>:</P> <STRONG>Click this button if the: <P>(a)coordinates  will be computed from bearing and distance entry on the current row; or</P><P> (b) bearing and distance from the given coordinates for the current row.</P><P> (a) and (b) above can only be done from the second row. The first row can only contain coordinates (northing, easting)</STRONG>. 
+<P><I>How to input angular values(e.g. bearing)</I></P>
+<STRONG>Bearing can be inputed with the following delimeters as appropriate:<P>            <B>°, ,d,D,M,m,s,S,R,d,G,r, '',"</P
+<P>Hence 34° 30' 00' canalso be inputed as</P>
+<P>34d30'00"</P>
+<P>34D30m00s</P>
+<P>34d30'00S</P>
+<P>Can also be entered as</P>
+<P>34.3000dms</P>
+<P>Or as decimal degree</P>
+<P>34.50d</P></B>
+</STRONG><P><I>Help Button:</I></P> <STRONG>Click this button to display this help file. You can also activate this help by pressing F1 key.
+</STRONG><P><I>Create Dxf Button:</I></P>
+<STRONG>Click this button after all data entry. You can also Create Dxf file for intermediate data entry or after adding a plot. It will normally create a dxf file for the whole table, plot by plot; but it can also create the dxf file for a selected number of plots. 
+</STRONG><P><I>Exit App Button:</I></P> <STRONG>Click this button to exit this application</STRONG>.
+<STRONG>Delete the current Row with</STRONG> <P><I>Del Row Button</I>Multiple rows can be deleteed by selecting some rows before clicking the Del row button</P>
+<STRONG>Insert a new row at the current position with </STRONG><P><I>Add Row Button</I>Thi buttond displays a dialog requesting the number of rows to add. Minimum number is 1.</P>
+<STRONG>Search the coordinates values of the given PointID with the</STRONG> <P><I>Search XY Button</I></P>
+<P><I>New Block and Add Plot Buttons</I>:</P>
+<STRONG>Click the New Block button to increament the block number; and the click the Add Plot Button to add new plot to to the table.
+</STRONG><STRONG><I><P>Check the Provisional Stamp Checkbox </P></I><P>to add the word "PROVISIONAL PLAN" in the DXF File</P></STRONG><STRONG><I><P>Check the Record Copy Checkbox </P></I><P>to make this instance a Record Copy DXF File</P></STRONG><STRONG><I><P>Check the Image Stamp Checkbox </P></I><P>to add image file in this instance a DXF File</P>
+</STRONG>
+<STRONG>Check the </STRONG> <P><I>ShowArea CheckBox</I></P><STRONG>to cause Dxf file to include plot calculation inside the plots</P>
+</STRONG><P><STRONG>Check the</STRONG> <P><I>ShowAreaList CheckBox</I></P><STRONG>to cause Dxf file to include plot calculation as a tabular form within and by the side of the Dxf drawing
+</STRONG></P><P><STRONG>Check the</STRONG> <P><I>Verge Plot CheckBox</I></P><STRONG> to show additional coloured verges round the plots of Dxf drawing.</STRONG></P><P><I>Show Row Serial Numbers</I></P><STRONG>Check this box to show row numbers of the datadriview
+</STRONG><P><I>Enter Number Of Plots in Block Text box</I><P><STRONG>List out the number of plots in each block (of layout), separate each number by the delimeters shown. i.e.</P></P><P>' '(space)</P><P>, (coma)</P><P>. (dot)</P><P>: (colon)</P><P>- (dash)</P><P>\t (tab)</P></STRONG><P><I>Block Notation CheckBox</I>:</P>
+<STRONG>Check the appropriate square to select the mode for Block Numbering System. It can be in Roman Numeral System of I, II, III, IV,... or Letter A, B, C, ... or Arabic Number System of 1, 2, 3, 4, ...
+</STRONG><P><I>Plot Notation CheckBox</I>:</P>
+<STRONG>Check the appropriate square to select the mode for Plot Numbering System. It can be in Roman Numeral System of I, II, III, IV,... or Letter A, B, C, ... or Arabic Number System of 1, 2, 3, 4, ...
+<P>It is strongly advised not to use the same system for both</P>
+</STRONG><P><I>Steps To Use KICDXFCREATOR</I></P>
+<P>1.	Enter Your data</P>
+<P><B>PointID:
+</B></P><P>
+<STRONG>This is a string and will be used as such throughout. The PointID is the point Identifier. Eg. Station Marker or Property Corner Point Name or Beacon Name. It can be any number of characters but reasonable lenght is advised. It can also be spaced. There is yet no restriction to character combinations. It can be in Upper or Lower case letters.</P>
+</STRONG>
+<P><B>DISTANCE:
+</B></P>
+<STRONG>This is entered as string but can be used as a Double values for calculation. It can contain only numbers 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 and -(minus) or +(plus) signs. No restiction on size yet but reasonable values are advised. For now, it can not take angular values as distance. Future version may consider including this.
+</STRONG>
+<P><B>BEARING:
+</B><HR></P>
+<STRONG>This is entered as string but may be used as real values for computation. Allowed Formats are DegreeMinuteSecond (DMS), Decimal Degrees(DD), Radian. Signs are optional but can be included. Separate DMS with space. The Second part may have decimal point.<
+</STRONG>
+<P><B>NORTHING, EASTING and HEIGHT(COORDINATES):</B><HR></P>
+<STRONG>These are coordinate values. They are entered as strings but will be used as Double. No value restrictions presently except as imposed by the computing system and this can be very huge.  It can contain only numbers 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 and -(minus) or +(plus) signs. Presently height values are not used but will be used in further versions; can be left as zero(0) or blank.
+</STRONG>
+<P><B>COMMENTS AND NOTES AND TAGCOMMENTS:</B><HR></P>
+<STRONG>The NotesAndComment column accommodate several items. Some of these items like Block Number, Plot Number and Area are written by the system. It can also accomodate any comment for the PointID. For closed figure where Block Number, Plot Number and Area witll be part of the output, comments can not be written in the last four rows or else whatever is written will be over-written by the system output.<P>Use<P></STRONG> <I>Edit>Clear Notes And Comments menu</I></P><STRONG>to delete all items in the Notes And Comment column. This may be necessary when recomputing area of plots</P></STRONG>
+<P><I>Tagged Lines: </I></P>
+<STRONG>  Tagged Comment are tags to be written or selected (through the Tagged Line Column) by the user to indicate some special features. Tags are prefixed by a *(star) and _(hyphen); or through the Tag Combo Column with *Point_ or *Line_. Tagging can also be obtained using the menu</STRONG><P> Edit > Tag current Row > TagForm Dialogbox</P> <P>and select any of:</P>
+<I><P>""</P>
+<P>Proposed Road</P>
+<P>Existing Road</P>
+<P>Express Road</P>
+<P>Concrete Drain</P>
+<P>Electric Pole</P>
+<P>School</P>
+<P>Mosque</P>
+<P>Public Space</P>
+<P>Survey Beacon</P>
+<P>Hut</P>
+<P>Settlement</P>
+<P>Connection</P>
+<P>Wall Fence</P>
+<P>WProposed Road</P>
+<P>WExpress Road</P>
+<P>WExisting Road</P>
+<P>WConcrete Drain</P>
+
+</I><STRONG><P>To tag a road, tagging is compulsory at the begiining of the road or when specifying first point, a tag is also required when specifying the last point. Tagging of intermediate points is optional.</P><P> Tagging is only required for point or line entities plotting and will not be processed as polygon entity.<P>The tags starting with "W" will only result in writing appropriate text along the points coordinates listed in the table.</P></P></STRONG>
+<P><I>Find And Replace</I>.</P<STRONG>><P>Use this menu to do universal replacement of PointID items and to find any items in PointID and Notes And Comments Columns</P>
+</STRONG><P><I>Merging Files</I></P><P>this is needed to facilitate merging two files of the dxfWriter into one big file. This will make it possible for a large layout to be computed in sections or by more than one data entry operators.</P><P>The dialog box for file merging is inoked by the menu:</P><P><I>File>Merge Files</I></P><P>Enter the name of, or browse to the location of the, first file,</P><P>Enter the name of, or browse to the location of the, second file,</P><P>Enter the name of, or browse to the location of the, recipient file,</P><P>And Click OK Button</P><P>The second file is merged into the first into the third file, which can be opened through a dxfWriter Application. The file can be added to or edited as appropriate.</P>
+<P ><i>ORDER:
+</i><HR></P>
+<STRONG>Put the values starting from the first PointID. There is need to repeat the last point coordinates for a closed loop. As many points or loops or closed polygons are allowed. For survey computations, where lots have been partioned, The Principle of Whole To Part is advised to be followed. First Enter the closed Boundary Coordinates and follow by closed individual lots. 
+</STRONG>
+<P>2. 	File Output</P>
+<B>OUTPUT DXF FILE:
+</B><HR>
+
+<STRONG>After all values have been entered, especially at end of loops, you click the CreateDxfFile Button: The output will have .Dxf extension. Open it in AutoCad or any CAD Software Environment. For AutoCad, you can use <I>SaveAs</I> Command to convert the file to .dwg file format.
+</STRONG><HR>
+<STRONG>User will be prompted to select a file for the output. Your output file must have ,DXF extension.
+</STRONG>
+<STRONG><P><B>Sample Data</B><HR></P>
+<P>You can see sample data files in the SampleData subdirectory of the installation directory. PatrickChukwu.csv is a dxf file of one plot for Patrick Chukwu. DxfCreator.csv is a layout dxf file. They are part of our testing sample files.</P>
+
+<P><STRONG><B>VOICE CONTROL</B>
+</STRONG><P/>
+<STRONG>This package has been enhanced with Microsoft Speech Recognition Technology to provide alternative input modes. It allows users to use voice commands and menus, and enter values into the datagridview control of the program. Voice can be used to accomplished virtually everything that mouse and keyboard input devices are required to do in this package.
+The following table lists all the vocabullaries that are to be mastered for effective voice communication.
+<TABLE id="Table1" height="228" cellSpacing="1" cellPadding="1" width="900" border="1">
+			<TR>
+				<TH width="20%">
+					Say this
+				</TH>
+				<TH align="middle" width="20%">
+					To input this
+				</TH>
+				<TH width="60%">Additional Explanation 
+				</TH>
+			</TR>
+			<TR>
+				<TD width="20%">
+					zero
+				</TD>
+				<TD align="middle" width="30%">
+					0
+				</TD>
+				<TD width="50%">Number zero in figure 
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					one
+				</TD>
+				<TD align="middle" width="30%">
+					1
+				</TD>
+				<TD width="50%">letter one in figure
+				</TD>
+			</TR>
+
+			<TR>
+				<TD width="20%">
+					two
+				</TD>
+				<TD align="middle" width="30%">
+					2
+				</TD>
+				<TD width="50%">letter two in figure
+				</TD>
+			</TR>
+
+			<TR>
+				<TD width="20%">
+					three
+				</TD>
+				<TD align="middle" width="30%">
+					3
+				</TD>
+				<TD width="50%">letter three in figure
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					four
+				</TD>
+				<TD align="middle" width="30%">
+					4
+				</TD>
+				<TD width="50%">letter four in figure
+				</TD>
+			</TR>
+
+			<TR>
+				<TD width="20%">
+					five
+				</TD>
+				<TD align="middle" width="30%">
+					5
+				</TD>
+				<TD width="50%">letter five in figure
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					six
+				</TD>
+				<TD align="middle" width="30%">
+					6
+				</TD>
+				<TD width="50%">letter six in figure
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					seven
+				</TD>
+				<TD align="middle" width="30%">
+					7
+				</TD>
+				<TD width="50%">number seven in figure
+				</TD>
+			</TR>
+
+			<TR>
+				<TD width="20%">
+					eight
+				</TD>
+				<TD align="middle" width="30%">
+					8
+				</TD>
+				<TD width="50%">number eight in figure
+				</TD>
+			</TR>
+
+			<TR>
+				<TD width="20%">
+					nine
+				</TD>
+				<TD align="middle" width="30%">
+					9
+				</TD>
+				<TD width="50%">number nine in figure
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					ten
+				</TD>
+				<TD align="middle" width="30%">
+					10
+				</TD>
+				<TD width="50%">number ten in figure
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Degrees						 
+
+				</TD>
+				<TD align="middle" width="30%">
+					°
+				</TD>
+				<TD width="50%">Degree sign
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Minutes
+				</TD>
+				<TD align="middle" width="30%">
+					'
+				</TD>
+				<TD width="50%">Minute sign
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Seconds
+				</TD>
+				<TD align="middle" width="30%">
+					"
+				</TD>
+				<TD width="50%">letter four in figure
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Point or Dot
+				</TD>
+				<TD align="middle" width="30%">
+					.
+				</TD>
+				<TD width="50%">Decimal point sign
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Backspace
+				</TD>
+				<TD align="middle" width="30%">
+				    Backspace
+				</TD>
+				<TD width="50%">Backspace keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Space
+				</TD>
+				<TD align="middle" width="30%">
+				    blank space
+				</TD>
+				<TD width="50%">space keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Enter
+				</TD>
+				<TD align="middle" width="30%">
+				    \r
+				</TD>
+				<TD width="50%">Enter keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Minus
+				</TD>
+				<TD align="middle" width="30%">
+				    -
+				</TD>
+				<TD width="50%">Minus keyboard sign/command
+				</TD>
+			</TR>
+                                                <TR>
+				<TD width="20%">
+					Plus
+				</TD>
+				<TD align="middle" width="30%">
+				    +
+				</TD>
+				<TD width="50%">Plus keyboard sign/command
+				</TD>
+			</TR>
+		               <TR>
+                                                               <TD width="20%">
+					Divide
+				</TD>
+				<TD align="middle" width="30%">
+				    \
+				</TD>
+				<TD width="50%">Division or \ keyboard command
+				</TD>
+			</TR>
+			<TR>
+                                                               <TD width="20%">
+					Times
+				</TD>
+				<TD align="middle" width="30%">
+				    *
+				</TD>
+				<TD width="50%">Times or * keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					A
+				</TD>
+				<TD align="middle" width="30%">
+				    a
+				</TD>
+				<TD width="50%">Small letter a keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					B
+				</TD>
+				<TD align="middle" width="30%">
+				    b
+				</TD>
+				<TD width="50%">Small letter b keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					C
+				</TD>
+				<TD align="middle" width="30%">
+				    c
+				</TD>
+				<TD width="50%">Small letter c keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					D
+				</TD>
+				<TD align="middle" width="30%">
+				    d
+				</TD>
+				<TD width="50%">Small letter d keyboard command
+				</TD>
+			</TR>
+			<TR>
+                                                     	<TD width="20%">
+					E
+				</TD>
+				<TD align="middle" width="30%">
+				    e
+				</TD>
+				<TD width="50%">Small letter e keyboard command
+				</TD>
+			</TR>
+			<TR>
+                                                     	<TD width="20%">
+					F
+				</TD>
+				<TD align="middle" width="30%">
+				    f
+				</TD>
+				<TD width="50%">Small letter f keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					G
+				</TD>
+				<TD align="middle" width="30%">
+				    g
+				</TD>
+				<TD width="50%">Small letter g keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					H
+				</TD>
+				<TD align="middle" width="30%">
+				    h
+				</TD>
+				<TD width="50%">Small letter h keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					I
+				</TD>
+				<TD align="middle" width="30%">
+				    i
+				</TD>
+				<TD width="50%">Small letter i keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					J
+				</TD>
+				<TD align="middle" width="30%">
+				    j
+				</TD>
+				<TD width="50%">Small letter j keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					K
+				</TD>
+				<TD align="middle" width="30%">
+				    k
+				</TD>
+				<TD width="50%">Small letter k keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					L
+				</TD>
+				<TD align="middle" width="30%">
+				    l
+				</TD>
+				<TD width="50%">Small letter l keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					M
+				</TD>
+				<TD align="middle" width="30%">
+				    m
+				</TD>
+				<TD width="50%">Small letter m keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					N
+				</TD>
+				<TD align="middle" width="30%">
+				    n
+				</TD>
+				<TD width="50%">Small letter n keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					O
+				</TD>
+				<TD align="middle" width="30%">
+				    o
+				</TD>
+				<TD width="50%">Small letter o keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					P
+				</TD>
+				<TD align="middle" width="30%">
+				    p
+				</TD>
+				<TD width="50%">Small letter p keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Q
+				</TD>
+				<TD align="middle" width="30%">
+				    q
+				</TD>
+				<TD width="50%">Small letter q keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					R
+				</TD>
+				<TD align="middle" width="30%">
+				    r
+				</TD>
+				<TD width="50%">Small letter r keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					S
+				</TD>
+				<TD align="middle" width="30%">
+				    s
+				</TD>
+				<TD width="50%">Small letter s keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					T
+				</TD>
+				<TD align="middle" width="30%">
+				    t
+				</TD>
+				<TD width="50%">Small letter t keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					U
+				</TD>
+				<TD align="middle" width="30%">
+				    u
+				</TD>
+				<TD width="50%">Small letter u keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					V
+				</TD>
+				<TD align="middle" width="30%">
+				    v
+				</TD>
+				<TD width="50%">Small letter v keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					X
+				</TD>
+				<TD align="middle" width="30%">
+				    x
+				</TD>
+				<TD width="50%">Small letter x keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Y
+				</TD>
+				<TD align="middle" width="30%">
+				    y
+				</TD>
+				<TD width="50%">Small letter y keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Z
+				</TD>
+				<TD align="middle" width="30%">
+				    z
+				</TD>
+				<TD width="50%">Small letter z keyboard command
+				</TD>
+			</TR>
+
+
+
+
+			<TR>
+				<TD width="20%">
+					CAP A
+				</TD>
+				<TD align="middle" width="30%">
+				    A
+				</TD>
+				<TD width="50%"> Capital letter A keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP B
+				</TD>
+				<TD align="middle" width="30%">
+				    b
+				</TD>
+				<TD width="50%"> Capital letter B keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP C
+				</TD>
+				<TD align="middle" width="30%">
+				    C
+				</TD>
+				<TD width="50%"> Capital letter C keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP D
+				</TD>
+				<TD align="middle" width="30%">
+				    D
+				</TD>
+				<TD width="50%"> Capital letter D keyboard command
+				</TD>
+			</TR>
+			<TR>
+                                                     	<TD width="20%">
+					CAP E
+				</TD>
+				<TD align="middle" width="30%">
+				    E
+				</TD>
+				<TD width="50%"> Capital letter E keyboard command
+				</TD>
+			</TR>
+			<TR>
+                                                     	<TD width="20%">
+					CAP F
+				</TD>
+				<TD align="middle" width="30%">
+				    F
+				</TD>
+				<TD width="50%"> Capital letter F keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP G
+				</TD>
+				<TD align="middle" width="30%">
+				    G
+				</TD>
+				<TD width="50%"> Capital letter G keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP H
+				</TD>
+				<TD align="middle" width="30%">
+				    H
+				</TD>
+				<TD width="50%"> Capital letter H keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP I
+				</TD>
+				<TD align="middle" width="30%">
+				    I
+				</TD>
+				<TD width="50%"> Capital letter I keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP J
+				</TD>
+				<TD align="middle" width="30%">
+				    J
+				</TD>
+				<TD width="50%"> Capital letter J keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP K
+				</TD>
+				<TD align="middle" width="30%">
+				    K
+				</TD>
+				<TD width="50%"> Capital letter K keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP L
+				</TD>
+				<TD align="middle" width="30%">
+				    L
+				</TD>
+				<TD width="50%"> Capital letter L keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP M
+				</TD>
+				<TD align="middle" width="30%">
+				    M
+				</TD>
+				<TD width="50%"> Capital letter M keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP N
+				</TD>
+				<TD align="middle" width="30%">
+				    N
+				</TD>
+				<TD width="50%"> Capital letter N keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP O
+				</TD>
+				<TD align="middle" width="30%">
+				    O
+				</TD>
+				<TD width="50%"> Capital letter O keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP P
+				</TD>
+				<TD align="middle" width="30%">
+				    P
+				</TD>
+				<TD width="50%"> Capital letter P keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP Q
+				</TD>
+				<TD align="middle" width="30%">
+				    Q
+				</TD>
+				<TD width="50%"> Capital letter Q keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP R
+				</TD>
+				<TD align="middle" width="30%">
+				    R
+				</TD>
+				<TD width="50%"> Capital letter R keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP S
+				</TD>
+				<TD align="middle" width="30%">
+				    S
+				</TD>
+				<TD width="50%"> Capital letter S keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP T
+				</TD>
+				<TD align="middle" width="30%">
+				    T
+				</TD>
+				<TD width="50%"> Capital letterTt keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP U
+				</TD>
+				<TD align="middle" width="30%">
+				    U
+				</TD>
+				<TD width="50%"> Capital letter U keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP V
+				</TD>
+				<TD align="middle" width="30%">
+				    V
+				</TD>
+				<TD width="50%"> Capital letter V keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Cap X
+				</TD>
+				<TD align="middle" width="30%">
+				    X
+				</TD>
+				<TD width="50%">Capital letter X keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP  Y
+				</TD>
+				<TD align="middle" width="30%">
+				    Y
+				</TD>
+				<TD width="50%">Capital letter Y keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					CAP Z
+				</TD>
+				<TD align="middle" width="30%">
+				    Z
+				</TD>
+				<TD width="50%">Capital letter Z keyboard command
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column Left
+				</TD>
+				<TD align="middle" width="30%">
+				    ColumnLeft
+				</TD>
+				<TD width="50%">Move table back to previous Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column Right
+				</TD>
+				<TD align="middle" width="30%">
+				    ColumnRight
+				</TD>
+				<TD width="50%">Move table forward to the next Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column zero or Point ID
+				</TD>
+				<TD align="middle" width="30%">
+				    Column0
+				</TD>
+				<TD width="50%">Move table to Column zero or Point ID Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column one or Bearing
+				</TD>
+				<TD align="middle" width="30%">
+				    Column1
+				</TD>
+				<TD width="50%">Move table to Column one or Bearing Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column two or Distance
+				</TD>
+				<TD align="middle" width="30%">
+				    Column2
+				</TD>
+				<TD width="50%">Move table to Column two or Distance Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column three or Northing
+				</TD>
+				<TD align="middle" width="30%">
+				    Column3
+				</TD>
+				<TD width="50%">Move table to Column three or Northing Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column four or Easting
+				</TD>
+				<TD align="middle" width="30%">
+				    Column4
+				</TD>
+				<TD width="50%">Move table to Column four or Easting Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column five or Height
+				</TD>
+				<TD align="middle" width="30%">
+				    Column5
+				</TD>
+				<TD width="50%">Move table to Column five or Height Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column six or Notes And Comments
+				</TD>
+				<TD align="middle" width="30%">
+				    Column6
+				</TD>
+				<TD width="50%">Move table to Column six or NotesAndComments Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column seven orTag Comment
+				</TD>
+				<TD align="middle" width="30%">
+				    Column7
+				</TD>
+				<TD width="50%">Move table to Column seven or TagComment Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Column eight orTitle Column
+				</TD>
+				<TD align="middle" width="30%">
+				    Column8
+				</TD>
+				<TD width="50%">Move table to Column eight or TitleColumn Column
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Row Up
+				<TD align="middle" width="30%">
+				    RowDown
+				</TD>
+				<TD width="50%">Move current rown up one step
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Row Down
+				<TD align="middle" width="30%">
+				    RowDown
+				</TD>
+				<TD width="50%">Move current rown down one step
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Row Minus or Delete Row
+				</TD>
+				<TD align="middle" width="30%">
+				    DelRow
+				</TD>
+				<TD width="50%">Deletes one empty row from the table
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Row Plus or Insert Row
+				</TD>
+				<TD align="middle" width="30%">
+				    Addrow
+				</TD>
+				<TD width="50%">Add one row to the end of table 
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					File Save
+				</TD>
+				<TD align="middle" width="30%">
+				    File Save
+				</TD>
+				<TD width="50%">Saves the current table content to ,csv file
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					File Read
+				</TD>
+				<TD align="middle" width="30%">
+				    File Read
+				</TD>
+				<TD width="50%">Read .csv file to table
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					App Exit or Exit App
+				</TD>
+				<TD align="middle" width="30%">
+				    AppExit
+				</TD>
+				<TD width="50%">Exits the DxfWriter App, you need save your content
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Fist Row Select
+				</TD>
+				<TD align="middle" width="30%">
+				    FirstRow
+				</TD>
+				<TD width="50%">Get the start of row selection
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Second Row Select
+				</TD>
+				<TD align="middle" width="30%">
+				    SecondRow
+				</TD>
+				<TD width="50%">Get the end of row selection
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Select Rows
+				</TD>
+				<TD align="middle" width="30%">
+				    Select
+				</TD>
+				<TD width="50%">Select Rows from firstRowSelect to seconRowSelect
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Compute Area
+				</TD>
+				<TD align="middle" width="30%">
+				    Compute Area
+				</TD>
+				<TD width="50%">Activate ComputeArea Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Compute Coordinates
+				</TD>
+				<TD align="middle" width="30%">
+				    ComputeXY
+				</TD>
+				<TD width="50%">Activate ComputeXY Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Compute Bearing
+				</TD>
+				<TD align="middle" width="30%">
+				    ComputeBearing
+				</TD>
+				<TD width="50%">Activate ComputeBearing Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Create CAD
+				</TD>
+				<TD align="middle" width="30%">
+				    CreateDXF
+				</TD>
+				<TD width="50%">Activate CreateDXF Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Provisional Stamp
+				</TD>
+				<TD align="middle" width="30%">
+				    Stamp
+				</TD>
+				<TD width="50%">Toggles Provisional Stamp Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Show Area Within Plots
+				</TD>
+				<TD align="middle" width="30%">
+				    ShowAreaWithinPlots
+				</TD>
+				<TD width="50%">Toggles ShowAreaWithinPlots Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Show Area List
+				</TD>
+				<TD align="middle" width="30%">
+				    ShowAreaList
+				</TD>
+				<TD width="50%">Toggles ShowAreaList Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Verge Plots
+				</TD>
+				<TD align="middle" width="30%">
+				    VergePlots
+				</TD>
+				<TD width="50%">Toggles VergePlots Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Record Copy
+				</TD>
+				<TD align="middle" width="30%">
+				    RecordCopy
+				</TD>
+				<TD width="50%">Toggles RecordCopy Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Image Stamp
+				</TD>
+				<TD align="middle" width="30%">
+				    ImageStamp
+				</TD>
+				<TD width="50%">Toggles ImageStamp Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Customize Paper
+				</TD>
+				<TD align="middle" width="30%">
+				    CustomizePaper
+				</TD>
+				<TD width="50%">Toggles CustomizePaper Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Blue Paper
+				</TD>
+				<TD align="middle" width="30%">
+				    BluePaper
+				</TD>
+				<TD width="50%">Toggles BluePaper Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Annotate Lots
+				</TD>
+				<TD align="middle" width="30%">
+				    AnnotateLots
+				</TD>
+				<TD width="50%">Toggles AnnotateLots Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Show Row Numbers
+				</TD>
+				<TD align="middle" width="30%">
+				    ShowRowNumbers
+				</TD>
+				<TD width="50%">Toggles ShowRowNumbers Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Edit Notes
+				</TD>
+				<TD align="middle" width="30%">
+				    EditNotes
+				</TD>
+				<TD width="50%">Toggles EditNotes Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Repeat Header
+				</TD>
+				<TD align="middle" width="30%">
+				    RepeatHeader
+				</TD>
+				<TD width="50%">Toggles RepeatHeader Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Adjust
+				</TD>
+				<TD align="middle" width="30%">
+				    Adjust
+				</TD>
+				<TD width="50%">Toggles Adjust Check Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Block Notation Roman
+				</TD>
+				<TD align="middle" width="30%">
+				    BlockNotationRoman
+				</TD>
+				<TD width="50%">Toggles BlockNotationRoman Checklist Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Block Notation Letter
+				</TD>
+				<TD align="middle" width="30%">
+				    BlockNotationLetter
+				</TD>
+				<TD width="50%">Toggles BlockNotationLetter Checklist Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Block Notation Arabic
+				</TD>
+				<TD align="middle" width="30%">
+				    BlockNotationArabic
+				</TD>
+				<TD width="50%">Toggles BlockNotationArabic Checklist Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Plot Notation Roman
+				</TD>
+				<TD align="middle" width="30%">
+				    PlotNotationRoman
+				</TD>
+				<TD width="50%">Toggles PlotNotationRoman Checklist Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Plot Notation Letter
+				</TD>
+				<TD align="middle" width="30%">
+				    PlotNotationLetter
+				</TD>
+				<TD width="50%">Toggles PlotNotationLetter Checklist Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Plot Notation Arabic
+				</TD>
+				<TD align="middle" width="30%">
+				    PlotNotationArabic
+				</TD>
+				<TD width="50%">Toggles PlotNotationArabic Checklist Button
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Help About
+				</TD>
+				<TD align="middle" width="30%">
+				    HelpAbout
+				</TD>
+				<TD width="50%">Activate Help About Menu
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Exit Thread
+				</TD>
+				<TD align="middle" width="30%">
+				    ExitThread
+				</TD>
+				<TD width="50%">Exit the Speech Menu
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Cell
+				</TD>
+				<TD align="middle" width="30%">
+				    WriteCell
+				</TD>
+				<TD width="50%">Change Voice destination to the table
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Text
+				</TD>
+				<TD align="middle" width="30%">
+				    WriteText
+				</TD>
+				<TD width="50%">Change Voice destination to the Text to get variable
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					Command
+				</TD>
+				<TD align="middle" width="30%">
+				    Clear
+				</TD>
+				<TD width="50%">Clear the Textbox variable
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					wordpad
+				</TD>
+				<TD align="middle" width="30%">
+				    wordpad.exe
+				</TD>
+				<TD width="50%">Actives Windows Notepad
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					calculator
+				</TD>
+				<TD align="middle" width="30%">
+				    calc.exe
+				</TD>
+				<TD width="50%">Actives Windows Calculator
+				</TD>
+			</TR>
+			<TR>
+				<TD width="20%">
+					AutoCad
+				</TD>
+				<TD align="middle" width="30%">
+				    ACad.exe
+				</TD>
+				<TD width="50%">Actives AutoCad Package
+				</TD>
+			</TR>
+		</TABLE>
+</STRONG>
+<HR>
+<P><I>This extract from Microsoft Website will assist your communication with your computer. It is more required for desktop usage to communicate with Windows.
+</I></P><STRONG>Help your PC recognize your voice
+</STRONG>
+<P>You can teach Windows 10 to recognize your voice. Here's how to set it up:</P>
+
+<P>In the search box on the taskbar, type Windows Speech Recognition, and then select Windows Speech Recognition in the list of results.</P>
+<P>If you don't see a dialog box that says "Welcome to Speech Recognition Voice Training," then in the search box on the taskbar, type Control Panel, and select Control Panel in the list of results. Then select Ease of Access > Speech Recognition > Train your computer to understand you better.</P>
+<P>Follow the instructions to set up speech recognition.</P>
+
+<HR>
+<ADDRESS>
+Kehinde O. A. Isijola, kehindeisijola@yahoo.com
+</ADDRESS>
+<P>
+&#169 Copyright 2019 Kehinde O. A. Isijola. All rights Reserved.
+</P>
+<P>
+ Last Modified August, 2020.
+</P>
+
+</BODY>
+</HTML>

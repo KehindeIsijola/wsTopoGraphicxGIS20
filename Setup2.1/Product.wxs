@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+	<Product Id="*" Name="Setup2.1" 
+           Language="1033" 
+           Version="1.0.0.0" 
+           Manufacturer="Kehinde Isijola And Co" 
+           UpgradeCode="c7fe26a6-1b40-4949-a441-747c9fca4c18">
+		<Package InstallerVersion="200" Compressed="yes" InstallScope="perMachine" />
+
+		<MajorUpgrade DowngradeErrorMessage="A newer version of [ProductName] is already installed."  />
+    <MediaTemplate EmbedCab="yes" />
+    
+    <Property Id='INSTALLDATE' Value="2015-01-01T12:30:00" Hidden="yes"/>
+    
+    <WixVariable Id='WixUILicenseRtf' Value='Licensefile.rtf'/>
+    <WixVariable Id='WixUIBannerBmp' Value='TitleGraphics1.bmp'/>
+    <WixVariable Id='WixUIDialogBmp' Value='TitleGraphicsDlg.bmp'/>
+
+    <Icon Id="icon.ico" SourceFile="!(loc.icosource)Remove.ico"/>
+
+    <Feature Id='Complete' Title='TopoGraphicxGIS 1.0.0.1' Description='The complete package.'
+   Display='expand' Level='1' ConfigurableDirectory='INSTALLDIR'>
+    <ComponentGroupRef Id='MW5Plugins' />
+    <ComponentGroupRef Id='MainProgramComponents' />
+    <ComponentGroupRef Id='RegistryComponents' />
+    <ComponentGroupRef Id='TopoGraphicxGISSamples'/>  
+    <ComponentGroupRef Id='SysFilesComponent'/>
+  </Feature>
+
+    <UI Id="MyWixUI_Mondo">
+      <UIRef Id="WixUI_Mondo" />
+
+      <DialogRef Id="UserRegistrationDlg" />
+
+      <Publish Dialog="LicenseAgreementDlg" Control="Next" Event="NewDialog" Value="UserRegistrationDlg" Order="2">LicenseAccepted = "1"</Publish>
+      <Publish Dialog="SetupTypeDlg" Control="Back" Event="NewDialog" Value="UserRegistrationDlg">1</Publish>
+    </UI>
+
+    <UIRef Id="WixUI_ErrorProgressText" />
+    <!-->Divisible by 5-2-7-4" /-->
+
+    <Property Id="PIDTemplate"><![CDATA[12345<####-####-####-####>@@@@@]]></Property>
+
+    <Binary Id='CheckPID' SourceFile='TopoCustomAction.CA.dll'/>
+
+    <UIRef Id="WixUI_ErrorProgressText" />
+
+    <CustomAction Id="CheckingPID" BinaryKey="CheckPID" DllEntry="CheckPID" />
+    <CustomAction Id="RefusePID" Error="Invalid key. Installation aborted." />
+
+    <InstallExecuteSequence>
+      <Custom Action="CheckingPID" After="CostFinalize" />
+      <Custom Action="RefusePID" After="CheckingPID">PIDACCEPTED = "0" </Custom>
+      <Custom Action="LaunchFile" After="InstallFinalize" >NOT Installed</Custom>
+    </InstallExecuteSequence>
+    
+      <Icon Id="Topo.ico" SourceFile="!(loc.iconsource)TopoGraphicxGIS.ico" />
+      <CustomAction Id='LaunchFile' FileKey='INST_TopoGraphicxEXE' ExeCommand='' Return='asyncNoWait' />
+
+  </Product>
+  
+
+  <Fragment>
+    <Directory Id='TARGETDIR' Name='SourceDir'>
+      <Directory Id='ProgramFilesFolder'>
+        <Directory Id='KehindeIsijola' Name='Kehinde Isijola And Company'>
+          <Directory Id='INSTALLDIR' Name='TopoGraphicxGIS 1.0.0.1'>
+            <Directory Id='PLUGINDIR' Name='plugins'></Directory>
+          </Directory>
+          <Directory Id='SAMPLEDIR' Name='TopoGraphicxGIS Samples'></Directory>
+        </Directory>
+        <Directory Id='MapWindow' Name='MapWindow5'>
+          <Directory Id='MW5PLUGINDIR' Name='Plugins'></Directory>
+        </Directory>
+      </Directory>
+
+      <!--Directory Id="ProgramMenuFolder" Name="Programs">
+        <Directory Id="ProgramMenuDir" Name="TopoGraphicxGIS 1.0.1.0">
+        </Directory>
+      </Directory-->
+      <Directory Id="DesktopFolder"></Directory>
+    </Directory>
+  </Fragment>
+
+  <Fragment>
+    <ComponentGroup Id="MainProgramComponents" Directory="INSTALLDIR">
+        <Component Id='MainExecutable' Guid='1C59F634-2D26-448F-AAC9-54218301D1C2'>
+          <File Id='INST_TopoGraphicxEXE' Name='TopoGraphicxGIS.exe' Source='!(loc.filesource)TopoGraphicxGIS.exe' KeyPath='yes'>
+            <!--Shortcut Id="startmenuTopoGraphicxGIS" Directory="ProgramMenuDir" Name="TopoGraphicxGIS 1.0.1.0" WorkingDirectory='INSTALLDIR' Icon='Topo.ico' Advertise="yes" /-->
+            <Shortcut Id="desktopTopoGraphicxGIS" Directory="DesktopFolder" Name="TopoGraphicxGIS 1.0.1.0" WorkingDirectory='INSTALLDIR' Icon='Topo.ico' Advertise="yes" />
+          </File>
+
+          <Shortcut Id="UninstallTopoGraphicxGIS"
+          Name="Uninstall TopoGraphicxGIS"
+          Description="Uninstalls TopoGraphicxGIS and all of its components"
+          Target="[System64Folder]msiexec.exe"
+          Arguments="/x [ProductCode]"
+          Icon="icon.ico" />
+
+        </Component>
+
+      <!--Component Id="ProgramMenuDir" Directory="INSTALLDIR">
+            <RemoveFolder Id='ProgramMenuDir' On='uninstall' />
+            <RegistryValue Root='HKCU' Key='Software\[Manufacturer]\[ProductName]' Type='string' Value='' KeyPath='yes' />
+      </Component-->
+
+      <Component Id='MainHelperLibrary' Guid='E82CB485-6BB8-46E9-A1EB-5060ABDFBEC1'>
+          <File Id='INST_TpmsDLL' Name='Tpms.dll' Source='!(loc.filesource)Tpms.dll' KeyPath='yes'>
+          </File>
+        </Component>
+
+        <Component Id='TransModule' Guid='303F8C7F-7984-442C-9DCF-F8F3BD40B2CF'>
+          <File Id='INST_TransDLL' Name='Trans.dll' DiskId='1' Source='!(loc.filesource)trans.dll' KeyPath='yes'>
+          </File>
+        </Component>
+
+        <Component Id='ListModule' Guid='5992A2F6-9B19-429C-A04F-A44F203F8160'>
+          <File Id='INST_ClistDLL' Name='Clist.dll' Source='!(loc.filesource)Clist.dll' KeyPath='yes'>
+          </File>
+        </Component>
+
+        <Component Id='LevelModule' Guid='39176AE2-429A-4D1A-9A65-CC57F6C86D20'>
+          <File Id='INST_LevelDLL' Name='Level.dll' Source='!(loc.filesource)Level.dll' KeyPath='yes'>
+          </File>
+        </Component>
+
+        <Component Id='FeesModule' Guid='C0F1491D-7B12-41D2-A562-2C9A7AA578C0'>
+          <File Id='INST_FeesDLL' Name='Fees.dll' Source='!(loc.filesource)Fees.dll' KeyPath='yes'>
+          </File>
+        </Component>
+
+        <Component Id='ReportModule' Guid='D43F9302-0924-44DA-8200-8A2FAD10F971'>
+          <File Id='INST_ReportDLL' Name='Report.dll' Source='!(loc.filesource)Report.dll' KeyPath='yes'>
+          </File>
+        </Component>
+
+        <Component Id='AstroModule' Guid='22DCA40C-F10A-4F68-B773-3806C8D1F4ED'>
+          <File Id='INST_AstroDLL' Name='Astro.dll' Source='!(loc.filesource)Astro.dll' KeyPath='yes'>
+          </File>
+        </Component>
+        <Component Id='AstroDat' Guid='7F788431-2643-4013-8FD1-09F52498A5B5'>
+          <File Id='INST_AstroData' Name='STAR.dat' Source='!(loc.stardatasrc)STAR.dat' KeyPath='yes' ReadOnly='yes' Hidden='yes'>
+          </File>
+        </Component>
+
+        <Component Id='CompiledHelp' Guid='DE46222C-833B-4E2E-A8DD-BA95306332FA'>
+          <File Id='HelperDLL' Name='TopoGraphicxGIS.chm' Source='!(loc.helpsource)TopoGraphicxGIS.chm' KeyPath='yes' />
+          <Shortcut Id="TopoGraphicxHelp" Directory="DesktopFolder" Name="Compiled Help" Advertise="yes" />
+        </Component>
+
+        <Component Id='MW5GIS' Guid='FA976FF8-E28C-4DC7-87E4-7852548E7054'>
+          <File Id='INST_MW5GIS' Name='MapWindow.dll' Source='!(loc.filesource)MapWindow.dll' KeyPath='yes'>
+          </File>
+        </Component>
+    </ComponentGroup>
+    <ComponentGroup Id="MW5Plugins" Directory="PLUGINDIR">
+      <Component Id='MW5GISPlugins' Guid='14273D82-CFC5-4500-95CB-0A0E9C36F626'>
+        <File Id='INST_PluginGIS' Name='TopoGISPlugin.dll' Source='!(loc.MW5Pluginsource)MW5.TopoGISPlugin.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='MW5GISPrint' Guid='4E95CA49-4F33-4109-9E48-3FE7E872A456'>
+        <File Id='INST_MW5GIS1' Name='MW5.Printing.dll' Source='!(loc.MW5Pluginsource)MW5.Printing.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='MW5GISIdentifier' Guid='0B67E30D-CDB4-44CA-BD0A-8C7C75B20290'>
+        <File Id='INST_MW5GIS2' Name='MW5.Identifier.dll' Source='!(loc.MW5Pluginsource)MW5.Identifier.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='MW5GISImageReg' Guid='6CDE572A-4F95-4EFE-A1DE-7F4D5034942D'>
+        <File Id='INST_MW5GIS3' Name='MW5.ImageRegistration.dll' Source='!(loc.MW5Pluginsource)MW5.ImageRegistration.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='MW5GISRepo' Guid='2EEB6C34-168B-48C1-9470-6D7BB7E6B3FB'>
+        <File Id='INST_MW5GIS4' Name='MW5.Repository.dll' Source='!(loc.MW5Pluginsource)MW5.Repository.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='MW5GISShapeEditor' Guid='2CF9BE0A-D378-40EB-AA5E-0FC411BC46B3'>
+        <File Id='INST_MW5GIS5' Name='MW5.ShapeEditor.dll' Source='!(loc.MW5Pluginsource)MW5.ShapeEditor.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='MW5GISSymbology' Guid='F834E590-81B7-4F7D-B3FB-9BD9037C6CCC'>
+        <File Id='INST_MW5GIS6' Name='MW5.Symbology.dll' Source='!(loc.MW5Pluginsource)MW5.Symbology.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='MW5GISTableEditor' Guid='AEE89869-BF0F-42D7-9E03-01AE7889D746'>
+        <File Id='INST_MW5GIS7' Name='MW5.TableEditor.dll' Source='!(loc.MW5Pluginsource)MW5.TableEditor.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='MW5GISTemplatePlugin' Guid='A13C4B76-59D0-4A7B-9DD3-1842051D38FA'>
+        <File Id='INST_MW5GIS8' Name='MW5.TemplatePlugin.dll' Source='!(loc.MW5Pluginsource)MW5.TemplatePlugin.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='MW5GISToolbox' Guid='70B8C4D1-5CCB-4574-91D8-25D0F1534810'>
+        <File Id='INST_MW5GIS9' Name='MW5.Toolbox.dll' Source='!(loc.MW5Pluginsource)MW5.Toolbox.dll' KeyPath='yes'>
+        </File>
+      </Component>
+    </ComponentGroup>
+    <ComponentGroup Id="RegistryComponents" Directory="TARGETDIR">
+      <Component Id="CMP_WriteToRegistry" Guid="{04865A2D-D954-473A-B922-0477DDBED977}">
+        <RegistryKey Root="HKCU" Key="Software\[COMPANYNAME]\[ProductName]" ForceCreateOnInstall="yes" >
+
+          <RegistryValue Name="InstalledDate"
+                        Action="write"
+                        Value="[INSTALLDATE]"
+                        Type="string"
+                        KeyPath="yes" />
+          <RegistryValue Name="Organisation"
+                        Action="write"
+                        Value="[COMPANYNAME]"
+                        Type="string"
+                        KeyPath="no" />
+          <RegistryValue Name="ProductCode"
+                        Action="write"
+                        Value="[ProductCode]"
+                        Type="string"
+                        KeyPath="no" />
+          <RegistryValue Name="RegisteredOwner"
+                        Action="write"
+                        Value="[USERNAME]"
+                        Type="string"
+                        KeyPath="no" />
+
+          <RegistryValue Name="ProductVersion"
+                        Action="write"
+                        Value="[VERSION]"
+                        Type="string"
+                        KeyPath="no" />
+
+          <!--Other RegistryValues under the same key-->
+        </RegistryKey>
+      </Component>
+    </ComponentGroup>
+    <ComponentGroup Id="TopoGraphicxGISSamples" Directory="SAMPLEDIR">
+        <Component Id='TopoPluginSamples' Guid='3F6BC7F9-3B08-472B-94A9-8954404DEBD1'>
+          <File Id='INST_SAMPLES1' Name='TopoGISData' Source='!(loc.samplefilesource1)TopoData.txt' KeyPath='yes' ReadOnly='yes'>
+          </File>
+        </Component>
+        <Component Id='TopoPluginSamples1' Guid='81EDECEE-5FB1-470A-BC5D-DBB42E19C854'>
+          <File Id='INST_SAMPLES2' Name='TopoCLFData1' Source='!(loc.samplefilesource2)StillWaters Gardens.clf' KeyPath='yes' ReadOnly='yes'>
+          </File>
+        </Component>
+        <Component Id='TopoPluginSamples2' Guid='0F51E2A1-2A7B-4515-9EF5-8ABAB85789DC'>
+          <File Id='INST_SAMPLES3' Name='TopoCLFData2' Source='!(loc.samplefilesource2)VON PHASE ONE.clf' KeyPath='yes' ReadOnly='yes'>
+          </File>
+        </Component>
+        <Component Id='TopoPluginSamples3' Guid='DA6C9338-829D-4103-87CA-916DCADAE131'>
+          <File Id='INST_SAMPLES4' Name='TopoCLFData3' Source='!(loc.samplefilesource2)Transform.trans' KeyPath='yes' ReadOnly='yes'>
+          </File>
+        </Component>
+    </ComponentGroup>
+    <ComponentGroup Id='SysFilesComponent' Directory='[SystemFolder]' >
+      <Component Id='MFCFile' Guid='950E1293-B4A2-432F-8B8A-5EACE3A7E1A3'>
+        <File Id='INST_MFCFile' Name='MFC120.DLL' Source='!(loc.mfcsource)mfc120.dll' KeyPath='yes'>
+        </File>
+      </Component>
+      <Component Id='OCXFile' Guid ='8B609D6F-BE0F-4FB7-BE3D-7CDABA3E5090'>
+        <File Id='INST_MSFld' Name='MSFLXGRD.OCX' Source='!(loc.MSFlxGrdSource)MSFLXGRD.OCX' KeyPath='yes'>
+        </File>
+      </Component>
+    </ComponentGroup>
+  </Fragment>
+
+  <Fragment>
+    <UI>
+      <Dialog Id="InvalidPidDlg" Width="260" Height="85" Title="[ProductName] Setup" NoMinimize="yes">
+        <Control Id="Icon" Type="Icon" X="15" Y="15" Width="24" Height="24"
+          ToolTip="Information icon" FixedSize="yes" IconSize="32" Text="Exclam.ico" />
+        <Control Id="Return" Type="PushButton" X="100" Y="62" Width="56" Height="17" Default="yes" Cancel="yes" Text="&amp;Return">
+          <Publish Event="EndDialog" Value="Return">1</Publish>
+        </Control>
+        <Control Id="Text" Type="Text" X="48" Y="10" Width="200" Height="50" TabSkip="no">
+          <Text>
+            The user key you entered is invalid.
+            Please, enter the key printed on the label
+            of the jewel case of the installation CD or
+            as sent to you via your email.
+          </Text>
+        </Control>
+      </Dialog>
+    </UI>
+
+
+    <Binary Id="Exclam.ico" SourceFile="Binary\Exclam.ico" />
+  </Fragment>
+
+</Wix>

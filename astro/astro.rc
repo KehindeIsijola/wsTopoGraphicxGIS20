@@ -1,0 +1,825 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+#include "..\comresource.h"
+
+// Generated Help ID header file
+#define APSTUDIO_HIDDEN_SYMBOLS
+#include "resource.hm"
+#undef APSTUDIO_HIDDEN_SYMBOLS
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\astro.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "astro DLL"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "astro"
+            VALUE "LegalCopyright", "Copyright (C) 2002"
+            VALUE "OriginalFilename", "astro.DLL"
+            VALUE "ProductName", "astro Dynamic Link Library"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ASTRO_FORM DIALOGEX 0, 0, 497, 304
+STYLE DS_SETFONT | WS_CHILD
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_ASTROGRID,"{6262D3A0-531B-11CF-91F6-C2863C385E30}",WS_TABSTOP,25,7,462,285,0,HIDC_ASTROGRID
+END
+
+IDD_DIALOG_STARPRE DIALOGEX 0, 0, 381, 270
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Star Prediction"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,326,241,55,19
+    PUSHBUTTON      "Cancel",IDCANCEL,249,241,55,19
+    LTEXT           "Static",IDC_STATIC_PRED,9,2,191,105,SS_SUNKEN | WS_BORDER | WS_TABSTOP,0,HIDC_STATIC_PRED
+    LTEXT           "Declination",IDC_STATIC_DEC,281,38,93,10,WS_BORDER
+    EDITTEXT        IDC_EDIT_DEC,281,54,45,14,ES_AUTOHSCROLL
+    LTEXT           "Right Ascension",IDC_STATIC_RA,281,74,93,10,WS_BORDER
+    EDITTEXT        IDC_EDIT_RA,281,92,45,14,ES_AUTOHSCROLL
+    LTEXT           "Proper Motion in RA",IDC_STATIC_PMRA,281,113,93,10,WS_BORDER
+    EDITTEXT        IDC_EDIT_PMRA,281,129,45,14,ES_AUTOHSCROLL
+    LTEXT           "Proper Motion In Declination",IDC_STATIC_PMDE,281,150,93,10,WS_BORDER
+    EDITTEXT        IDC_EDIT_PMDE,281,167,45,14,ES_AUTOHSCROLL
+    GROUPBOX        "Epoch 1950.0",IDC_STATIC_EP1950,269,6,108,183
+    COMBOBOX        IDC_COMBO_STARLIST,14,141,89,119,CBS_SIMPLE | WS_VSCROLL | WS_TABSTOP,WS_EX_STATICEDGE
+    EDITTEXT        IDC_EDIT_UTS,119,201,124,13,ES_AUTOHSCROLL,0,HIDC_EDIT_UTS
+    EDITTEXT        IDC_EDIT_HEIGHTS,119,239,123,13,ES_AUTOHSCROLL,0,HIDC_EDIT_HEIGHTS
+    LTEXT           "UTs",IDC_STATIC_UTS,119,183,123,13,SS_CENTERIMAGE | WS_BORDER,0,HIDC_STATIC_UTS
+    LTEXT           "Heights",IDC_STATIC_HEIGHTS,119,222,124,13,SS_CENTERIMAGE | SS_SUNKEN | WS_BORDER,0,HIDC_STATIC_HEIGHTS
+    GROUPBOX        "Current Values",IDC_STATIC_CURVALUES,115,112,131,148
+    CONTROL         "Change",IDC_CHECK_1950,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,283,20,82,10,0,HIDC_CHECK_1950
+    CONTROL         "Compute",IDC_CHECK_USE,"Button",BS_AUTOCHECKBOX | BS_PUSHLIKE | WS_TABSTOP,123,150,114,10,0,HIDC_CHECK_USE
+    LTEXT           "Star FK4 Number",IDC_STATIC_STARNO,15,118,87,12,WS_BORDER | WS_TABSTOP,0,HIDC_STATIC_STARNO
+    EDITTEXT        IDC_EDIT_STARNO,207,58,56,14,ES_AUTOHSCROLL,0,HIDC_EDIT_STARNO
+    CONTROL         "Apply Central Time",IDC_CHECK_APPLYCT,"Button",BS_AUTOCHECKBOX | BS_PUSHLIKE | WS_TABSTOP,123,129,114,10,0,HIDC_CHECK_APPLYCT
+    LTEXT           "FK4 No",IDC_STATIC_FK4NO,207,35,56,14,SS_CENTERIMAGE | WS_BORDER,0,HIDC_STATIC_FK4NO
+    CONTROL         "Set Parameters",IDC_CHECK_SETPARMS,"Button",BS_AUTOCHECKBOX | BS_PUSHLIKE | WS_TABSTOP,123,167,114,10
+END
+
+IDD_PROPPAGE_PAREF DIALOGEX 0, 0, 195, 127
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Parallax and Refractions"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    GROUPBOX        "Reqired Corrections",IDC_STATIC_PR,42,31,88,68,WS_GROUP,0,HIDC_STATIC_PR
+    CONTROL         "Parallax Only",IDC_RADIO_PO,"Button",BS_AUTORADIOBUTTON,50,47,57,10,0,HIDC_RADIO_PO
+    CONTROL         "Refraction only",IDC_RADIO_RO,"Button",BS_AUTORADIOBUTTON,49,66,63,10,0,HIDC_RADIO_RO
+    CONTROL         "Both",IDC_RADIO_BOTH,"Button",BS_AUTORADIOBUTTON,50,83,31,10,0,HIDC_RADIO_BOTH
+END
+
+IDD_PROPPAGE_CRTS DIALOGEX 0, 0, 210, 241
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Reading To Sun"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    GROUPBOX        "Circle",IDC_STATIC,12,12,86,76,WS_GROUP,0,HIDC_STATIC
+    CONTROL         "Face Left Only",IDC_CHK_FLO,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,24,62,10,0,HIDC_CHK_FLO
+    CONTROL         "Face Right Only",IDC_CHK_FRO,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,17,48,67,10,0,HIDC_CHK_FRO
+    CONTROL         "Centre or Mean",IDC_CHK_MEAN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,71,65,10,0,HIDC_CHK_MEAN
+    GROUPBOX        "Sun's Position",IDC_STATIC,107,12,90,93,WS_GROUP,0,HIDC_STATIC
+    CONTROL         "Sun At Lower Left",IDC_CHK_LL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,113,26,74,10,0,HIDC_CHK_LL
+    CONTROL         "Sun At Upper Right",IDC_CHK_UR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,113,43,80,10,0,HIDC_CHK_UR
+    CONTROL         "Sun At Upper Left",IDC_CHK_UL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,58,73,10,0,HIDC_CHK_UL
+    CONTROL         "Sun At Lower Right",IDC_CHK_LR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,113,74,77,10,0,HIDC_CHK_LR
+    CONTROL         "Sun At Centre",IDC_CHK_CENTRE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,89,74,10,0,HIDC_CHK_CENTRE
+    CONTROL         "Sun's Position",IDC_STATIC_SUNPOS,"Static",SS_SIMPLE | WS_BORDER | WS_GROUP,35,110,111,114,WS_EX_STATICEDGE,HIDC_STATIC_SUNPOS
+END
+
+IDD_DIALOG_DIR DIALOGEX 0, 0, 210, 150
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_NOPARENTNOTIFY
+CAPTION "Data Parameters"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,150,77,50,18
+    DEFPUSHBUTTON   "Cancel",IDCANCEL,150,106,50,18
+    GROUPBOX        "",IDC_STATIC,19,10,92,79,WS_GROUP,0,HIDC_STATIC
+    CONTROL         "north west",IDC_RADIO_NW,"Button",BS_AUTORADIOBUTTON,29,21,71,10,0,HIDC_RADIO_NW
+    CONTROL         "north east",IDC_RADIO_NE,"Button",BS_AUTORADIOBUTTON,29,38,71,10,0,HIDC_RADIO_NE
+    CONTROL         "south west",IDC_RADIO_SW,"Button",BS_AUTORADIOBUTTON,29,54,71,10,0,HIDC_RADIO_SW
+    CONTROL         "south east",IDC_RADIO_SE,"Button",BS_AUTORADIOBUTTON,29,70,71,10
+    CONTROL         "Star Direction",IDC_STATIC_STARDIR,"Static",SS_SIMPLE | WS_BORDER | WS_GROUP,122,9,78,63,0,HIDC_STATIC_STARDIR
+    CONTROL         "Celestial Refraction ",IDC_CHECK_REF,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,133,79,10,0,HIDC_CHECK_REF
+    CONTROL         "Curvature of Path",IDC_CHECK_CURV,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,121,133,71,10,0,HIDC_CHECK_CURV
+    LTEXT           "Corrections To Altitude ",IDC_STATIC_CORS,7,118,74,8,0,0,HIDC_STATIC_CORS
+END
+
+IDD_DIALOG_ASTROTYPES DIALOG 0, 0, 186, 90
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,129,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,24,50,14
+    COMBOBOX        IDC_COMBO_ASTROTYPES,13,7,89,70,CBS_SIMPLE | WS_VSCROLL | WS_TABSTOP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_ASTRO_FORM DLGINIT
+BEGIN
+    IDC_ASTROGRID, 0x37a, 2375, 0
+0x0024, 0x0000, 0x0037, 0x0032, 0x0045, 0x0036, 0x0037, 0x0031, 0x0032, 
+0x0030, 0x002d, 0x0035, 0x0039, 0x0035, 0x0039, 0x002d, 0x0031, 0x0031, 
+0x0063, 0x0066, 0x002d, 0x0039, 0x0031, 0x0046, 0x0036, 0x002d, 0x0043, 
+0x0032, 0x0038, 0x0036, 0x0033, 0x0043, 0x0033, 0x0038, 0x0035, 0x0045, 
+0x0033, 0x0030, 0x0029, 0x0000, 0x0001, 0x0000, 0x0021, 0x0000, 0x004c, 
+0x0000, 0x0000, 0x0001, 0x8001, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0002, 0x8001, 0x0001, 0x0000, 0x2100, 0x3443, 0x0812, 0x0000, 0xa000, 
+0x0047, 0xda00, 0x002f, 0x4200, 0x6f6f, 0x0050, 0x0600, 0x8000, 0x0000, 
+0x0700, 0x0000, 0x0700, 0x0000, 0x0100, 0x0000, 0x0100, 0x0000, 0x0000, 
+0x0000, 0x0500, 0x0000, 0x0880, 0x0000, 0x0380, 0x0000, 0x0d80, 0x0000, 
+0x0d80, 0x0000, 0x0e80, 0x0000, 0x8080, 0x8080, 0xc000, 0xc0c0, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0100, 0x0000, 0xff00, 0xffff, 0x00ff, 0x0000, 
+0x0100, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0100, 0x0100, 0x0000, 
+0x0200, 0x0200, 0x0300, 0x0000, 0x0000, 0x0100, 0x0000, 0x0100, 0x0100, 
+0x0100, 0x0100, 0x0400, 0x0000, 0xfe00, 0x0007, 0x0000, 0x6900, 0x0000, 
+0x6500, 0x0000, 0x7400, 0x0000, 0x0000, 0x0100, 0x0000, 0x0400, 0x0000, 
+0x0000, 0x0000, 0x0000, 0xff00, 0x00ff, 0x0000, 0x0400, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0200, 0x0000, 0x0000, 0x0400, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x6400, 0x0000, 0x7900, 0x0000, 0x0000, 0x0000, 0x6e00, 0x0000, 
+0x2000, 0x6800, 0x6f00, 0x7500, 0x7200, 0x7300, 0x2c00, 0x2000, 0x6900, 
+0x6e00, 0x7400, 0x2000, 0x6d00, 0x6900, 0x6e00, 0x7500, 0x7400, 0x6500, 
+0x7300, 0x2c00, 0x2000, 0x6600, 0x6c00, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x4e00, 0x5600, 0x4500, 0x5200, 0x5300, 0x4900, 0x4f00, 0x4e00, 0x5f00, 
+0x5600, 0x4f00, 0x4c00, 0x5500, 0x4d00, 0x4500, 0x5f00, 0x4300, 0x5500, 
+0x4200, 0x4900, 0x4300, 0x5900, 0x4100, 0x5200, 0x4400, 0x5400, 0x4f00, 
+0x4d00, 0x4500, 0x5400, 0x5200, 0x4500, 0x4300, 0x5500, 0x4200, 0x4500, 
+0x0000, 0x4900, 0x4400, 0x5f00, 0x4300, 0x4f00, 0x4e00, 0x5600, 0x4500, 
+0x5200, 0x5300, 0x4900, 0x4f00, 0x4e00, 0x5f00, 0x5600, 0x4f00, 0x4c00, 
+0x5500, 0x4d00, 0x4500, 0x5f00, 0x4300, 0x5500, 0x4200, 0x4900, 0x4300, 
+0x4600, 0x4500, 0x4500, 0x5400, 0x5400, 0x4f00, 0x4d00, 0x4500, 0x5400, 
+0x5200, 0x4500, 0x4300, 0x5500, 0x4200, 0x4500, 0x0000, 0x4900, 0x4400, 
+0x5f00, 0x4300, 0x4f00, 0x4e00, 0x5600, 0x4500, 0x5200, 0x5300, 0x4900, 
+0x4f00, 0x4e00, 0x5f00, 0x5600, 0x4f00, 0x4c00, 0x5500, 0x4d00, 0x4500, 
+0x5f00, 0x4300, 0x5500, 0x4200, 0x4900, 0x4300, 0x4900, 0x4e00, 0x4300, 
+0x4800, 0x4500, 0x5300, 0x5400, 0x4f00, 0x4300, 0x4500, 0x4e00, 0x5400, 
+0x4900, 0x4d00, 0x4500, 0x5400, 0x5200, 0x4500, 0x4300, 0x5500, 0x4200, 
+0x4500, 0x0000, 0x4900, 0x4400, 0x5f00, 0x4300, 0x4f00, 0x4e00, 0x5600, 
+0x4500, 0x5200, 0x5300, 0x4900, 0x4f00, 0x4e00, 0x5f00, 0x5600, 0x4f00, 
+0x4c00, 0x5500, 0x4d00, 0x4500, 0x5f00, 0x4700, 0x4100, 0x4c00, 0x4c00, 
+0x4900, 0x4f00, 0x4e00, 0x5400, 0x4f00, 0x4d00, 0x4500, 0x5400, 0x5200, 
+0x4500, 0x4300, 0x5500, 0x4200, 0x4500, 0x0000, 0x4900, 0x4400, 0x5f00, 
+0x4300, 0x4f00, 0x4e00, 0x5600, 0x4500, 0x5200, 0x5300, 0x4900, 0x4f00, 
+0x4e00, 0x5f00, 0x5600, 0x4f00, 0x4c00, 0x5500, 0x4d00, 0x4500, 0x5f00, 
+0x4700, 0x4100, 0x4c00, 0x4c00, 0x4900, 0x4f00, 0x4e00, 0x5400, 0x4f00, 
+0x4c00, 0x4900, 0x5400, 0x5200, 0x4500, 0x0000, 0x4900, 0x4400, 0x5f00, 
+0x5300, 0x4500, 0x5400, 0x5400, 0x4900, 0x4e00, 0x4700, 0x5300, 0x5f00, 
+0x5200, 0x4500, 0x4600, 0x4500, 0x5200, 0x4500, 0x4e00, 0x4300, 0x4500, 
+0x4500, 0x4c00, 0x4c00, 0x4900, 0x5000, 0x5300, 0x4f00, 0x4900, 0x4400, 
+0x0000, 0x4900, 0x4400, 0x5f00, 0x5300, 0x4500, 0x5400, 0x5400, 0x4900, 
+0x4e00, 0x4700, 0x5300, 0x5f00, 0x4400, 0x4100, 0x5400, 0x4100, 0x4900, 
+0x4e00, 0x5000, 0x5500, 0x0000, 0xff00, 0x8000, 0x0080, 0x8000, 0x0080, 
+0xff00, 0x00ff, 0xff00, 0x00ff, 0xff00, 0x00ff, 0xff00, 0x00ff, 0x8000, 
+0x0080, 0xff00, 0xffff, 0x8000, 0x0000, 0x8000, 0x0000, 0xff00, 0x0000, 
+0x8000, 0x0000, 0xff00, 0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 0xff00, 
+0xffff, 0x8000, 0x0000, 0x8000, 0x0000, 0xff00, 0x0000, 0xff00, 0x0000, 
+0xff00, 0x0000, 0xff00, 0x0000, 0x8000, 0x0000, 0xff00, 0xffff, 0x0000, 
+0x0000, 0x8000, 0x8080, 0xc000, 0xc0c0, 0x8000, 0x8080, 0xc000, 0xc0c0, 
+0x8000, 0x8080, 0x0000, 0x0000, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 
+0x0000, 0xc000, 0xc0c0, 0xc000, 0xc0c0, 0xc000, 0xc0c0, 0xc000, 0xc0c0, 
+0x0000, 0x0000, 0xff00, 0xffff, 0x0000, 0x0000, 0xff00, 0xffff, 0xc000, 
+0xc0c0, 0xff00, 0xffff, 0xc000, 0xc0c0, 0xff00, 0xffff, 0x0000, 0x0000, 
+0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 0xc000, 0xc0c0, 0xc000, 
+0xc0c0, 0xc000, 0xc0c0, 0xc000, 0xc0c0, 0x0000, 0x0000, 0xff00, 0xffff, 
+0x0000, 0x0000, 0x8000, 0x8080, 0x0000, 0x0000, 0x8000, 0x8080, 0x0000, 
+0x0000, 0x8000, 0x8080, 0x0000, 0x0000, 0xff00, 0xffff, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0080, 
+0x0000, 0x00ff, 0x0000, 0x0080, 0x0000, 0x00ff, 0x0000, 0x0080, 0x0000, 
+0x0000, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 0x0000, 
+0xff00, 0x0000, 0xff00, 0x0000, 0xff00, 0x0000, 0x0000, 0x0000, 0xff00, 
+0xffff, 0x0000, 0x8080, 0x0000, 0x8080, 0x0000, 0x8080, 0x0000, 0x8080, 
+0x0000, 0x8080, 0x0000, 0x8080, 0xff00, 0xffff, 0xff00, 0xffff, 0xff00, 
+0xffff, 0x0000, 0x8080, 0x0000, 0x8080, 0x0000, 0x8080, 0x0000, 0x8080, 
+0x0000, 0x8080, 0x0000, 0x8080, 0xff00, 0xffff, 0x0000, 0x8000, 0x0000, 
+0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 
+0xff00, 0xffff, 0xff00, 0xffff, 0xff00, 0xffff, 0x0000, 0x8000, 0x0000, 
+0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 
+0xff00, 0xffff, 0x0000, 0x0080, 0x0000, 0x0080, 0x0000, 0x0080, 0x0000, 
+0x0080, 0x0000, 0x0080, 0x0000, 0x0080, 0xff00, 0xffff, 0xff00, 0xffff, 
+0xff00, 0xffff, 0x0000, 0x0080, 0x0000, 0x0080, 0x0000, 0x0080, 0x0000, 
+0x0080, 0x0000, 0x0080, 0x0000, 0x0080, 0xff00, 0xffff, 0x8000, 0x8000, 
+0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 
+0x8000, 0xff00, 0xffff, 0xff00, 0xffff, 0xff00, 0xffff, 0x8000, 0x8000, 
+0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 0x8000, 
+0x8000, 0xff00, 0xffff, 0x8000, 0x0080, 0x8000, 0x0080, 0x8000, 0x0080, 
+0x8000, 0x0080, 0x8000, 0x0080, 0x8000, 0x0080, 0xff00, 0xffff, 0xff00, 
+0xffff, 0xff00, 0xffff, 0x8000, 0x0080, 0x8000, 0x0080, 0x8000, 0x0080, 
+0x8000, 0x0080, 0x8000, 0x0080, 0x8000, 0x0080, 0xff00, 0xffff, 0x8000, 
+0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 
+0x8000, 0x0000, 0xff00, 0xffff, 0xff00, 0xffff, 0xff00, 0xffff, 0x8000, 
+0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 0x8000, 0x0000, 
+0x8000, 0x0000, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 
+0xff00, 0xffff, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 0xff00, 0xffff, 0xff00, 0xffff, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 
+0xffff, 0xff00, 0xffff, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 
+0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 0xff00, 0xffff, 0xff00, 
+0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 0xff00, 0xffff, 0xb500, 
+0x0014, 0x22a1, 0x5807, 0xc400, 0x1c00, 0x2000, 0x403d, 0x0013, 0xffff, 
+0x0000, 0xffff, 0x0000, 0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 
+0x00aa, 0xb84b, 0x0151, 0x0000, 0x9000, 0x4401, 0x0142, 0x0d00, 0x534d, 
+0x5320, 0x6e61, 0x2073, 0x6553, 0x6972, 0x0466, 0xe352, 0x910b, 0xce8f, 
+0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x6c51, 0x0074, 0x0000, 0x0000, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_ASTROTYPE MENUEX
+BEGIN
+    POPUP "&File",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                57600,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Open...\tCtrl+O",            57601,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Close",                      57602,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Save\tCtrl+S",               57603,MFT_STRING,MFS_ENABLED
+        MENUITEM "Save &As...",                 57604,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           57607,MFT_STRING,MFS_ENABLED
+        MENUITEM "Print Pre&view",              57609,MFT_STRING,MFS_ENABLED
+        MENUITEM "P&rint Setup...",             57606,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Sen&d...",                    57612,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Recent File",                 57616,MFT_STRING,MFS_GRAYED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "E&xit",                       57665,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Edit",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               57643,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                57635,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Copy\tCtrl+C",               57634,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Paste\tCtrl+V",              57637,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Clear &Table",                33480,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&New Table",                  33476,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Ne&xt Table",                 33471,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Previous Table",             33472,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Add Row",                    33473,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Reduce Row",                 33479,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Insert Row",                 33490,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Add Columnn",                 33782,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Find...\tCtrl+F",             57636,MFT_STRING,MFS_ENABLED
+        MENUITEM "Find And Replace...\tCtrl+H", 33814,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&View",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Toolbar",                    59392,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Status Bar",                 59393,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Tip",                         CG_IDS_TIPOFTHEDAY,MFT_STRING,MFS_ENABLED
+        MENUITEM "View Properties",             ID_VIEW_PROPERTIES,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Astronomy",                     65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        POPUP "&Solar",                         65535,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        BEGIN
+            MENUITEM "&Almanacs",                   33772,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "Azimuth of &RO",              33773,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "Astro&Fix",                   33774,MFT_STRING,MFS_ENABLED
+        END
+        POPUP "S&tar",                          65535,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        BEGIN
+            MENUITEM "A&lmanacs",                   33775,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "Azimuth of R&O",              33776,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "Astro&Fix",                   33777,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "&Identification",             33778,MFT_STRING,MFS_ENABLED
+        END
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Auto Generate",              33781,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Add To Report",               5008,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Settings",                      65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        POPUP "&Data Input Mode",               65535,MFT_STRING,MFS_ENABLED
+        BEGIN
+            MENUITEM "&Normal",                     40242,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "&Predictive",                 40243,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        END
+        MENUITEM "Printing &Columns...",        40247,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Project Details...",         40248,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Displa&y Columns...",         40250,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Grid..",                     40249,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Sun &Quadrant...",            33779,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Document Accessibilit&y...",  33817,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Tools",                         65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Calculator",                 33905,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "<User defined tools>",        ID_TOOLS_ENTRY,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+    END
+    POPUP "&Window",                        65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&New Window",                 57648,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Cascade",                    57650,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Tile",                       57651,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Arrange Icons",              57649,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Help",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Help Topics",                57667,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Astro Help",                 33783,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&About TopoGraphicxGIS...",          57664,MFT_STRING,MFS_ENABLED
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_ASTROTYPE           ICON                    "res\\astr.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_DIALOG_STARPRE, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 260
+    END
+
+    IDD_PROPPAGE_PAREF, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 188
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 120
+    END
+
+    IDD_PROPPAGE_CRTS, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 203
+        VERTGUIDE, 34
+        VERTGUIDE, 150
+        VERTGUIDE, 173
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 234
+        HORZGUIDE, 110
+        HORZGUIDE, 224
+    END
+
+    IDD_DIALOG_DIR, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        VERTGUIDE, 121
+        VERTGUIDE, 200
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 143
+        HORZGUIDE, 40
+        HORZGUIDE, 99
+    END
+
+    IDD_DIALOG_ASTROTYPES, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 83
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDR_ASTROTYPE           "\nAstro\nAstronomy\nAstronomy Files (*.astro)\n.astro\nAstronomy.Document\nAstronomy Document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_VIEW_PROPERTIES      "View Properties"
+    ID_TOOLS_CALCULATOR     "Display calculator dialog box"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_SOLAR        "Computes solar ephemerides and line azimuth\nSolar"
+    ID_PROCESS_STAR         "Computes star ephemerides, azimuth and position\nStar"
+    ID_PROCESS_AZIMUTH      "Computes azimuth of an RO"
+    ID_PROCESS_INSTANTEPHEMERIDES 
+                            "Computes solar ephemerides at an instant of UT"
+    ID_PROCESS_RANGEEPHEMERIDES "Computes ephemerides with two instants"
+    ID_PROCESS_AZIMUTHOFRO  "Computes Azimuth of RO from Star Observations"
+    ID_PROCESS_IDENTIFCATION "Identifies the observed star"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_POSITIONFIXING "Positioning by star observations"
+END
+
+STRINGTABLE
+BEGIN
+    ID_ASTRONOMY_SOLAR_ALMANACS "Computes ephemerides of the sun"
+    ID_ASTRONOMY_SOLAR_AZIMUTHOFRO "Computes azimuth of Refrence Object(RO)"
+    ID_ASTRONOMY_SOLAR_ASTROFIX "Positioning by sun observations"
+    ID_ASTRONOMY_STAR_ALMANACS "Computes the ephemerides of a star"
+END
+
+STRINGTABLE
+BEGIN
+    ID_ASTRONOMY_STAR_AZIMUTHOFRO "Computes the azimuth Reference Object(RO)"
+    ID_ASTRONOMY_STAR_ASTROFIX "Positioning by star observations"
+    ID_ASTRONOMY_STAR_IDENTIFICATION "Identifying an observed star"
+    ID_SETTINGS_SUNQUADRANT "Select the quadrant of sun at instant"
+    ID_SETTINGS_STARDIRECTION "Azimuthal direction of star at instant"
+    ID_ASTRONOMY_AUTOGENERATE "Automatic generation of almanac table"
+    ID_EDIT_ADDCOL          "Add a column to astro table"
+    ID_HELP_ASTROHELP       "Displays astronomy segment of the Electronic Documentation"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_CLEARS          "Deletes the content of current table\nClear Table"
+    ID_EDIT_INSERTROW       "Add a row to table above current row\nAdd Row"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_NEXT            "Displaces the next table\nNext Table"
+    ID_EDIT_PREVIOUS        "Displays the contents of the previous table\nPrevious Table"
+    ID_EDIT_ADDROW          "Adds an empty row to the table\nAdd Row"
+    ID_EDIT_NEW             "Add new table\nAdd New Table"
+    ID_EDIT_REDROW          "Deletes last row of current table\nReduce Row"
+END
+
+STRINGTABLE
+BEGIN
+    ID_SETTINGS_DATAINPUTMODE_NORMAL "Changes to normal entry mode"
+    ID_SETTINGS_FONT_ANNOTATIONS "Sets or changes font for form annotations"
+    ID_SETTINGS_FONT_FORMENTRIES "Sets or changes font for display table"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_ASTROTYPE1          "solar almanacs"
+    IDS_ASTROTYPE2          "solar azimuth of RO"
+    IDS_ASTROTYPE3          "solar astrofix"
+    IDS_ASTROTYPE4          "star almanacs"
+    IDS_ASTROTYPE5          "star azimuth of RO"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_ASTROTYPE6          "star astrofix"
+    IDS_ASTROTYPE7          "star identification"
+    IDS_ASTROTYPE_NEW       "new astro type"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_SUNRO_TITLE         "Computation of Azimuth of RO by Observations to the Sun"
+    IDS_STARRO_TITLE        "Computation of Azimuth of RO by Observations to Star"
+    IDS_SUNRO_HEAD1         "Page Number"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_IDMSG_CAPTION       "ERROR IN OBJECT PREDICTION"
+    IDS_STARPREDS1          "STAR NAME.......\t%s\n"
+    IDS_STARPREDS2          "FK4 Catalogue number :\t%d\n"
+    IDS_STARPREDS3          "Star Almanac for Land Surveyors no \t%d\n"
+    IDS_STARPREDS4          "Star Almanac for Land Surveyors NORTHERN POLAR STARS'\n"
+    IDS_STARPREDS5          "Star Almanac for Land Surveyors SOUTHERN POLAR STARS'\n"
+    IDS_STARPARMS1          "Magnitude :\t%6.4f\tSpectrum\t%s\n"
+    IDS_STARPARMS2          "At Epoch \t%2.2d-%2.2d-%4d and UT:\t%s\r"
+    IDS_STARPARMS3          "Declination\t%s\r "
+    IDS_STARPARMS4          "Right Ascension\t%s\r"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_STARPARMS5          "Azimuth\t%s\r"
+    IDS_STARPARMS6          "Altitude\t%s\r"
+    IDS_STARPARMS7          "Wait.....will be through in a moment"
+    IDS_STARCAP             "Star Prediction Function"
+    IDS_STARPICKED          "Star %s Picked"
+    IDS_ASTRO_MSG1          "Date must be specified to continue\n"
+    IDS_ASTRO_CAP1          "Sun Parameter Computations\n"
+    IDS_SW                  "south west"
+    IDS_NE                  "north east"
+    IDS_SE                  "south east"
+    IDS_NW                  "north west"
+    IDS_OBJECT_HEIGHTS      "Object Heights"
+    IDS_OBJECT_TIMES        "Times to Object"
+    IDS_STAR_COMPUTE        "Compute"
+    IDS_APPLY_CT            "Apply Central Time"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_SUNRO_HEAD2         "Station\tLatitude\tLongitude\tNorthing\tEasting\tGrid\r"
+    IDS_SUNRO_HEAD3         "\t"
+    IDS_SUNRO_HEAD4         "RO\t"
+    IDS_SUNRO_HEAD5         "Date of Observation:\tDay\tMonth\tYear\t"
+    IDS_SUNRO_HEAD6         "\t"
+    IDS_SUNRO_HEAD7         "Observation Serial Number\t 1\t 2\t 3\t 4\t 5\t 6\t\r"
+    IDS_SUNRO_HEAD8         "UT "
+    IDS_SUNRO_HEAD9         "Pressure"
+    IDS_SUNRO_HEAD10        "Temperature"
+    IDS_SUNRO_HEAD11        "Observed Altitude"
+    IDS_SUNRO_HEAD12        "Parallax"
+    IDS_SUNRO_HEAD13        "Refraction Correction"
+    IDS_SUNRO_HEAD14        "Semi Diameter"
+    IDS_SUNRO_HEAD15        "Corrected Altitude"
+    IDS_SUNRO_HEAD16        "Right Ascension"
+    IDS_SUNRO_HEAD17        "Declination"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_SUNRO_HEAD18        "Azimuth of Sun"
+    IDS_SUNRO_HEAD19        "Horizontal Reading To Sun"
+    IDS_SUNRO_HEAD20        "Horizontal Reading To RO"
+    IDS_SUNRO_HEAD21        "Azimuth of RO"
+    IDS_SUNRO_HEAD22        "Mean Azimuth of RO"
+    IDS_SUNRO_HEAD23        "Convergence of Meridian"
+    IDS_SUNRO_HEAD24        "Grid Azimuth"
+    IDS_SUNAL_HEAD1         "Page Number"
+    IDS_SUNAL_HEAD2         "Station\tLatitude\tLongitude\tNorthing\tEasting\tGrid"
+    IDS_SUNAL_HEAD3         "\t"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_SUNAL_HEAD4         "Date of Observation:\tDay\tMonth\tYear\t"
+    IDS_SUNAL_HEAD5         "\t"
+    IDS_SUNAL_HEAD6         "UT of Observation:\tHour\tMinute\tSecond\t"
+    IDS_SUNAL_HEAD7         "From"
+    IDS_SUNAL_HEAD8         "To"
+    IDS_SUNAL_HEAD9         "Step in seconds"
+    IDS_SUNAL_HEAD10        "UT(hms)\tQuantity E\tDeclination (dms)\tRight Ascension (hms)\tAltitude (dms)\tAzimuth (dms)\tGHA of Sun\tSemi-Diameter"
+    IDS_STARAL_HEAD1        "Page Number"
+    IDS_STARAL_HEAD2        "Star Name"
+    IDS_STARAL_HEAD3        "Station\tLatitude\tlongitude\tNorthing\tEasting\tGrid"
+    IDS_STARAL_HEAD4        "\t"
+    IDS_STARAL_HEAD5        "Altitude Readings To"
+    IDS_STARAL_HEAD6        "Times of Altitudes"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_STARAL_HEAD7        "Date of Observation:\tDay\tMonth\tYear\t"
+    IDS_STARAL_HEAD8        "\t"
+    IDS_STARAL_HEAD9        "UT of Observation:\tHour\tMinute\tSecond\t"
+    IDS_STARAL_HEAD10       "From"
+    IDS_STARAL_HEAD11       "To"
+    IDS_STARAL_HEAD12       "Step in seconds"
+    IDS_STARAL_HEAD13       "UT (hms)\tGHA\tDeclination (dms)\tRight Ascension (hms)\tAltitude (dms)\tAzimuth"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_STARRO_HEAD1        "Page Number"
+    IDS_STARRO_HEAD2        "Star Name:"
+    IDS_STARRO_HEAD3        "Station\tLatitude\tlongitude\tNorthing\tEasting\tGrid\tAzimuthal Direction"
+    IDS_STARRO_HEAD4        "\t"
+    IDS_STARRO_HEAD5        "RO"
+    IDS_STARRO_HEAD6        "Date of Observation:\tDay\tMonth\tYear"
+    IDS_STARRO_HEAD7        "\t"
+    IDS_STARRO_HEAD8        "Observation Serial Number\t 1\t 2\t 3\t 4\t 5\t 6"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_STARRO_HEAD9        "Temperature"
+    IDS_STARRO_HEAD10       "Pressure"
+    IDS_STARRO_HEAD11       "Observed Altitude"
+    IDS_STARRO_HEAD12       "Curvature of Path"
+    IDS_STARRO_HEAD13       "Refraction"
+    IDS_STARRO_HEAD14       "Corrected Altitude"
+    IDS_STARRO_HEAD15       "Computed Alitude"
+    IDS_STARRO_HEAD16       "UT of Observation"
+    IDS_STARRO_HEAD17       "Declination"
+    IDS_STARRO_HEAD18       "Right Ascention"
+    IDS_STARRO_HEAD19       "\t"
+    IDS_STARRO_HEAD20       "Azimuth Of Star"
+    IDS_STARRO_HEAD21       "Reading To Star"
+    IDS_STARRO_HEAD22       "Reading To RO"
+    IDS_STARRO_HEAD23       "Azimuth Of RO"
+    IDS_STARRO_HEAD24       "Mean Azimuth of RO"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_STARRO_HEAD25       "Convergence of Meridian"
+    IDS_STARRO_HEAD26       "Grid Azimuth"
+    IDS_STAR_DATA           "Data"
+    IDS_STARAL_TITLE        "Almanac of Star %s at station %s"
+    IDS_STARPOS_TITLE       "Position Lines Computation by Stellar observations"
+    IDS_SUNAL_TITLE         "Sun Almanac for station %s"
+    IDS_GRID_UTM            "Utm "
+    IDS_GRID_NTM            "Ntm"
+    IDS_RAMSG_CAPTION       "Computed Parameters of Object"
+    IDS_RAMSG               "Probably Cause: Wrongly specified object direction\n"
+    IDS_IDMSG               "Unable to identify current object and it will not be used\n"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_GRID                "Grid"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_STAR_LST            "Local Sidereal Time %s\n"
+    IDS_STAR_LHA            "Local Hour Angle %s\n"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FINDANDREPLACE  "Finds and replaces specified text "
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FIND            "Finds a specified text in the document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_TOOLS_ENTRY          "<User defined tools>\n<User defined tools>"
+END
+
+STRINGTABLE
+BEGIN
+    CG_IDS_TIPOFTHEDAY      "Operations tips"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\astro.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,382 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Template|Win32">
+      <Configuration>Template</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{9B908909-E376-4AB5-9A91-BCEF03285EA3}</ProjectGuid>
+    <RootNamespace>TPMS</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <SccProjectName>SAK</SccProjectName>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccProvider>SAK</SccProvider>
+    <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
+    <RestorePackages>true</RestorePackages>
+    <WindowsTargetPlatformVersion>10.0.18362.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+    <CLRSupport>false</CLRSupport>
+    <UseOfAtl>Dynamic</UseOfAtl>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Template|Win32'">
+    <PlatformToolset>v141</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC70.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC70.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\Release\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</LinkIncremental>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\Release\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</LinkIncremental>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(IncludePath)</IncludePath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(LibraryPath)</LibraryPath>
+    <SourcePath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(SourcePath)</SourcePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TargetEnvironment>Win32</TargetEnvironment>
+      <TypeLibraryName>.\Release/TPMS.tlb</TypeLibraryName>
+    </Midl>
+    <ClCompile>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <AdditionalIncludeDirectories>C:\Program Files\HTML Help Workshop\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_TEDIT_EXPORT;_UNICODE;WIN32;NDEBUG;_WINDOWS;_AFXEXT;TPMS_IMPL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Release/TPMS.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_AFXDLL;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalOptions>/MACHINE:I386 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalDependencies>Htmlhelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ModuleDefinitionFile>.\TPMS.def</ModuleDefinitionFile>
+      <ProgramDatabaseFile>
+      </ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention>
+      </DataExecutionPrevention>
+      <ImportLibrary>.\Release/TPMS.lib</ImportLibrary>
+    </Link>
+    <Manifest>
+      <OutputManifestFile>$(AssemblyName)</OutputManifestFile>
+    </Manifest>
+    <Manifest>
+      <GenerateCatalogFiles>true</GenerateCatalogFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <WarningLevel>3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TargetEnvironment>Win32</TargetEnvironment>
+      <TypeLibraryName>c:\TopoGraphics\Debug/TPMS.tlb</TypeLibraryName>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>C:\Program Files\HTML Help Workshop\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_TEDIT_EXPORT;_UNICODE;WIN32;_DEBUG;_WINDOWS;_AFXEXT;TPMS_IMPL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Create</PrecompiledHeader>
+      <PrecompiledHeaderFile>StdAfx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>.\Debug/TPMS.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <CompileAs>Default</CompileAs>
+      <OmitDefaultLibName>false</OmitDefaultLibName>
+      <CompileAsManaged>false</CompileAsManaged>
+      <UseFullPaths>true</UseFullPaths>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_AFXDLL;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>C:\TopoGraphics\Tpms\Resource.h;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalOptions>/MACHINE:I386 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalDependencies>Htmlhelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ShowProgress>NotSet</ShowProgress>
+      <OutputFile>..\Debug/TPMS.dll</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <AdditionalLibraryDirectories>C:\Program Files\HTML Help Workshop\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <ModuleDefinitionFile>.\TPMS.def</ModuleDefinitionFile>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>.\TPMS.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>
+      </OptimizeReferences>
+      <ProfileGuidedDatabase>
+      </ProfileGuidedDatabase>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention>
+      </DataExecutionPrevention>
+      <TargetMachine>NotSet</TargetMachine>
+      <CLRThreadAttribute>MTAThreadingAttribute</CLRThreadAttribute>
+      <LinkErrorReporting>
+      </LinkErrorReporting>
+      <IgnoreAllDefaultLibraries>false</IgnoreAllDefaultLibraries>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AngConvert.cpp" />
+    <ClCompile Include="AngleFormats.cpp" />
+    <ClCompile Include="AngleReduction.cpp" />
+    <ClCompile Include="AngularOutput.cpp" />
+    <ClCompile Include="Annotate.cpp">
+      <AssemblerOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">AssemblyAndSourceCode</AssemblerOutput>
+    </ClCompile>
+    <ClCompile Include="AutoCadParms.cpp" />
+    <ClCompile Include="BlockPlot.cpp" />
+    <ClCompile Include="Calculator.cpp">
+      <DebugInformationFormat Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <ClCompile Include="CIntersection.cpp" />
+    <ClCompile Include="CreateDXF.cpp" />
+    <ClCompile Include="CTriangleSolution.cpp" />
+    <ClCompile Include="DistanceReduction.cpp" />
+    <ClCompile Include="dl_dxf.cpp" />
+    <ClCompile Include="dl_writer_ascii.cpp" />
+    <ClCompile Include="MyStatic.cpp" />
+    <ClCompile Include="OneInput.cpp" />
+    <ClCompile Include="CSVFile.cpp" />
+    <ClCompile Include="CellState.cpp" />
+    <ClCompile Include="datalog.cpp" />
+    <ClCompile Include="DataObject.cpp" />
+    <ClCompile Include="DatePicker.cpp" />
+    <ClCompile Include="Dms.cpp" />
+    <ClCompile Include="DocAccess.cpp" />
+    <ClCompile Include="Download.cpp" />
+    <ClCompile Include="ExelDialog.cpp" />
+    <ClCompile Include="font.cpp" />
+    <ClCompile Include="Geometry.cpp">
+      <AssemblerOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">AssemblyAndMachineCode</AssemblerOutput>
+    </ClCompile>
+    <ClCompile Include="HeaderFooterSelectors.cpp" />
+    <ClCompile Include="HFString.cpp" />
+    <ClCompile Include="IntDataEntry.cpp" />
+    <ClCompile Include="InputBox.cpp" />
+    <ClCompile Include="ListTabs.cpp" />
+    <ClCompile Include="Ltmgrids.cpp" />
+    <ClCompile Include="MoveTableItems.cpp" />
+    <ClCompile Include="msflexgrid.cpp" />
+    <ClCompile Include="NtmGrid.cpp" />
+    <ClCompile Include="NumberSystem.cpp" />
+    <ClCompile Include="OutputSpecs.cpp" />
+    <ClCompile Include="PaperSize.cpp" />
+    <ClCompile Include="PassWord.cpp" />
+    <ClCompile Include="picture.cpp" />
+    <ClCompile Include="Point3d.cpp" />
+    <ClCompile Include="PrintingColumns.cpp" />
+    <ClCompile Include="PrjNames.cpp">
+      <AssemblerOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">All</AssemblerOutput>
+    </ClCompile>
+    <ClCompile Include="ProgressDlg.cpp" />
+    <ClCompile Include="ProjectDates.cpp" />
+    <ClCompile Include="PropertyDetailer.cpp" />
+    <ClCompile Include="PropValues.cpp" />
+    <ClCompile Include="RecordSelector.cpp" />
+    <ClCompile Include="RegData.cpp" />
+    <ClCompile Include="RegElements.cpp" />
+    <ClCompile Include="rowcursor.cpp" />
+    <ClCompile Include="RowSelector.cpp" />
+    <ClCompile Include="SatStation.cpp" />
+    <ClCompile Include="ShpBorder.cpp" />
+    <ClCompile Include="SpreadSheet.cpp" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="SysData.cpp" />
+    <ClCompile Include="TableWidths.cpp" />
+    <ClCompile Include="TabularProcess.cpp" />
+    <ClCompile Include="TEdit.cpp" />
+    <ClCompile Include="TimePicker.cpp" />
+    <ClCompile Include="Toolbarinfo.cpp" />
+    <ClCompile Include="Toolbars.cpp" />
+    <ClCompile Include="TPMS.cpp" />
+    <ClCompile Include="TransPoint.cpp" />
+    <ClCompile Include="UGNconversions.cpp" />
+    <ClCompile Include="UnitConvert.cpp" />
+    <ClCompile Include="urlfileDlg.cpp" />
+    <ClCompile Include="UserEllipsoid.cpp" />
+    <ClCompile Include="utm convert.cpp" />
+    <ClCompile Include="Utmzoning.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram.cd" />
+    <None Include="TPMS.def" />
+    <None Include="resource.hm" />
+    <None Include="tpms.ico" />
+    <None Include="res\TPMS.rc2" />
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Midl Include="TPMS.odl">
+      <TargetEnvironment Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Win32</TargetEnvironment>
+      <HeaderFileName Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">TPMS_h.h</HeaderFileName>
+      <TargetEnvironment Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Win32</TargetEnvironment>
+      <HeaderFileName Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">TPMS_h.h</HeaderFileName>
+    </Midl>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="TPMS.rc">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">C:\TopoGraphics\Tpms\Resource.h;$(OUTDIR)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(OUTDIR)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AngConvert.h" />
+    <ClInclude Include="AngleFormats.h" />
+    <ClInclude Include="AngleReduction.h" />
+    <ClInclude Include="AngularOutput.h" />
+    <ClInclude Include="Annotate.h" />
+    <ClInclude Include="AutoCadParms.h" />
+    <ClInclude Include="BlockPlot.h" />
+    <ClInclude Include="Calculator.h" />
+    <ClInclude Include="CellState.h" />
+    <ClInclude Include="CHyperlink.h" />
+    <ClInclude Include="CIntersection.h" />
+    <ClInclude Include="CreateDXF.h" />
+    <ClInclude Include="CTriangleSolution.h" />
+    <ClInclude Include="DistanceReduction.h" />
+    <ClInclude Include="dl_attributes.h" />
+    <ClInclude Include="dl_codes.h" />
+    <ClInclude Include="dl_creationadapter.h" />
+    <ClInclude Include="dl_creationinterface.h" />
+    <ClInclude Include="dl_dxf.h" />
+    <ClInclude Include="dl_entities.h" />
+    <ClInclude Include="dl_exception.h" />
+    <ClInclude Include="dl_extrusion.h" />
+    <ClInclude Include="dl_global.h" />
+    <ClInclude Include="dl_writer.h" />
+    <ClInclude Include="dl_writer_ascii.h" />
+    <ClInclude Include="MyStatic.h" />
+    <ClInclude Include="OneInput.h" />
+    <ClInclude Include="CSVFile.h" />
+    <ClInclude Include="datalog.h" />
+    <ClInclude Include="DataObject.h" />
+    <ClInclude Include="DatePicker.h" />
+    <ClInclude Include="Dms.h" />
+    <ClInclude Include="DocAccess.h" />
+    <ClInclude Include="Download.h" />
+    <ClInclude Include="ExelDialog.h" />
+    <ClInclude Include="font.h" />
+    <ClInclude Include="Geometry.h" />
+    <ClInclude Include="HeaderFooterSelectors.h" />
+    <ClInclude Include="HFString.h" />
+    <ClInclude Include="IntDataEntry.h" />
+    <ClInclude Include="InputBox.h" />
+    <ClInclude Include="ListTabs.h" />
+    <ClInclude Include="Ltmgrids.h" />
+    <ClInclude Include="MoveTableItems.h" />
+    <ClInclude Include="msflexgrid.h" />
+    <ClInclude Include="mswd6_32.h" />
+    <ClInclude Include="Ntmgrid.h" />
+    <ClInclude Include="NumberSystem.h" />
+    <ClInclude Include="OutputSpecs.h" />
+    <ClInclude Include="PaperSize.h" />
+    <ClInclude Include="PassWord.h" />
+    <ClInclude Include="picture.h" />
+    <ClInclude Include="Point3d.h" />
+    <ClInclude Include="PrintingColumns.h" />
+    <ClInclude Include="PrjNames.h" />
+    <ClInclude Include="ProgressDlg.h" />
+    <ClInclude Include="ProjectDates.h" />
+    <ClInclude Include="PropertyDetailer.h" />
+    <ClInclude Include="PropValues.h" />
+    <ClInclude Include="RecordSelector.h" />
+    <ClInclude Include="RegData.h" />
+    <ClInclude Include="RegElements.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="resource.h.h" />
+    <ClInclude Include="rowcursor.h" />
+    <ClInclude Include="RowSelector.h" />
+    <ClInclude Include="SatStation.h" />
+    <ClInclude Include="ShpBorder.h" />
+    <ClInclude Include="SpreadSheet.h" />
+    <ClInclude Include="StdAfx.h" />
+    <ClInclude Include="SysData.h" />
+    <ClInclude Include="TableWidths.h" />
+    <ClInclude Include="TabularProcess.h" />
+    <ClInclude Include="TEdit.h" />
+    <ClInclude Include="TimePicker.h" />
+    <ClInclude Include="ToolbarInfo.h" />
+    <ClInclude Include="Toolbars.h" />
+    <ClInclude Include="tpms.h" />
+    <ClInclude Include="..\TpSymbols.h" />
+    <ClInclude Include="TransPoint.h" />
+    <ClInclude Include="UGNconversions.h" />
+    <ClInclude Include="UnitConvert.h" />
+    <ClInclude Include="urlfileDlg.h" />
+    <ClInclude Include="UserEllipsoid.h" />
+    <ClInclude Include="utm convert.h" />
+    <ClInclude Include="Utmzoning.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="TPMS.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

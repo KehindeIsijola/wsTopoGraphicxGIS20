@@ -1,0 +1,105 @@
+﻿#pragma once
+
+#include "Descriptor.h"
+
+//********************************************************************************************************
+// Product Name: TopoGraphicxGIS.dll Alpha
+// Description:  The basic module for TopoGraphicxGIS version 6.0
+//********************************************************************************************************
+// The contents of this file are subject to the Mozilla Public License Version 1.1 (the "License"); 
+// you may not use this file except in compliance with the License. You may obtain a copy of the License at 
+// http://www.mozilla.org/MPL/ 
+//
+// Software distributed under the License is distributed on an "AS IS" basis, WITHOUT WARRANTY OF 
+// ANY KIND, either expressed or implied. See the License for the specificlanguage governing rights and 
+// limitations under the License. 
+//
+// The Original Code is from TopoGraphicxGIS.dll version 6.0
+//
+// The Initial Developer of this Original Code is Ted Dunsford. Created 5/11/2009 11:14:33 AM
+// 
+// Contributor(s): (Open source contributors should list themselves and their modifications here). 
+//
+//********************************************************************************************************
+
+using namespace System;
+using namespace System::ComponentModel;
+using namespace TopoGraphicxGIS::Forms;
+using namespace TopoGraphicxGIS::Geometries;
+using namespace TopoGraphicxGIS::Serialization;
+
+namespace TopoGraphicxGIS
+{
+	namespace Drawing
+	{
+
+
+		/// <summary>
+		/// Position2D is much simpler than a typical geometric construct, using fields instead of properties to make it work faster.
+		/// </summary>
+		[TypeConverter(Position2DConverter::typeid)]
+		public ref class Position2D : Descriptor
+		{
+			/// <summary>
+			/// The position in the X, or horizontal direction
+			/// </summary>
+		public:
+			[Serialize("X")]
+			double X = 0;
+
+			/// <summary>
+			/// The position in the Y or vertical direction
+			/// </summary>
+			[Serialize("Y")]
+			double Y = 0;
+
+			#pragma region Private Variables
+
+			#pragma endregion
+
+			#pragma region Constructors
+
+			/// <summary>
+			/// Creates a new instance of Position2D
+			/// </summary>
+			Position2D();
+
+			/// <summary>
+			/// Creates a new position2D class using the specified coordinates
+			/// </summary>
+			/// <param name="x">The X or horizontal coordinate</param>
+			/// <param name="y">The Y or vertical coordinate</param>
+			Position2D(double x, double y);
+
+			#pragma endregion
+
+			#pragma region Methods
+
+
+
+
+			/// <summary>
+			/// Randomizes the position by selecting a random position from -1000 to 1000 for X and Y
+			/// </summary>
+			/// <param name="generator">The random number generator so that a seed can be chosen.</param>
+		protected:
+			virtual void OnRandomize(Random ^generator) override;
+
+			/// <summary>
+			/// Creates a valid 2D coordinate using this position2D class
+			/// </summary>
+			/// <returns></returns>
+		public:
+			Coordinate ^ToCoordinate();
+
+			#pragma endregion
+
+
+
+
+
+
+
+		};
+	}
+}

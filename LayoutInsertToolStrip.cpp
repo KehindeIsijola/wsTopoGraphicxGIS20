@@ -1,0 +1,8 @@
+#include "stdafx.h"
+#include "LayoutEnums.h"
+#include "MapControl.h"
+#include "LayOutElement.h"
+#include "LayOutScaleBar.h"
+#include "LayOutLegend.h"
+#include "PrintLayOutControl.h"
+#include "LayoutInsertToolStrip.h"

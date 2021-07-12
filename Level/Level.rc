@@ -1,0 +1,475 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+#include "..\comresource.h"
+
+// Generated Help ID header file
+#define APSTUDIO_HIDDEN_SYMBOLS
+#include "resource.hm"
+#undef APSTUDIO_HIDDEN_SYMBOLS
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\Level.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Level DLL"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "Level"
+            VALUE "LegalCopyright", "Copyright (C) 2002"
+            VALUE "OriginalFilename", "Level.DLL"
+            VALUE "ProductName", "Level Dynamic Link Library"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_LEVELTYPE           ICON                    "res\\level.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_LEVELTYPE           BITMAP                  "res\\Toolbar.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_LEVELTYPE MENUEX
+BEGIN
+    POPUP "&File",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                57600,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Open...\tCtrl+O",            57601,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Close",                      57602,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Save\tCtrl+S",               57603,MFT_STRING,MFS_ENABLED
+        MENUITEM "Save &As...",                 57604,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           57607,MFT_STRING,MFS_ENABLED
+        MENUITEM "Print Pre&view",              57609,MFT_STRING,MFS_ENABLED
+        MENUITEM "P&rint Setup...",             57606,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Recent File",                 57616,MFT_STRING,MFS_GRAYED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "E&xit",                       57665,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Edit",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               57643,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                57635,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Copy\tCtrl+C",               57634,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Paste\tCtrl+V",              57637,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Clear &Table",                37480,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&New Table",                  37476,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Ne&xt Table",                 37471,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Previous Table",             37472,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Add Row",                    37473,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Reduce Row",                 37479,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Insert Row",                 37490,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Find...\tCtrl+F",             57636,MFT_STRING,MFS_ENABLED
+        MENUITEM "Find And Replace...\tCtrl+H", 37814,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&View",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Toolbar",                    59392,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Status Bar",                 59393,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Levelling",                     65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Rise And Fall",              37771,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Height of Instrument",       37772,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+    END
+    POPUP "&Process",                       65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Pick",                       40270,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Undo Pic&k",                  40271,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Make Block File",            1186,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&Register",                   40282,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Next &Status",                37773,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "Add To &Report",              8001,MFT_STRING,MFS_ENABLED
+        MENUITEM "Grow &External Table",        ID_PROCESS_GROWEXTERNALTABLE,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Settings",                      65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        POPUP "&Data Input Mode",               65535,MFT_STRING,MFS_ENABLED
+        BEGIN
+            MENUITEM "&Normal",                     40242,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "&Predictive",                 40243,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        END
+        POPUP "&Font",                          65535,MFT_STRING,MFS_ENABLED
+        BEGIN
+            MENUITEM "&Heading...",                 40244,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "&Annotations...",             40245,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+            MENUITEM "&Form Entries...",            40246,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        END
+        MENUITEM "Select &Columns...",          40247,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "&Project Details...",         40248,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Display &Table Columns...",   40250,MFT_STRING | MFT_RIGHTJUSTIFY,MFS_ENABLED
+        MENUITEM "Document Accessibilit&y...",  37817,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Tools",                         65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&Calculator",                 37905,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "<User defined tools>",        ID_TOOLS_ENTRY,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+    END
+    POPUP "&Window",                        65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "&New Window",                 57648,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Cascade",                    57650,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Tile",                       57651,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Arrange Icons",              57649,MFT_STRING,MFS_ENABLED
+    END
+    POPUP "&Help",                          65535,MFT_STRING,MFS_ENABLED
+    BEGIN
+        MENUITEM "TopoGraphicxGIS &Help",              57670,MFT_STRING,MFS_ENABLED
+        MENUITEM "&Level Help",                 37775,MFT_STRING,MFS_ENABLED
+        MENUITEM MFT_SEPARATOR
+        MENUITEM "&About TopoGraphicxGIS..",           57664,MFT_STRING,MFS_ENABLED
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_LEVEL_FORM DIALOGEX 0, 0, 572, 233
+STYLE DS_SETFONT | WS_CHILD
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_HEIGHTGRID,"{6262D3A0-531B-11CF-91F6-C2863C385E30}",WS_TABSTOP,14,15,551,199,0,HIDC_HEIGHTGRID
+END
+
+IDD_DLG_LEVELTYPES DIALOG 0, 0, 186, 90
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Level Types"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,129,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,24,50,14
+    COMBOBOX        IDC_COMBO_LEVELTYPES,28,17,77,58,CBS_SIMPLE | WS_VSCROLL | WS_TABSTOP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_LEVEL_FORM DLGINIT
+BEGIN
+    IDC_HEIGHTGRID, 0x37a, 329, 0
+0x0024, 0x0000, 0x0037, 0x0032, 0x0045, 0x0036, 0x0037, 0x0031, 0x0032, 
+0x0030, 0x002d, 0x0035, 0x0039, 0x0035, 0x0039, 0x002d, 0x0031, 0x0031, 
+0x0063, 0x0066, 0x002d, 0x0039, 0x0031, 0x0046, 0x0036, 0x002d, 0x0043, 
+0x0032, 0x0038, 0x0036, 0x0033, 0x0043, 0x0033, 0x0038, 0x0035, 0x0045, 
+0x0033, 0x0030, 0x0029, 0x0000, 0x0001, 0x0000, 0x0021, 0x0000, 0x004c, 
+0x0000, 0x0000, 0x0001, 0x8001, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0002, 0x8001, 0x0001, 0x0000, 0x2100, 0x3443, 0x0812, 0x0000, 0x7900, 
+0x0055, 0x6200, 0x0021, 0x4200, 0x6f6f, 0x0050, 0x0600, 0x8000, 0x0000, 
+0x0200, 0x0000, 0x0600, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0500, 0x0000, 0x0880, 0x0000, 0x0f80, 0x0000, 0x1280, 0x0000, 
+0x0d80, 0x0000, 0x0e80, 0x0000, 0x8080, 0x8080, 0xc000, 0xc0c0, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0100, 0x0000, 0x0100, 0x0000, 0x0000, 0x0000, 
+0x0100, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0100, 0x0100, 0x0000, 
+0x0100, 0x0200, 0x0300, 0x0000, 0x0000, 0x0300, 0x0000, 0x0100, 0x0100, 
+0x0100, 0x0100, 0x0400, 0x0000, 0x0000, 0x0000, 0x0300, 0xe352, 0x910b, 
+0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 0x0000, 0x9000, 0x4401, 
+0x0142, 0x0d00, 0x534d, 0x5320, 0x6e61, 0x2073, 0x6553, 0x6972, 0x0466, 
+0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x6c51, 0x0074, 
+0x0000, 0x0000, "\000" 
+    0
+END
+
+IDD_DLG_LEVELTYPES DLGINIT
+BEGIN
+    IDC_COMBO_LEVELTYPES, 0x403, 1, 0
+"\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_LEVEL_FORM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 565
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 226
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDR_LEVELTYPE           "\nHeight\nHeighting\nHeighting Files (*.hdf)\n.hdf\nHeighting.Document\nHeighting Document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_LEVELLING_RISEANDFALL "Levelling Comptation by Rise and Fall Method"
+    ID_LEVELLING_HEIGHTOFINSTRUMENT 
+                            "Levelling Computation by Height of Instrument Method"
+    ID_PROCESS_STATUS       "Advance to the next level status information"
+    ID_HELP_FEESHELP        "Displays level segement of the Electronic Documentation"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FINDANDREPLACE  "Finds and replaces specified text "
+    ID_PROCESS_STATUS0      "Advance0"
+    ID_PROCESS_STATUS1      "Advance1"
+    ID_PROCESS_STATUS2      "Advance2"
+    ID_PROCESS_STATUS3      "Advance3"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_STATUS4      "Advance4"
+    ID_PROCESS_STATUS5      "Advance5"
+    ID_PROCESS_STATUS6      "Advance6"
+    ID_PROCESS_STATUS7      "Advance7"
+    ID_PROCESS_STATUS8      "Advance8"
+    ID_PROCESS_STATUS9      "Advance9"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_CLEARS          "Deletes the content of current table\nClear Table"
+    ID_EDIT_INSERTROW       "Add a row to table above current row\nAdd Row"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_COMPUTEDISTANCE 
+                            "Calculate distance between two points\nComputes Distance"
+    ID_PROCESS_BOUNDARYLENGTH 
+                            "Calculate distance of lines connecting consecutive points\nPerimeter"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_NEXT            "Displaces the next table\nNext Table"
+    ID_EDIT_PREVIOUS        "Displays the contents of the previous table\nPrevious Table"
+    ID_EDIT_ADDROW          "Adds an empty row to the table\nAdd Row"
+    ID_EDIT_NEW             "Add new table\nAdd New Table"
+    ID_EDIT_REDROW          "Deletes last row of current table\nReduce Row"
+END
+
+STRINGTABLE
+BEGIN
+    ID_SETTINGS_REFERENCEELLIPSOID 
+                            "Sets or change reference ellipsoid parameters"
+    ID_SETTINGS_DATAINPUTMODE_NORMAL "Changes to normal entry mode"
+    ID_SETTINGS_DATAINPUTMODE_PREDICTIVE 
+                            "Changes to predictive mode data entry"
+    ID_SETTINGS_FONT_HEADING "Sets or changes font for form heading"
+    ID_SETTINGS_FONT_ANNOTATIONS "Sets or changes font for form annotations"
+    ID_SETTINGS_FONT_FORMENTRIES "Sets or changes font for traverse forms"
+    ID_SETTINGS_SELECTCOLUMNS "Selects the columns for printing"
+    ID_SETTINGS_PROJECT_DETAILS "Sets or changes project details"
+    ID_SETTINGS_DISPLAYTABLECOLUMN 
+                            "Sets or changes the widths of the traverse table columns"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_PICK         "Set or cancel point selection mode"
+    ID_PROCESS_UNDOPICK     "Undo the last point selection"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MAKEBLOCKFILE        "Writes block file for plotting"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PROCESS_AREA_INVERSE "Check or uncheck the area and reverse computation mode"
+    ID_PROCESS_REGISTER     "Send selected data for register update"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_RANDF_HEADER        "Back Sight\tInter Sight\tFore Sight\tRise\tFall\tReduced Level\tPoint Id\tRemark"
+    IDS_RANDF_TITLE         "Rise And Fall Method>"
+    IDS_COLLIM_HEADER       "Back Sight\tInter Sight\tFore Sight\tCollimation Height\tReduced Level\tPoint Id\tRemark\r\n"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_COLLIM_TITLE        "Collimation Method>"
+    IDS_SUM_BS              "Sum bs : %.3f"
+    IDS_SUM_FS              "Sum fs : %.3f"
+    IDS_SUM_IS              "Sum is : %.3f"
+    IDS_INIT_RL             "Init RL : %.3f"
+    IDS_CUR_RL              "Cur RL : %.3f"
+    IDS_SUM_RL              "Sum Comp RLs : %.3f"
+    IDS_SUM_RISES           "Sum Rises : %.3f"
+    IDS_SUM_FALLS           "Sum Falls : %.3f"
+    IDS_SUM_FSMBS           "Sum fs - Sum bs : %.3f"
+    IDS_IRLmCRL             "Init RL - Cur RL : %.3f"
+    IDS_COLSUMS_ERR         "Col Error : %.3f"
+    IDS_SUMS_COLS           "Sum Col Heights : %.3f"
+    IDS_SUM_RMF             "Sum Rises + Sum Falls : %.3f"
+    IDS_LEVELING0           "Rise And Fall"
+    IDS_LEVELING1           "Collimation"
+END
+
+STRINGTABLE
+BEGIN
+    ID_TOOLS_CALCULATOR     "Display calculator dialog box"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_LEVELING_NEW        "New Level"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FIND            "Finds a specified text in the document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_TOOLS_               "<User defined tools>\n<User defined tools>"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\Level.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

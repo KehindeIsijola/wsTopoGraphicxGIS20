@@ -1,0 +1,95 @@
+BODY
+{
+	vertical-align: baseline;
+	line-height: normal;
+	letter-spacing: normal;
+	text-align: left;
+}
+A:active
+{
+	color: aqua;
+}
+A:hover
+{
+	color: blue;
+}
+A:link
+{
+	color: fuchsia;
+}
+A:visited
+{
+	color: lime;
+}
+ADDRESS
+{
+	color: black;
+	font-style: italic;
+}
+H1
+{
+	color: black;
+}
+h2
+{
+	color: black;
+}
+h3
+{
+	color: black;
+}
+h4
+{
+	color: black;
+}
+H5
+{
+	color: black;
+}
+H6
+{
+	color: black;
+}
+.menu
+{
+	color: black;
+}
+TEXTAREA
+{
+	vertical-align: baseline;
+	color: green;
+	line-height: normal;
+	letter-spacing: normal;
+	background-color: white;
+	text-align: left;
+}
+
+
+TD
+{
+}
+.line
+{
+	width: 100%;
+	height: 9;
+	color: midnightblue;
+}
+.input
+{
+	clear: none;
+	border-right: teal thick ridge;
+	border-top: teal thick ridge;
+	display: block;
+	float: left;
+	page-break-before: auto;
+	page-break-after: auto;
+	vertical-align: baseline;
+	overflow: scroll;
+	border-left: teal thick ridge;
+	color: red;
+	border-bottom: teal thick ridge;
+	background-color: aqua;
+	text-align: center;
+}
+
+

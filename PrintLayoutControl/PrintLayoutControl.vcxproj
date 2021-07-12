@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>15.0</VCProjectVersion>
+    <ProjectGuid>{DFB1E01B-B0B1-4644-8773-8CEA7A1D1E2F}</ProjectGuid>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <Keyword>ManagedCProj</Keyword>
+    <RootNamespace>PrintLayoutControl</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.17134.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Analysis\Topology\Algorithm\CGAlgorithms.h" />
+    <ClInclude Include="Analysis\Topology\Algorithm\HCoordinate.h" />
+    <ClInclude Include="Analysis\Topology\Algorithm\IntersectionTypes.h" />
+    <ClInclude Include="Analysis\Topology\Algorithm\LineIntersector.h" />
+    <ClInclude Include="Analysis\Topology\Algorithm\NotRepresentableException.h" />
+    <ClInclude Include="Analysis\Topology\Algorithm\PointLocator.h" />
+    <ClInclude Include="Analysis\Topology\Algorithm\RobustDeterminant.h" />
+    <ClInclude Include="Analysis\Topology\Algorithm\RobustLineIntersector.h" />
+    <ClInclude Include="Analysis\Topology\Algorithm\SimplePointInAreaLocator.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\DirectedEdge.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\DirectedEdgeStar.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\Edge.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\EdgeEnd.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\EdgeEndStar.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\EdgeList.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\GeometryGraph.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\GraphComponent.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\Label.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\Node.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\NodeFactory.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\NodeMap.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\PlanarGraph.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\Position.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\QuadrantOp.h" />
+    <ClInclude Include="Analysis\Topology\GeometryGraph\TopologyLocation.h" />
+    <ClInclude Include="Analysis\Topology\Index\IIndexVisitor.h" />
+    <ClInclude Include="Analysis\Topology\Index\IItemVisitor.h" />
+    <ClInclude Include="Analysis\Topology\Index\ISpatialIndex.h" />
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\DoubleBits.h" />
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\IntervalSize.h" />
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\Key.h" />
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\Node.h" />
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\NodeBase.h" />
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\Quadtree.h" />
+    <ClInclude Include="Analysis\Topology\Index\QuadTree\Root.h" />
+    <ClInclude Include="Analysis\Topology\Operation\Distance\DistanceOp.h" />
+    <ClInclude Include="Analysis\Topology\Operation\Distance\GeometryLocation.h" />
+    <ClInclude Include="Analysis\Topology\Utilities\Assert.h" />
+    <ClInclude Include="Analysis\Topology\Utilities\HexConverter.h" />
+    <ClInclude Include="Components\CategoryControls\TabColorControl.h" />
+    <ClInclude Include="Components\ColorControls\ColorButton.h" />
+    <ClInclude Include="Components\GradientControls\GradientSlider.h" />
+    <ClInclude Include="Components\GradientControls\HueHandle.h" />
+    <ClInclude Include="Components\GradientControls\HueSlider.h" />
+    <ClInclude Include="Components\GradientControls\RoundedHandle.h" />
+    <ClInclude Include="Components\GradientControls\TwoColorHandle.h" />
+    <ClInclude Include="Components\GradientControls\TwoColorSlider.h" />
+    <ClInclude Include="Components\Legend\DrawLegendItemArgs.h" />
+    <ClInclude Include="Components\Legend\Group.h" />
+    <ClInclude Include="Components\Legend\IGroup.h" />
+    <ClInclude Include="Components\Legend\ILegend.h" />
+    <ClInclude Include="Components\Legend\ILegendHandler.h" />
+    <ClInclude Include="Components\Legend\Legend.h" />
+    <ClInclude Include="Data\IDataSet.h" />
+    <ClInclude Include="Drawing\Category.h" />
+    <ClInclude Include="Drawing\CopyBase.h" />
+    <ClInclude Include="Drawing\Descriptor.h" />
+    <ClInclude Include="Drawing\DrawArgs.h" />
+    <ClInclude Include="Drawing\Enums.h" />
+    <ClInclude Include="Drawing\Group.h" />
+    <ClInclude Include="Drawing\IFrame.h" />
+    <ClInclude Include="Drawing\ILabel.h" />
+    <ClInclude Include="Drawing\ILabelContainer.h" />
+    <ClInclude Include="Drawing\ILayer.h" />
+    <ClInclude Include="Drawing\ILayerCollection.h" />
+    <ClInclude Include="Drawing\ILegendItem.h" />
+    <ClInclude Include="Drawing\IMatchable.h" />
+    <ClInclude Include="Drawing\IProj.h" />
+    <ClInclude Include="Drawing\IRenderable.h" />
+    <ClInclude Include="Drawing\ISelectable.h" />
+    <ClInclude Include="Drawing\Layer.h" />
+    <ClInclude Include="Drawing\LayerCollection.h" />
+    <ClInclude Include="Drawing\LayerFrame.h" />
+    <ClInclude Include="Drawing\LegendItem.h" />
+    <ClInclude Include="Drawing\Position2D.h" />
+    <ClInclude Include="Drawing\ScaleModes.h" />
+    <ClInclude Include="Drawing\Vectors\IFeatureLayer.h" />
+    <ClInclude Include="Forms\Editors\LayoutMapEditor.h" />
+    <ClInclude Include="Forms\PageSetupForm.h" />
+    <ClInclude Include="Geometries\Coordinate.h" />
+    <ClInclude Include="Geometries\CoordinateF.h" />
+    <ClInclude Include="Geometries\Enums.h" />
+    <ClInclude Include="Geometries\Envelope.h" />
+    <ClInclude Include="Geometries\ExtensionMethods\InsufficientDimensionsException.h" />
+    <ClInclude Include="Geometries\Geometry.h" />
+    <ClInclude Include="Geometries\GeometryCollection.h" />
+    <ClInclude Include="Geometries\GeometryCollectionEnumerator.h" />
+    <ClInclude Include="Geometries\GeometryFactory.h" />
+    <ClInclude Include="Geometries\LinearRing.h" />
+    <ClInclude Include="Geometries\LineSegment.h" />
+    <ClInclude Include="Geometries\LineString.h" />
+    <ClInclude Include="Geometries\Location.h" />
+    <ClInclude Include="Geometries\Point.h" />
+    <ClInclude Include="Layouts\Components\LayoutDocToolStrip.h" />
+    <ClInclude Include="Layouts\Components\LayoutInsertToolStrip.h" />
+    <ClInclude Include="Layouts\Components\LayoutListBox.h" />
+    <ClInclude Include="Layouts\Components\LayoutMapToolStrip.h" />
+    <ClInclude Include="Layouts\Components\LayoutMenuStrip.h" />
+    <ClInclude Include="Layouts\Components\LayoutPropertyGrid.h" />
+    <ClInclude Include="Layouts\Components\LayoutZoomToolStrip.h" />
+    <ClInclude Include="Layouts\Components\MapWrapper.h" />
+    <ClInclude Include="Layouts\Elements\LayoutBitmap.h" />
+    <ClInclude Include="Layouts\Elements\LayoutElement.h" />
+    <ClInclude Include="Layouts\Elements\LayoutLegend.h" />
+    <ClInclude Include="Layouts\Elements\LayoutMap.h" />
+    <ClInclude Include="Layouts\Elements\LayoutNorthArrow.h" />
+    <ClInclude Include="Layouts\Elements\LayoutRectangle.h" />
+    <ClInclude Include="Layouts\Elements\LayoutScaleBar.h" />
+    <ClInclude Include="Layouts\Elements\LayoutText.h" />
+    <ClInclude Include="Layouts\floating_point_to_integer.h" />
+    <ClInclude Include="Layouts\LayoutEnums.h" />
+    <ClInclude Include="Layouts\stringhelper.h" />
+    <ClInclude Include="Layouts\tangible_event.h" />
+    <ClInclude Include="Layouts\tangible_filesystem.h" />
+    <ClInclude Include="Main\ChangeEventList.h" />
+    <ClInclude Include="Main\EventArguments\LayerEventArgs.h" />
+    <ClInclude Include="Main\Global.h" />
+    <ClInclude Include="Main\IChangeEventList.h" />
+    <ClInclude Include="Main\IParentItem.h" />
+    <ClInclude Include="Main\IProgHandler.h" />
+    <ClInclude Include="Map\ChunkEventArgs.h" />
+    <ClInclude Include="Map\Components\IMap.h" />
+    <ClInclude Include="Map\Components\Map.h" />
+    <ClInclude Include="Map\Components\PluginManager.h" />
+    <ClInclude Include="Map\Drawing\IMapFrame.h" />
+    <ClInclude Include="Map\Drawing\IMapGroup.h" />
+    <ClInclude Include="Map\Drawing\IMapLayer.h" />
+    <ClInclude Include="Map\Drawing\IMapLayerCollection.h" />
+    <ClInclude Include="Map\Drawing\Labels\MapLabelLayer.h" />
+    <ClInclude Include="Map\Drawing\MapArgs.h" />
+    <ClInclude Include="Map\Drawing\MapDrawArgs.h" />
+    <ClInclude Include="Map\Drawing\MapFrame.h" />
+    <ClInclude Include="Map\Drawing\MapGroup.h" />
+    <ClInclude Include="Map\Drawing\MapLayerCollection.h" />
+    <ClInclude Include="Map\Drawing\Vectors\ClipArgs.h" />
+    <ClInclude Include="Map\Drawing\Vectors\IMapFeatureLayer.h" />
+    <ClInclude Include="Map\Drawing\Vectors\MapPointLayer.h" />
+    <ClInclude Include="Map\MapTools\GeoMouseArgs.h" />
+    <ClInclude Include="Map\MapTools\IMapFunction.h" />
+    <ClInclude Include="Map\MapTools\LabelSelectFunction.h" />
+    <ClInclude Include="Map\MapTools\MapFunction.h" />
+    <ClInclude Include="Map\MapTools\PanFunction.h" />
+    <ClInclude Include="Map\MapTools\SelectFunction.h" />
+    <ClInclude Include="Map\MapTools\ZoomFunction.h" />
+    <ClInclude Include="PrintLayoutControl.h" />
+    <ClInclude Include="Projections\AngularUnit.h" />
+    <ClInclude Include="Projections\Datum.h" />
+    <ClInclude Include="Projections\DatumTypes.h" />
+    <ClInclude Include="Projections\GeographicInfo.h" />
+    <ClInclude Include="Projections\IEsriString.h" />
+    <ClInclude Include="Projections\Meridian.h" />
+    <ClInclude Include="Projections\Proj4Datums.h" />
+    <ClInclude Include="Projections\ProjectionInfo.h" />
+    <ClInclude Include="Projections\Spheroid.h" />
+    <ClInclude Include="Projections\Transforms\ITransform.h" />
+    <ClInclude Include="Projections\Transforms\TransformManager.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="Serialization\SerializationFormatter.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="TopoImages.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Analysis\Topology\Algorithm\CGAlgorithms.cpp" />
+    <ClCompile Include="Analysis\Topology\Algorithm\HCoordinate.cpp" />
+    <ClCompile Include="Analysis\Topology\Algorithm\IntersectionTypes.cpp" />
+    <ClCompile Include="Analysis\Topology\Algorithm\LineIntersector.cpp" />
+    <ClCompile Include="Analysis\Topology\Algorithm\NotRepresentableException.cpp" />
+    <ClCompile Include="Analysis\Topology\Algorithm\PointLocator.cpp" />
+    <ClCompile Include="Analysis\Topology\Algorithm\RobustDeterminant.cpp" />
+    <ClCompile Include="Analysis\Topology\Algorithm\RobustLineIntersector.cpp" />
+    <ClCompile Include="Analysis\Topology\Algorithm\SimplePointInAreaLocator.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\DirectedEdge.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\DirectedEdgeStar.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\Edge.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\EdgeEnd.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\EdgeEndStar.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\EdgeList.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\GeometryGraph.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\GraphComponent.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\Label.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\Node.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\NodeFactory.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\NodeMap.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\PlanarGraph.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\Position.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\QuadrantOp.cpp" />
+    <ClCompile Include="Analysis\Topology\GeometryGraph\TopologyLocation.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\IIndexVisitor.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\IItemVisitor.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\ISpatialIndex.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\DoubleBits.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\IntervalSize.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\Key.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\Node.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\NodeBase.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\Quadtree.cpp" />
+    <ClCompile Include="Analysis\Topology\Index\QuadTree\Root.cpp" />
+    <ClCompile Include="Analysis\Topology\Operation\Distance\DistanceOp.cpp" />
+    <ClCompile Include="Analysis\Topology\Operation\Distance\GeometryLocation.cpp" />
+    <ClCompile Include="Analysis\Topology\Utilities\Assert.cpp" />
+    <ClCompile Include="Analysis\Topology\Utilities\HexConverter.cpp" />
+    <ClCompile Include="AssemblyInfo.cpp" />
+    <ClCompile Include="Components\CategoryControls\TabColorControl.cpp" />
+    <ClCompile Include="Components\ColorControls\ColorButton.cpp" />
+    <ClCompile Include="Components\GradientControls\GradientSlider.cpp" />
+    <ClCompile Include="Components\GradientControls\HueHandle.cpp" />
+    <ClCompile Include="Components\GradientControls\HueSlider.cpp" />
+    <ClCompile Include="Components\GradientControls\RoundedHandle.cpp" />
+    <ClCompile Include="Components\GradientControls\TwoColorHandle.cpp" />
+    <ClCompile Include="Components\GradientControls\TwoColorSlider.cpp" />
+    <ClCompile Include="Components\Legend\DrawLegendItemArgs.cpp" />
+    <ClCompile Include="Components\Legend\Group.cpp" />
+    <ClCompile Include="Components\Legend\IGroup.cpp" />
+    <ClCompile Include="Components\Legend\ILegend.cpp" />
+    <ClCompile Include="Components\Legend\ILegendHandler.cpp" />
+    <ClCompile Include="Components\Legend\Legend.cpp" />
+    <ClCompile Include="Data\IDataSet.cpp" />
+    <ClCompile Include="Drawing\Category.cpp" />
+    <ClCompile Include="Drawing\CopyBase.cpp" />
+    <ClCompile Include="Drawing\Descriptor.cpp" />
+    <ClCompile Include="Drawing\DrawArgs.cpp" />
+    <ClCompile Include="Drawing\Enums.cpp" />
+    <ClCompile Include="Drawing\Group.cpp" />
+    <ClCompile Include="Drawing\IFrame.cpp" />
+    <ClCompile Include="Drawing\ILabel.cpp" />
+    <ClCompile Include="Drawing\ILabelContainer.cpp" />
+    <ClCompile Include="Drawing\ILayer.cpp" />
+    <ClCompile Include="Drawing\ILayerCollection.cpp" />
+    <ClCompile Include="Drawing\ILegendItem.cpp" />
+    <ClCompile Include="Drawing\IMatchable.cpp" />
+    <ClCompile Include="Drawing\IProj.cpp" />
+    <ClCompile Include="Drawing\IRenderable.cpp" />
+    <ClCompile Include="Drawing\ISelectable.cpp" />
+    <ClCompile Include="Drawing\Layer.cpp" />
+    <ClCompile Include="Drawing\LayerCollection.cpp" />
+    <ClCompile Include="Drawing\LayerFrame.cpp" />
+    <ClCompile Include="Drawing\LegendItem.cpp" />
+    <ClCompile Include="Drawing\Position2D.cpp" />
+    <ClCompile Include="Drawing\ScaleModes.cpp" />
+    <ClCompile Include="Drawing\Vectors\IFeatureLayer.cpp" />
+    <ClCompile Include="Forms\Editors\LayoutMapEditor.cpp" />
+    <ClCompile Include="Forms\PageSetupForm.cpp" />
+    <ClCompile Include="Geometries\Coordinate.cpp" />
+    <ClCompile Include="Geometries\CoordinateF.cpp" />
+    <ClCompile Include="Geometries\Enums.cpp" />
+    <ClCompile Include="Geometries\Envelope.cpp" />
+    <ClCompile Include="Geometries\ExtensionMethods\InsufficientDimensionsException.cpp" />
+    <ClCompile Include="Geometries\Geometry.cpp" />
+    <ClCompile Include="Geometries\GeometryCollection.cpp" />
+    <ClCompile Include="Geometries\GeometryCollectionEnumerator.cpp" />
+    <ClCompile Include="Geometries\GeometryFactory.cpp" />
+    <ClCompile Include="Geometries\LinearRing.cpp" />
+    <ClCompile Include="Geometries\LineSegment.cpp" />
+    <ClCompile Include="Geometries\LineString.cpp" />
+    <ClCompile Include="Geometries\Location.cpp" />
+    <ClCompile Include="Geometries\Point.cpp" />
+    <ClCompile Include="Layouts\Components\LayoutDocToolStrip.cpp" />
+    <ClCompile Include="Layouts\Components\LayoutInsertToolStrip.cpp" />
+    <ClCompile Include="Layouts\Components\LayoutListBox.cpp" />
+    <ClCompile Include="Layouts\Components\LayoutMapToolStrip.cpp" />
+    <ClCompile Include="Layouts\Components\LayoutMenuStrip.cpp" />
+    <ClCompile Include="Layouts\Components\LayoutPropertyGrid.cpp" />
+    <ClCompile Include="Layouts\Components\LayoutZoomToolStrip.cpp" />
+    <ClCompile Include="Layouts\Components\MapWrapper.cpp" />
+    <ClCompile Include="Layouts\Elements\LayoutBitmap.cpp" />
+    <ClCompile Include="Layouts\Elements\LayoutElement.cpp" />
+    <ClCompile Include="Layouts\Elements\LayoutLegend.cpp" />
+    <ClCompile Include="Layouts\Elements\LayoutMap.cpp" />
+    <ClCompile Include="Layouts\Elements\LayoutNorthArrow.cpp" />
+    <ClCompile Include="Layouts\Elements\LayoutRectangle.cpp" />
+    <ClCompile Include="Layouts\Elements\LayoutScaleBar.cpp" />
+    <ClCompile Include="Layouts\Elements\LayoutText.cpp" />
+    <ClCompile Include="Layouts\LayoutEnums.cpp" />
+    <ClCompile Include="Main\ChangeEventList.cpp" />
+    <ClCompile Include="Main\EventArguments\LayerEventArgs.cpp" />
+    <ClCompile Include="Main\Global.cpp" />
+    <ClCompile Include="Main\IChangeEventList.cpp" />
+    <ClCompile Include="Main\IParentItem.cpp" />
+    <ClCompile Include="Main\IProgHandler.cpp" />
+    <ClCompile Include="Map\ChunkEventArgs.cpp" />
+    <ClCompile Include="Map\Components\IMap.cpp" />
+    <ClCompile Include="Map\Components\Map.cpp" />
+    <ClCompile Include="Map\Components\PluginManager.cpp" />
+    <ClCompile Include="Map\Drawing\IMapFrame.cpp" />
+    <ClCompile Include="Map\Drawing\IMapGroup.cpp" />
+    <ClCompile Include="Map\Drawing\IMapLayer.cpp" />
+    <ClCompile Include="Map\Drawing\IMapLayerCollection.cpp" />
+    <ClCompile Include="Map\Drawing\Labels\MapLabelLayer.cpp" />
+    <ClCompile Include="Map\Drawing\MapArgs.cpp" />
+    <ClCompile Include="Map\Drawing\MapDrawArgs.cpp" />
+    <ClCompile Include="Map\Drawing\MapFrame.cpp" />
+    <ClCompile Include="Map\Drawing\MapGroup.cpp" />
+    <ClCompile Include="Map\Drawing\MapLayerCollection.cpp" />
+    <ClCompile Include="Map\Drawing\Vectors\ClipArgs.cpp" />
+    <ClCompile Include="Map\Drawing\Vectors\IMapFeatureLayer.cpp" />
+    <ClCompile Include="Map\Drawing\Vectors\MapPointLayer.cpp" />
+    <ClCompile Include="Map\MapTools\GeoMouseArgs.cpp" />
+    <ClCompile Include="Map\MapTools\IMapFunction.cpp" />
+    <ClCompile Include="Map\MapTools\LabelSelectFunction.cpp" />
+    <ClCompile Include="Map\MapTools\MapFunction.cpp" />
+    <ClCompile Include="Map\MapTools\PanFunction.cpp" />
+    <ClCompile Include="Map\MapTools\SelectFunction.cpp" />
+    <ClCompile Include="Map\MapTools\ZoomFunction.cpp" />
+    <ClCompile Include="PrintLayoutControl.cpp" />
+    <ClCompile Include="Projections\AngularUnit.cpp" />
+    <ClCompile Include="Projections\Datum.cpp" />
+    <ClCompile Include="Projections\DatumTypes.cpp" />
+    <ClCompile Include="Projections\GeographicInfo.cpp" />
+    <ClCompile Include="Projections\IEsriString.cpp" />
+    <ClCompile Include="Projections\Meridian.cpp" />
+    <ClCompile Include="Projections\Proj4Datums.cpp" />
+    <ClCompile Include="Projections\ProjectionInfo.cpp" />
+    <ClCompile Include="Projections\Spheroid.cpp" />
+    <ClCompile Include="Projections\Transforms\ITransform.cpp" />
+    <ClCompile Include="Projections\Transforms\TransformManager.cpp" />
+    <ClCompile Include="Serialization\SerializationFormatter.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="TopoImages.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="app.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="app.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Layouts\Components\LayoutControl.resx" />
+    <EmbeddedResource Include="PrintLayoutControl.resx" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,69 @@
+// TopoExpertHandlers.idl : IDL source for TopoExpertHandlers
+//
+
+// This file will be processed by the MIDL tool to
+// produce the type library (TopoExpertHandlers.tlb) and marshalling code.
+
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	object,
+	uuid(1CE0DA9F-C6D8-43AA-AE82-6BFC7B61D720),
+	pointer_default(unique)
+]
+interface IPreview : IUnknown
+{
+};
+
+[
+	object,
+	uuid(B620DB32-2337-47BA-B722-89518374F983),
+	pointer_default(unique)
+]
+interface IThumbnail : IUnknown
+{
+};
+
+[
+	object,
+	uuid(E566C265-9401-4E65-AAB1-4D60B444DDCE),
+	pointer_default(unique)
+]
+interface ISearch : IUnknown
+{
+};
+
+[
+	uuid(970A26B0-9069-4F73-8A37-083DBA87776D),
+	version(1.0),
+]
+library TopoExpertHandlersLib
+{
+	importlib("stdole2.tlb");
+	[
+		uuid(4645F20A-B272-4B78-8B69-68C9E628EC07)
+	]
+	coclass Preview
+	{
+		[default] interface IPreviewHandler;
+	};
+	[
+		uuid(2E23E6F3-EEC6-4031-9595-8EC67492963B)
+	]
+	coclass Thumbnail
+	{
+		[default] interface IThumbnailProvider;
+	};
+	[
+		uuid(6E305031-6D42-4607-86BC-2390BB6EC2CC)
+	]
+	coclass Search
+	{
+		[default] interface IFilter;
+	};
+};
+
+import "shobjidl.idl";
+import "thumbcache.idl";
+import "filter.idl";

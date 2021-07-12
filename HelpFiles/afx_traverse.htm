@@ -1,0 +1,87 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<Title>Traverse Computations</Title>
+<meta name="GENERATOR" content="Microsoft® HTML Help Workshop 4.1">
+</HEAD>
+<BODY>
+<H2>Traverse Computations</H2>
+Computations are done by filling  in the traverse form. The form approach is adopted to make the computations familiar. The form has been built to be similar to the pattern being used for traverse comutations in Nigeria
+<BR>By filling the form logically with the required data and field record, the traverse  will be computed, the Rays computation if any, can be incorporated as required. 
+<B>Step By Step Procedure To Fill The Traverse Form</B>
+<IMG SRC="\images\traverse.bmp"> 
+<H3>Entering Control Points</H3>
+The control values can be listed in a separate form by opening a Control Listing form. Enter the available controls by entering the PoinId together with the Northing and Easting coordinates sequentially.
+<H3>Traverse Form</H3>
+<P>1.	Fill in the name of the starting points by entering the identification marks of the back (A) station  in the  first row, the name of the check station (B) in the second row and the name of the fore (C) station in the third row. The computation assumes the fore station as the starting point of the traverse. This can be changed as explained below. Three points above are required for check computation, which makes the first row entry to be optional if the check computation is not required.<BR> <BR>2. In the easting and Northing columns, fill in the coordinates of these initial points. The parameters of the lines ie. computed distances and bearings are computed from the entries.</P><BR
+<P>3. If there is a check point, identification name and 
+the coordinates of the first point in the check must be the on the first row of  the traverse sheet.
+<P><B>STATION TAGS</B><BR>The first instrument station and the back station can also be noted on the form by adding any of the four characters (I, i, $, *) to the end of the traverse identification mark. Name or Id like YTT4/17 will become YTT4/17I, or YTT4/17I, or YTT4/17$ or YTT4/17*. Similarly, the first back station can be visually identified by adding any of the four characters (B, b, @, #) to the end of Station Name or ID, which will make a name like  YTT4/18 will become YTT4/18I, or YTT4/18I, or YTT4/18$ or YTT4/18*.  With these arrangements, the three stations can actually be arranged in any order.
+</P><BR>
+<P><H3>When Control Points Are Not Accessible</H3>For inaccessible control points, when two of such points are available, the user can have temporary control point set up nearby as a  <A HREF = "afx_satstation.htm"> 
+sattelite control.</A> 
+<P></P>
+<H3>Changing Starting Line</H3>
+<P>4.	 The module assumes point C as the first theodolite station and BC as the Initial Line, of traverse. This default can be changed by the user, using the menu <I><B>Process | Change Starting Line </B></I>. This brings the appropriate dialog box. Fill in the required Fore and Start Stations Id and click OK to return from the dialog box.
+<H3>Other Traverse Points</H3>
+<P>5.	Take the cursor to the last row and add new traverse rows by right clicking any column, if a column on the last row is not yet selected,  in the traverse sheet and selecting <B>Add Row</B> Command; Or use <B>Edit Menu | Add Row</B></P>
+<P>6.	 Click on Serial Number column and enter the serial number, if it is not already  in the.<B>Serial Number</B>column in the row of the bearing.</P>
+<P>7.	 Enter the identification name of the next point in the <B>To</B> Station in the row of the bearing.</P>
+<P>8.	Enter the angle in the angle column of the added rows (below the back bearing) and the forward bearing is thereby computed.</P>
+<P>9.	Enter the distance in the measured distance or corrected distance column, on the row of the forward bearing.</P>
+<P>When the serial number, name, angle, and distance of the point as in 6, 7, 8 and 9 above are entered (as a condition), the coordinates of the new point are computed.</P>
+<P>9.	Start again on item 5 above until the data are completely entered.</P>
+<P><B>Angles and bearing entry</B><BR>Angular entries can be in the formats of dms, decimal degrees, grad, and radian as follows:<BR><BR>90d 01' 18" (variants 90d 01 18, 90d 01' 18, 90d 01 18") for degree minute second.<BR>90.0001d for degrees<BR>100.00001g for grad<BR>3.000r for radian<BR> It is important for the first unit to be present.
+</P>
+<P><B>Computing Ray at any point</B></P> 
+<P>At any point in the computation, ray or sideshot can be computed by adding "RAY" to station name. Any items entered for steps 5 to 8 above will be used to compute the ray point coordinates. You can add this ray tag to this point by menu. Let the cursor be on the name to be tagged, then use the menu <I>Edit|Add Ray tag</I>. This can also be accomplished by right clicking the traverse form and selecting <I>Add Ray Tag</I> from the popup menu. The ray tag can in either lower or upper case character</P>
+<P> The following  <A HREF="Images\Closed traverse.bmp">Closed Traverse<A> diagram also defines the same notations.</P>
+<P>When new rows are defined, the identification name of the Fro Station and the backbearing of the next line are transfered automatically.</P>
+<P><B>Fixed Line Bearing</B><BR>Fixed bearings or azimuth check points must be entered on the corrected bearing column and must be indicated by prefixing the entry with the word "Az"</P>
+<P><H3>Closing A Traverse</H3>A traverse is closed by entering 
+the name of the two closing points. The traverse is then adjusted based on the 
+selected adjustment type</P>
+<P>At the end of traverse computation, then use the menu<BR> <I>Process:Compute Final Traverse</I><BR>to finish the traverse computations</P>
+<P><H3>Inverse And Area Computations</H3><BR><B>First Method</B><BR>
+Select new segment to open a new form.<BR> Click the first row in a new form to indicate where the computation will start<BR>. As the points of interest for the area and inverse computations are entered in the <B>To Point B</B> column, the coordinates of the point selected are entered if the point is part of a previous form for new form. Add row if necessary and continue the entry for all points until the first point is repeated for an area computation. 
+<BR><B>Second Method</B><BR>1.	Select the row where the computations will commence, this must be the last row of the current table. <BR>2.	 Select the Menu <I>Process:Area And Inverse</I> to put the table in area and inverse computation mode, The menu will be checked.<BR>3.	Select the points to take part in area and inverse computations by Pressing Ctrl down  and using the left mouse click on the points, one after the other, repeating the last point.<BR>4.	Then use the Menu <I>Process:Area And Inverse By Selectioon</I> to display the area.<BR>5. Repeat these process to compute other areas.<BR>
+<B>Third Method</B><BR>1.	Select the row where the computations will commence, this must be the last row of the current table. <BR>1.  Select the Menu <I>Process:Area And Inverse</I> to put the form in area and inverse computation mode, The menu will be checked.<BR>3. Click on the points to use for reverse and area computation,  from the first to the last, one after the other; repeating the last point.<BR>3. The results will be displayed as soon as the last point (same as the the first point) is picked.
+<P>
+<P>The area is given in sq.m and hectare</P>
+<P><B>Undo Pick</B><BR>When points are picked for inverse calculations, an internal memory is loaded with the rows of the form to be used for area calculation. If it is required that this memory be cleared, use the menu <I>Process | Undo Pick</I> to perform the operation.</P>
+<P><H3>Traverse Modelling</H3>When coordinates of all points in a traverse network can be estimated, the values obtained can be used to compute the estimates of the distances, bearings and angles. The errors or correction can also be simulated.<BR>To enter the values 
+for modelling and simulation, open a new form and enter the Poind Id, and the 
+Coordinates at the appropriate columns. The values for distances, bearings and 
+angles will be computed. The estimates of the errors or corrections will also be 
+computed.
+<P></P>
+<P><H3>Formating The Traverse Forms</H3>The traverse computations form can be formated by using the menu command to <A HREF = "hid_settings_displaytable.htm">change the widths of the columns </A>of the traverse sheet. 
+<P></P>
+<P><H3>Removing A Row</H3>The row of traverse computation cannot be deleted or removed. It is possible to remove the rows of reverse and area computations or to move its row up or down in order to rearrange them.<BR><B>Steps To Remove A Row</B><BR>1. Click the row to remove<BR>2. Select the menu <B>View | Move Row Up</B><BR><B>Steps To Move A Row Down</B><BR>1. Click the row to move<BR>2. Select the menu <B>View | Move Row Down</B> <BR><B>Steps To Remove A Row</B><BR>1. Click the row to remove<BR>2. Select the menu <B>View | Move Row Up</B><BR><B>Steps To Move A Row Down</B><BR>1. Click the row to move<BR>2. Select the menu <B>View | Move Row Down</B> 
+<P></P>
+<P><B>Viewing Sections of Document</B><BR>When desired sections of the traverse table is out of view, the menu selections:<BR><B>View | Bottom Right<BR>View | Bottom Left<BR>View | Top Right<BR>View | Top Left</B><BR>Can be used to bring the required sections into view.</P>
+<P><H3>Coordinates Conversions</H3>Coordinates of points in the traverse table can be mutually converted to Utm, Geodetic and Ntm coordinate systems. If the computing system is utm, any point can be converted and viewed in ntm and vice versa.  To convert the coordinates of a point, follow these steps:<BR>1. Click the point to convert<BR>2. Select the menu <B>Process | Convert</B>
+<P></P><P><A HREF = "hid_refelp.htm">The reference ellipsoid</A> for the conversion is selected by selecting the menu <B>Settings | Reference Ellipsoid...</B> dialog box</P> <P><B>Setting Data Input Mode</B><BR>Data entry into the traverse table can be either <A HREF = "hid_settings_dim.htm">Predictive or Normal.</A>to set data assisted or normal data entry</P> <P><H3>Conversion Grid</H3>The <A HREF = "hid_projection_grid.htm">projection grid</A> for the conversion of the traverse docuent data is selected by the menu <B>Settings | Grid...</B> which displays the Projection Grid 
+Setting dialog box.
+<P></P><P><A>There are various items that can be specified as <A HREF = "hid_project_details.htm">project details items</A>This items are required as data specification and items that may be printed as part of project report.To specify this items for a project, use the menu <B>Settings | Project Details.</B></A></P><P><H3>Transfering Data To Register</H3> Coordinates and Point names of the Traverse computation can be <A HREF = "hid_process_register.htm">transfered to coordinates register</A> using the menu <B>Process | Register Transfer</B>
+<P></P>
+<P><H3>Making Parcel Data For Plotting</H3><BR>The boundary of points required for plotting can be selected into  <A HREF = "hid_process_mbfile.htm">the parcellation file</A> using the menu <B>Process | Make Block File</B>. The transfer is file 
+based
+<P></P>
+<P><B>Loop Properties Dialog</B><BR><A HREF = "hid_traverse_properties.htm">The traverse properties dialog box</A> is used to access the properties of the traverse document. It is reached by the  menu <B>View | Traverse Properties</B>.</P>
+<P><H3>Printing</H3>The traverse computations form can be <A HREF = "hid_settings_selectprintcols.htm">printed with selected number of columns</A>suitable for user desired format. Point to <B>Settings | Select Columns...</B> to display the dialog box items and check items to include in the print. The <A HREF = "afx_footnotes_header_items.htm">items on footnotes and headers</A> can also be selected. 
+<P></P>
+
+<HR SIZE=2>
+<ADDRESS>
+Kehinde O. A. Isijola, kehindeisijola@yahoo.com
+</ADDRESS>
+<P>
+© Copyright 2005 Kehinde O. A. Isijola. All rights Reserved.
+</P>
+<P>
+ Last Modified February, 2005.
+</P>
+
+</BODY>
+</HTML>

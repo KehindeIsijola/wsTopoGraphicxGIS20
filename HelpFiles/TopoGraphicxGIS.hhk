@@ -1,0 +1,193 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD><BODY>
+<UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Coordinate Register Database">
+		<param name="Name" value="Database Operations">
+		<param name="Local" value="afx_dboperations.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="adding points to database">
+		<param name="Name" value="Database Operations">
+		<param name="Local" value="afx_dboperations.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="creating a database">
+		<param name="Name" value="Database Operations">
+		<param name="Local" value="afx_dboperations.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="coordinate database">
+		<param name="Name" value="Database Operations">
+		<param name="Local" value="afx_dboperations.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="ODBC">
+		<param name="Name" value="Database Operations">
+		<param name="Local" value="afx_dboperations.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="database ">
+		<param name="Name" value="Database Operations">
+		<param name="Local" value="afx_dboperations.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="drawing width">
+		<param name="Name" value="Drawing Size">
+		<param name="Local" value="afx_drawingsize.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="drawing length">
+		<param name="Name" value="Drawing Size">
+		<param name="Local" value="afx_drawingsize.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="scale">
+		<param name="Name" value="Drawing Size">
+		<param name="Local" value="afx_drawingsize.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Grid Setting">
+		<param name="Name" value="Grid Settings">
+		<param name="Local" value="afx_gridsettings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Drawing Size">
+		<param name="Name" value="Drawing Size">
+		<param name="Local" value="afx_drawingsize.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Drawing Settings">
+		<param name="Name" value="Drawing Size">
+		<param name="Local" value="afx_drawingsize.htm">
+		<param name="Name" value="Grid Settings">
+		<param name="Local" value="afx_gridsettings.htm">
+		<param name="Name" value="Pen List">
+		<param name="Local" value="afx_penlist.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="project details">
+		<param name="Name" value="Project Details Setting ">
+		<param name="Local" value="hid_project_details.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="grid">
+		<param name="Name" value="Projection Grid Setting ">
+		<param name="Local" value="hid_projection_grid.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="ellipsoids">
+		<param name="Name" value="Reference Ellipsoids">
+		<param name="Local" value="hid_refelp.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Protection">
+		<param name="Name" value="TopoPlan Document Accessibility">
+		<param name="Local" value="afx_Topoplan_docaccess.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Printing">
+		<param name="Name" value="(File Print command)">
+		<param name="Local" value="hid_file_print.htm">
+		<param name="Name" value="(File Print Preview command)">
+		<param name="Local" value="hid_file_print_preview.htm">
+		<param name="Name" value="(File Print Setup command)">
+		<param name="Local" value="hid_file_print_setup.htm">
+		<param name="Name" value="(File Page Setup Command)">
+		<param name="Local" value="hid_file_page_setup.htm">
+		<param name="Name" value="Plot From Document">
+		<param name="Local" value="afx_plotting_fromdoc.htm">
+		<param name="Name" value="Selecting Rows">
+		<param name="Local" value="afx_selectingrows.htm">
+		<param name="Name" value="FootNotes and Header Items">
+		<param name="Local" value="afx_footnotes_header_items.htm">
+		<param name="Name" value="Header And Footer Items">
+		<param name="Local" value="hid_settings_headers.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Editlock">
+		<param name="Name" value="TopoPlan Document Accessibility">
+		<param name="Local" value="afx_Topoplan_docaccess.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Viewlock">
+		<param name="Name" value="TopoPlan Document Accessibility">
+		<param name="Local" value="afx_Topoplan_docaccess.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Printlock">
+		<param name="Name" value="TopoPlan Document Accessibility">
+		<param name="Local" value="afx_Topoplan_docaccess.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Administrator">
+		<param name="Name" value="TopoPlan Document Accessibility">
+		<param name="Local" value="afx_Topoplan_docaccess.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Password">
+		<param name="Name" value="TopoPlan Document Accessibility">
+		<param name="Local" value="afx_Topoplan_docaccess.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Fees">
+		<param name="Name" value="DFC By Project Components">
+		<param name="Local" value="hid_fees_dfcbycomponents.htm">
+		<param name="Name" value="Fees Computation Summary">
+		<param name="Local" value="hid_fees_summary.htm">
+		<param name="Name" value="Fees Computation Using Man-Month Rates">
+		<param name="Local" value="hid_fees_mmrates.htm">
+		<param name="Name" value="Fees Computations By Direct Field Components">
+		<param name="Local" value="hid_fees_dfc.htm">
+		<param name="Name" value="Fees Computations By Direct Field Components">
+		<param name="Local" value="hid_fees_consultancy.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="solar">
+		<param name="Name" value="Solar Almanacs">
+		<param name="Local" value="hid_forms_solarazimuthRO.htm">
+		<param name="Name" value="Solar Computations">
+		<param name="Local" value="hid_astronomy_solar.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="star">
+		<param name="Name" value="Star Computations">
+		<param name="Local" value="hid_astronomy_star.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Traverse">
+		<param name="Name" value="Traverse Computations">
+		<param name="Local" value="afx_traverse.htm">
+		<param name="Name" value="Traverse Propertie">
+		<param name="Local" value="hid_traverse_properties.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="header">
+		<param name="Name" value="Header And Footer Dialog">
+		<param name="Local" value="afx_headerfooter_dialog.htm">
+		<param name="Name" value="Header And Footer Items">
+		<param name="Local" value="hid_settings_headers.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="header">
+		<param name="Name" value="Header And Footer Dialog">
+		<param name="Local" value="afx_headerfooter_dialog.htm">
+		<param name="Name" value="Header And Footer Items">
+		<param name="Local" value="hid_settings_headers.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="footnotes">
+		<param name="Name" value="Header And Footer Dialog">
+		<param name="Local" value="afx_headerfooter_dialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="calculator">
+		<param name="Name" value="The Built-In Calculator">
+		<param name="Local" value="hid_tools_calculator.htm">
+		</OBJECT>
+</UL>
+</BODY></HTML>
